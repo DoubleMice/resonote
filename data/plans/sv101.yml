@@ -1,11 +1,11 @@
 source: sv101
-refreshed_at: 2026-11-30T03:03:53.422Z
+refreshed_at: 2026-11-30T18:09:31.982Z
 min_duration: 3600
 min_date: "20260101"
 total_candidates: 7
-done: 6
+done: 7
 pending: 0
-needs_transcript: 1
+needs_transcript: 0
 transcribing: 0
 transcribe_failed: 0
 downloaded: 0
@@ -138,8 +138,12 @@ episodes:
       联系我们：podcast@sv101.net
 
       Special Guests: Tian Lin, Yuanshan, and 刘抒睿.
-    status: needs_transcript
+    status: generated
     priority: 1
+    transcript_provider: mimo
+    transcript_submitted_at: 2026-11-30T18:24:13.513Z
+    transcript_job_id: bb8d38b0-75e3-4d11-9b38-e0f2b1c6cd08_2twd1zg5vwrw78qku8_cdb6959c89bd4ccea546aa62ecc30c6a,abcd27dd-ae20-4a97-881e-7af9929b1a29_2twwddg5vwxfmi2xhc_3e37d591688f48a0baf3eed441114f26,181944de-f02b-41d9-9d3e-3e5f8375290a_2u53png5vx1v3dpukg_e2227c74bdb6402bb9173657bd6654ca,96135821-6cd2-4d60-8089-b426ba8e71ea_2u53png5vx6mpw2cjk_7b8e5bfaaeca4ce3842185210eb3c508,663c003c-18a4-4f97-a0b2-522a6adb3025_2twe6cg5vxawoxhn28_549775f8dc44411fb34e1603db1e6255,mimo:9bea3e0f-8ae1-4832-a35a-cf4fd14608e1:5:2026-11-30T18:24:13.513Z,16b61e5f-10df-4a39-9ff9-13f64275c3fb_2twyftg5vxhtxklwjk_5ffddec07cf3469fbc431a8e97bccd2a,5ba473ae-81e9-43cd-b140-dd7ebfb3dd18_2twexyg5vxm6b4obgg_67c715fc3e4448c4b9875b1d55157ecd
+    transcript_completed_at: 2026-11-30T18:34:25.088Z
   - id: 9753c5f7-03dd-4cfa-8d4a-40531f7c4b79
     guid: 9753c5f7-03dd-4cfa-8d4a-40531f7c4b79
     title: E261｜表演有效、组团出海，韩国美妆如何抢占美国市场？

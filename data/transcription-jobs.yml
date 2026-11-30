@@ -41051,3 +41051,258 @@ jobs:
     submitted_at: 2026-11-27T18:08:26.268Z
     updated_at: 2026-11-27T18:18:04.619Z
     completed_at: 2026-11-27T18:18:04.619Z
+  - key: latepost:3dfdbeaa-042f-4374-932f-49e16034e493:20261129:https://aphid.fireside.fm/d/1437767933/19a49f52-28ee-4e25-b8e9-4f0ee70917e0/3dfdbeaa-042f-4374-932f-49e16034e493.mp3:mimo:2026-11-30T18:09:33.247Z:chunk:0
+    parent_key: latepost:3dfdbeaa-042f-4374-932f-49e16034e493:20261129:https://aphid.fireside.fm/d/1437767933/19a49f52-28ee-4e25-b8e9-4f0ee70917e0/3dfdbeaa-042f-4374-932f-49e16034e493.mp3
+    attempt_key: latepost:3dfdbeaa-042f-4374-932f-49e16034e493:20261129:https://aphid.fireside.fm/d/1437767933/19a49f52-28ee-4e25-b8e9-4f0ee70917e0/3dfdbeaa-042f-4374-932f-49e16034e493.mp3:mimo:2026-11-30T18:09:33.247Z
+    provider: mimo
+    id: 3dfdbeaa-042f-4374-932f-49e16034e493
+    source: latepost
+    title: "191: 详解COINS和BIS算力新规：遏制中国前沿科技的三连招"
+    audio_url: https://aphid.fireside.fm/d/1437767933/19a49f52-28ee-4e25-b8e9-4f0ee70917e0/3dfdbeaa-042f-4374-932f-49e16034e493.mp3
+    task_id: 836caf33-9b0e-4cc8-8954-22f4f46cb7af_2twcy1g5vvgla8bri8_f1cbcf12f4204112baf36c5cd2240727
+    submission_mode: data_uri
+    chunk_index: 0
+    chunk_count: 7
+    status: succeeded
+    retries: 0
+    submitted_at: 2026-11-30T18:09:33.247Z
+    updated_at: 2026-11-30T18:11:49.219Z
+    completed_at: 2026-11-30T18:11:49.219Z
+  - key: latepost:3dfdbeaa-042f-4374-932f-49e16034e493:20261129:https://aphid.fireside.fm/d/1437767933/19a49f52-28ee-4e25-b8e9-4f0ee70917e0/3dfdbeaa-042f-4374-932f-49e16034e493.mp3:mimo:2026-11-30T18:09:33.247Z:chunk:1
+    parent_key: latepost:3dfdbeaa-042f-4374-932f-49e16034e493:20261129:https://aphid.fireside.fm/d/1437767933/19a49f52-28ee-4e25-b8e9-4f0ee70917e0/3dfdbeaa-042f-4374-932f-49e16034e493.mp3
+    attempt_key: latepost:3dfdbeaa-042f-4374-932f-49e16034e493:20261129:https://aphid.fireside.fm/d/1437767933/19a49f52-28ee-4e25-b8e9-4f0ee70917e0/3dfdbeaa-042f-4374-932f-49e16034e493.mp3:mimo:2026-11-30T18:09:33.247Z
+    provider: mimo
+    id: 3dfdbeaa-042f-4374-932f-49e16034e493
+    source: latepost
+    title: "191: 详解COINS和BIS算力新规：遏制中国前沿科技的三连招"
+    audio_url: https://aphid.fireside.fm/d/1437767933/19a49f52-28ee-4e25-b8e9-4f0ee70917e0/3dfdbeaa-042f-4374-932f-49e16034e493.mp3
+    task_id: 47e9b8af-9366-4598-8394-9777506b71cb_2u53png5vvmq0vwef4_8d8d4c8930ea4fcc908c0665b2eb37df
+    submission_mode: data_uri
+    chunk_index: 1
+    chunk_count: 7
+    status: succeeded
+    retries: 0
+    submitted_at: 2026-11-30T18:09:33.247Z
+    updated_at: 2026-11-30T18:13:20.103Z
+    completed_at: 2026-11-30T18:13:20.103Z
+  - key: latepost:3dfdbeaa-042f-4374-932f-49e16034e493:20261129:https://aphid.fireside.fm/d/1437767933/19a49f52-28ee-4e25-b8e9-4f0ee70917e0/3dfdbeaa-042f-4374-932f-49e16034e493.mp3:mimo:2026-11-30T18:09:33.247Z:chunk:2
+    parent_key: latepost:3dfdbeaa-042f-4374-932f-49e16034e493:20261129:https://aphid.fireside.fm/d/1437767933/19a49f52-28ee-4e25-b8e9-4f0ee70917e0/3dfdbeaa-042f-4374-932f-49e16034e493.mp3
+    attempt_key: latepost:3dfdbeaa-042f-4374-932f-49e16034e493:20261129:https://aphid.fireside.fm/d/1437767933/19a49f52-28ee-4e25-b8e9-4f0ee70917e0/3dfdbeaa-042f-4374-932f-49e16034e493.mp3:mimo:2026-11-30T18:09:33.247Z
+    provider: mimo
+    id: 3dfdbeaa-042f-4374-932f-49e16034e493
+    source: latepost
+    title: "191: 详解COINS和BIS算力新规：遏制中国前沿科技的三连招"
+    audio_url: https://aphid.fireside.fm/d/1437767933/19a49f52-28ee-4e25-b8e9-4f0ee70917e0/3dfdbeaa-042f-4374-932f-49e16034e493.mp3
+    task_id: cf38e7e9-bebd-4df3-8c21-974d6a011446_2u6fbtg5vvrl47e3gg_61fc5524a23a499ab107f10bf192c9e7
+    submission_mode: data_uri
+    chunk_index: 2
+    chunk_count: 7
+    status: succeeded
+    retries: 0
+    submitted_at: 2026-11-30T18:09:33.247Z
+    updated_at: 2026-11-30T18:15:26.558Z
+    completed_at: 2026-11-30T18:15:26.558Z
+  - key: latepost:3dfdbeaa-042f-4374-932f-49e16034e493:20261129:https://aphid.fireside.fm/d/1437767933/19a49f52-28ee-4e25-b8e9-4f0ee70917e0/3dfdbeaa-042f-4374-932f-49e16034e493.mp3:mimo:2026-11-30T18:09:33.247Z:chunk:3
+    parent_key: latepost:3dfdbeaa-042f-4374-932f-49e16034e493:20261129:https://aphid.fireside.fm/d/1437767933/19a49f52-28ee-4e25-b8e9-4f0ee70917e0/3dfdbeaa-042f-4374-932f-49e16034e493.mp3
+    attempt_key: latepost:3dfdbeaa-042f-4374-932f-49e16034e493:20261129:https://aphid.fireside.fm/d/1437767933/19a49f52-28ee-4e25-b8e9-4f0ee70917e0/3dfdbeaa-042f-4374-932f-49e16034e493.mp3:mimo:2026-11-30T18:09:33.247Z
+    provider: mimo
+    id: 3dfdbeaa-042f-4374-932f-49e16034e493
+    source: latepost
+    title: "191: 详解COINS和BIS算力新规：遏制中国前沿科技的三连招"
+    audio_url: https://aphid.fireside.fm/d/1437767933/19a49f52-28ee-4e25-b8e9-4f0ee70917e0/3dfdbeaa-042f-4374-932f-49e16034e493.mp3
+    task_id: 32b7b4a4-8a19-401d-a980-1540b57d13ea_2twl7jg5vvycu23t34_11b0e6e2e1df439bb8aad8f182b1104f
+    submission_mode: data_uri
+    chunk_index: 3
+    chunk_count: 7
+    status: succeeded
+    retries: 0
+    submitted_at: 2026-11-30T18:09:33.247Z
+    updated_at: 2026-11-30T18:17:38.183Z
+    completed_at: 2026-11-30T18:17:38.183Z
+  - key: latepost:3dfdbeaa-042f-4374-932f-49e16034e493:20261129:https://aphid.fireside.fm/d/1437767933/19a49f52-28ee-4e25-b8e9-4f0ee70917e0/3dfdbeaa-042f-4374-932f-49e16034e493.mp3:mimo:2026-11-30T18:09:33.247Z:chunk:4
+    parent_key: latepost:3dfdbeaa-042f-4374-932f-49e16034e493:20261129:https://aphid.fireside.fm/d/1437767933/19a49f52-28ee-4e25-b8e9-4f0ee70917e0/3dfdbeaa-042f-4374-932f-49e16034e493.mp3
+    attempt_key: latepost:3dfdbeaa-042f-4374-932f-49e16034e493:20261129:https://aphid.fireside.fm/d/1437767933/19a49f52-28ee-4e25-b8e9-4f0ee70917e0/3dfdbeaa-042f-4374-932f-49e16034e493.mp3:mimo:2026-11-30T18:09:33.247Z
+    provider: mimo
+    id: 3dfdbeaa-042f-4374-932f-49e16034e493
+    source: latepost
+    title: "191: 详解COINS和BIS算力新规：遏制中国前沿科技的三连招"
+    audio_url: https://aphid.fireside.fm/d/1437767933/19a49f52-28ee-4e25-b8e9-4f0ee70917e0/3dfdbeaa-042f-4374-932f-49e16034e493.mp3
+    task_id: c9f172e2-4d6e-4ee6-af9b-8338b02c28b8_2tvsp4g5vw5ei6x3wg_1773a06c0ea946e6943341e22e382af7
+    submission_mode: data_uri
+    chunk_index: 4
+    chunk_count: 7
+    status: succeeded
+    retries: 0
+    submitted_at: 2026-11-30T18:09:33.247Z
+    updated_at: 2026-11-30T18:20:10.112Z
+    completed_at: 2026-11-30T18:20:10.112Z
+  - key: latepost:3dfdbeaa-042f-4374-932f-49e16034e493:20261129:https://aphid.fireside.fm/d/1437767933/19a49f52-28ee-4e25-b8e9-4f0ee70917e0/3dfdbeaa-042f-4374-932f-49e16034e493.mp3:mimo:2026-11-30T18:09:33.247Z:chunk:5
+    parent_key: latepost:3dfdbeaa-042f-4374-932f-49e16034e493:20261129:https://aphid.fireside.fm/d/1437767933/19a49f52-28ee-4e25-b8e9-4f0ee70917e0/3dfdbeaa-042f-4374-932f-49e16034e493.mp3
+    attempt_key: latepost:3dfdbeaa-042f-4374-932f-49e16034e493:20261129:https://aphid.fireside.fm/d/1437767933/19a49f52-28ee-4e25-b8e9-4f0ee70917e0/3dfdbeaa-042f-4374-932f-49e16034e493.mp3:mimo:2026-11-30T18:09:33.247Z
+    provider: mimo
+    id: 3dfdbeaa-042f-4374-932f-49e16034e493
+    source: latepost
+    title: "191: 详解COINS和BIS算力新规：遏制中国前沿科技的三连招"
+    audio_url: https://aphid.fireside.fm/d/1437767933/19a49f52-28ee-4e25-b8e9-4f0ee70917e0/3dfdbeaa-042f-4374-932f-49e16034e493.mp3
+    task_id: a65e6afa-6467-43a4-9b1a-bde25bb90807_2twnojg5vwdj6c6dxc_3e2cafa6833d45719f01570b3653eb48
+    submission_mode: data_uri
+    chunk_index: 5
+    chunk_count: 7
+    status: succeeded
+    retries: 0
+    submitted_at: 2026-11-30T18:09:33.247Z
+    updated_at: 2026-11-30T18:22:19.543Z
+    completed_at: 2026-11-30T18:22:19.543Z
+  - key: latepost:3dfdbeaa-042f-4374-932f-49e16034e493:20261129:https://aphid.fireside.fm/d/1437767933/19a49f52-28ee-4e25-b8e9-4f0ee70917e0/3dfdbeaa-042f-4374-932f-49e16034e493.mp3:mimo:2026-11-30T18:09:33.247Z:chunk:6
+    parent_key: latepost:3dfdbeaa-042f-4374-932f-49e16034e493:20261129:https://aphid.fireside.fm/d/1437767933/19a49f52-28ee-4e25-b8e9-4f0ee70917e0/3dfdbeaa-042f-4374-932f-49e16034e493.mp3
+    attempt_key: latepost:3dfdbeaa-042f-4374-932f-49e16034e493:20261129:https://aphid.fireside.fm/d/1437767933/19a49f52-28ee-4e25-b8e9-4f0ee70917e0/3dfdbeaa-042f-4374-932f-49e16034e493.mp3:mimo:2026-11-30T18:09:33.247Z
+    provider: mimo
+    id: 3dfdbeaa-042f-4374-932f-49e16034e493
+    source: latepost
+    title: "191: 详解COINS和BIS算力新规：遏制中国前沿科技的三连招"
+    audio_url: https://aphid.fireside.fm/d/1437767933/19a49f52-28ee-4e25-b8e9-4f0ee70917e0/3dfdbeaa-042f-4374-932f-49e16034e493.mp3
+    task_id: 87e68267-2d93-4118-9d64-341a961dd878_2twj2gg5vwkgjiuh34_db05c060def142d7b1f00b928eae91f7
+    submission_mode: data_uri
+    chunk_index: 6
+    chunk_count: 7
+    status: succeeded
+    retries: 0
+    submitted_at: 2026-11-30T18:09:33.247Z
+    updated_at: 2026-11-30T18:24:12.969Z
+    completed_at: 2026-11-30T18:24:12.969Z
+  - key: sv101:9bea3e0f-8ae1-4832-a35a-cf4fd14608e1:20261129:https://aphid.fireside.fm/d/1437767933/f0f20376-8faf-4940-b920-84af6c734e2d/9bea3e0f-8ae1-4832-a35a-cf4fd14608e1.mp3:mimo:2026-11-30T18:24:13.513Z:chunk:0
+    parent_key: sv101:9bea3e0f-8ae1-4832-a35a-cf4fd14608e1:20261129:https://aphid.fireside.fm/d/1437767933/f0f20376-8faf-4940-b920-84af6c734e2d/9bea3e0f-8ae1-4832-a35a-cf4fd14608e1.mp3
+    attempt_key: sv101:9bea3e0f-8ae1-4832-a35a-cf4fd14608e1:20261129:https://aphid.fireside.fm/d/1437767933/f0f20376-8faf-4940-b920-84af6c734e2d/9bea3e0f-8ae1-4832-a35a-cf4fd14608e1.mp3:mimo:2026-11-30T18:24:13.513Z
+    provider: mimo
+    id: 9bea3e0f-8ae1-4832-a35a-cf4fd14608e1
+    source: sv101
+    title: E262｜Claude证明黎曼猜想背后：AI数学、Lean验证、与数学研究之美
+    audio_url: https://aphid.fireside.fm/d/1437767933/f0f20376-8faf-4940-b920-84af6c734e2d/9bea3e0f-8ae1-4832-a35a-cf4fd14608e1.mp3
+    task_id: bb8d38b0-75e3-4d11-9b38-e0f2b1c6cd08_2twd1zg5vwrw78qku8_cdb6959c89bd4ccea546aa62ecc30c6a
+    submission_mode: data_uri
+    chunk_index: 0
+    chunk_count: 8
+    status: succeeded
+    retries: 0
+    submitted_at: 2026-11-30T18:24:13.513Z
+    updated_at: 2026-11-30T18:26:21.920Z
+    completed_at: 2026-11-30T18:26:21.920Z
+  - key: sv101:9bea3e0f-8ae1-4832-a35a-cf4fd14608e1:20261129:https://aphid.fireside.fm/d/1437767933/f0f20376-8faf-4940-b920-84af6c734e2d/9bea3e0f-8ae1-4832-a35a-cf4fd14608e1.mp3:mimo:2026-11-30T18:24:13.513Z:chunk:1
+    parent_key: sv101:9bea3e0f-8ae1-4832-a35a-cf4fd14608e1:20261129:https://aphid.fireside.fm/d/1437767933/f0f20376-8faf-4940-b920-84af6c734e2d/9bea3e0f-8ae1-4832-a35a-cf4fd14608e1.mp3
+    attempt_key: sv101:9bea3e0f-8ae1-4832-a35a-cf4fd14608e1:20261129:https://aphid.fireside.fm/d/1437767933/f0f20376-8faf-4940-b920-84af6c734e2d/9bea3e0f-8ae1-4832-a35a-cf4fd14608e1.mp3:mimo:2026-11-30T18:24:13.513Z
+    provider: mimo
+    id: 9bea3e0f-8ae1-4832-a35a-cf4fd14608e1
+    source: sv101
+    title: E262｜Claude证明黎曼猜想背后：AI数学、Lean验证、与数学研究之美
+    audio_url: https://aphid.fireside.fm/d/1437767933/f0f20376-8faf-4940-b920-84af6c734e2d/9bea3e0f-8ae1-4832-a35a-cf4fd14608e1.mp3
+    task_id: abcd27dd-ae20-4a97-881e-7af9929b1a29_2twwddg5vwxfmi2xhc_3e37d591688f48a0baf3eed441114f26
+    submission_mode: data_uri
+    chunk_index: 1
+    chunk_count: 8
+    status: succeeded
+    retries: 0
+    submitted_at: 2026-11-30T18:24:13.513Z
+    updated_at: 2026-11-30T18:27:44.735Z
+    completed_at: 2026-11-30T18:27:44.735Z
+  - key: sv101:9bea3e0f-8ae1-4832-a35a-cf4fd14608e1:20261129:https://aphid.fireside.fm/d/1437767933/f0f20376-8faf-4940-b920-84af6c734e2d/9bea3e0f-8ae1-4832-a35a-cf4fd14608e1.mp3:mimo:2026-11-30T18:24:13.513Z:chunk:2
+    parent_key: sv101:9bea3e0f-8ae1-4832-a35a-cf4fd14608e1:20261129:https://aphid.fireside.fm/d/1437767933/f0f20376-8faf-4940-b920-84af6c734e2d/9bea3e0f-8ae1-4832-a35a-cf4fd14608e1.mp3
+    attempt_key: sv101:9bea3e0f-8ae1-4832-a35a-cf4fd14608e1:20261129:https://aphid.fireside.fm/d/1437767933/f0f20376-8faf-4940-b920-84af6c734e2d/9bea3e0f-8ae1-4832-a35a-cf4fd14608e1.mp3:mimo:2026-11-30T18:24:13.513Z
+    provider: mimo
+    id: 9bea3e0f-8ae1-4832-a35a-cf4fd14608e1
+    source: sv101
+    title: E262｜Claude证明黎曼猜想背后：AI数学、Lean验证、与数学研究之美
+    audio_url: https://aphid.fireside.fm/d/1437767933/f0f20376-8faf-4940-b920-84af6c734e2d/9bea3e0f-8ae1-4832-a35a-cf4fd14608e1.mp3
+    task_id: 181944de-f02b-41d9-9d3e-3e5f8375290a_2u53png5vx1v3dpukg_e2227c74bdb6402bb9173657bd6654ca
+    submission_mode: data_uri
+    chunk_index: 2
+    chunk_count: 8
+    status: succeeded
+    retries: 0
+    submitted_at: 2026-11-30T18:24:13.513Z
+    updated_at: 2026-11-30T18:29:13.809Z
+    completed_at: 2026-11-30T18:29:13.809Z
+  - key: sv101:9bea3e0f-8ae1-4832-a35a-cf4fd14608e1:20261129:https://aphid.fireside.fm/d/1437767933/f0f20376-8faf-4940-b920-84af6c734e2d/9bea3e0f-8ae1-4832-a35a-cf4fd14608e1.mp3:mimo:2026-11-30T18:24:13.513Z:chunk:3
+    parent_key: sv101:9bea3e0f-8ae1-4832-a35a-cf4fd14608e1:20261129:https://aphid.fireside.fm/d/1437767933/f0f20376-8faf-4940-b920-84af6c734e2d/9bea3e0f-8ae1-4832-a35a-cf4fd14608e1.mp3
+    attempt_key: sv101:9bea3e0f-8ae1-4832-a35a-cf4fd14608e1:20261129:https://aphid.fireside.fm/d/1437767933/f0f20376-8faf-4940-b920-84af6c734e2d/9bea3e0f-8ae1-4832-a35a-cf4fd14608e1.mp3:mimo:2026-11-30T18:24:13.513Z
+    provider: mimo
+    id: 9bea3e0f-8ae1-4832-a35a-cf4fd14608e1
+    source: sv101
+    title: E262｜Claude证明黎曼猜想背后：AI数学、Lean验证、与数学研究之美
+    audio_url: https://aphid.fireside.fm/d/1437767933/f0f20376-8faf-4940-b920-84af6c734e2d/9bea3e0f-8ae1-4832-a35a-cf4fd14608e1.mp3
+    task_id: 96135821-6cd2-4d60-8089-b426ba8e71ea_2u53png5vx6mpw2cjk_7b8e5bfaaeca4ce3842185210eb3c508
+    submission_mode: data_uri
+    chunk_index: 3
+    chunk_count: 8
+    status: succeeded
+    retries: 0
+    submitted_at: 2026-11-30T18:24:13.513Z
+    updated_at: 2026-11-30T18:30:33.716Z
+    completed_at: 2026-11-30T18:30:33.716Z
+  - key: sv101:9bea3e0f-8ae1-4832-a35a-cf4fd14608e1:20261129:https://aphid.fireside.fm/d/1437767933/f0f20376-8faf-4940-b920-84af6c734e2d/9bea3e0f-8ae1-4832-a35a-cf4fd14608e1.mp3:mimo:2026-11-30T18:24:13.513Z:chunk:4
+    parent_key: sv101:9bea3e0f-8ae1-4832-a35a-cf4fd14608e1:20261129:https://aphid.fireside.fm/d/1437767933/f0f20376-8faf-4940-b920-84af6c734e2d/9bea3e0f-8ae1-4832-a35a-cf4fd14608e1.mp3
+    attempt_key: sv101:9bea3e0f-8ae1-4832-a35a-cf4fd14608e1:20261129:https://aphid.fireside.fm/d/1437767933/f0f20376-8faf-4940-b920-84af6c734e2d/9bea3e0f-8ae1-4832-a35a-cf4fd14608e1.mp3:mimo:2026-11-30T18:24:13.513Z
+    provider: mimo
+    id: 9bea3e0f-8ae1-4832-a35a-cf4fd14608e1
+    source: sv101
+    title: E262｜Claude证明黎曼猜想背后：AI数学、Lean验证、与数学研究之美
+    audio_url: https://aphid.fireside.fm/d/1437767933/f0f20376-8faf-4940-b920-84af6c734e2d/9bea3e0f-8ae1-4832-a35a-cf4fd14608e1.mp3
+    task_id: 663c003c-18a4-4f97-a0b2-522a6adb3025_2twe6cg5vxawoxhn28_549775f8dc44411fb34e1603db1e6255
+    submission_mode: data_uri
+    chunk_index: 4
+    chunk_count: 8
+    status: succeeded
+    retries: 0
+    submitted_at: 2026-11-30T18:24:13.513Z
+    updated_at: 2026-11-30T18:32:20.466Z
+    completed_at: 2026-11-30T18:32:20.466Z
+  - key: sv101:9bea3e0f-8ae1-4832-a35a-cf4fd14608e1:20261129:https://aphid.fireside.fm/d/1437767933/f0f20376-8faf-4940-b920-84af6c734e2d/9bea3e0f-8ae1-4832-a35a-cf4fd14608e1.mp3:mimo:2026-11-30T18:24:13.513Z:chunk:5
+    parent_key: sv101:9bea3e0f-8ae1-4832-a35a-cf4fd14608e1:20261129:https://aphid.fireside.fm/d/1437767933/f0f20376-8faf-4940-b920-84af6c734e2d/9bea3e0f-8ae1-4832-a35a-cf4fd14608e1.mp3
+    attempt_key: sv101:9bea3e0f-8ae1-4832-a35a-cf4fd14608e1:20261129:https://aphid.fireside.fm/d/1437767933/f0f20376-8faf-4940-b920-84af6c734e2d/9bea3e0f-8ae1-4832-a35a-cf4fd14608e1.mp3:mimo:2026-11-30T18:24:13.513Z
+    provider: mimo
+    id: 9bea3e0f-8ae1-4832-a35a-cf4fd14608e1
+    source: sv101
+    title: E262｜Claude证明黎曼猜想背后：AI数学、Lean验证、与数学研究之美
+    audio_url: https://aphid.fireside.fm/d/1437767933/f0f20376-8faf-4940-b920-84af6c734e2d/9bea3e0f-8ae1-4832-a35a-cf4fd14608e1.mp3
+    task_id: mimo:9bea3e0f-8ae1-4832-a35a-cf4fd14608e1:5:2026-11-30T18:24:13.513Z
+    submission_mode: data_uri
+    chunk_index: 5
+    chunk_count: 8
+    status: succeeded
+    retries: 0
+    submitted_at: 2026-11-30T18:24:13.513Z
+    updated_at: 2026-11-30T18:32:43.026Z
+    completed_at: 2026-11-30T18:32:43.026Z
+  - key: sv101:9bea3e0f-8ae1-4832-a35a-cf4fd14608e1:20261129:https://aphid.fireside.fm/d/1437767933/f0f20376-8faf-4940-b920-84af6c734e2d/9bea3e0f-8ae1-4832-a35a-cf4fd14608e1.mp3:mimo:2026-11-30T18:24:13.513Z:chunk:6
+    parent_key: sv101:9bea3e0f-8ae1-4832-a35a-cf4fd14608e1:20261129:https://aphid.fireside.fm/d/1437767933/f0f20376-8faf-4940-b920-84af6c734e2d/9bea3e0f-8ae1-4832-a35a-cf4fd14608e1.mp3
+    attempt_key: sv101:9bea3e0f-8ae1-4832-a35a-cf4fd14608e1:20261129:https://aphid.fireside.fm/d/1437767933/f0f20376-8faf-4940-b920-84af6c734e2d/9bea3e0f-8ae1-4832-a35a-cf4fd14608e1.mp3:mimo:2026-11-30T18:24:13.513Z
+    provider: mimo
+    id: 9bea3e0f-8ae1-4832-a35a-cf4fd14608e1
+    source: sv101
+    title: E262｜Claude证明黎曼猜想背后：AI数学、Lean验证、与数学研究之美
+    audio_url: https://aphid.fireside.fm/d/1437767933/f0f20376-8faf-4940-b920-84af6c734e2d/9bea3e0f-8ae1-4832-a35a-cf4fd14608e1.mp3
+    task_id: 16b61e5f-10df-4a39-9ff9-13f64275c3fb_2twyftg5vxhtxklwjk_5ffddec07cf3469fbc431a8e97bccd2a
+    submission_mode: data_uri
+    chunk_index: 6
+    chunk_count: 8
+    status: succeeded
+    retries: 0
+    submitted_at: 2026-11-30T18:24:13.513Z
+    updated_at: 2026-11-30T18:34:04.653Z
+    completed_at: 2026-11-30T18:34:04.653Z
+  - key: sv101:9bea3e0f-8ae1-4832-a35a-cf4fd14608e1:20261129:https://aphid.fireside.fm/d/1437767933/f0f20376-8faf-4940-b920-84af6c734e2d/9bea3e0f-8ae1-4832-a35a-cf4fd14608e1.mp3:mimo:2026-11-30T18:24:13.513Z:chunk:7
+    parent_key: sv101:9bea3e0f-8ae1-4832-a35a-cf4fd14608e1:20261129:https://aphid.fireside.fm/d/1437767933/f0f20376-8faf-4940-b920-84af6c734e2d/9bea3e0f-8ae1-4832-a35a-cf4fd14608e1.mp3
+    attempt_key: sv101:9bea3e0f-8ae1-4832-a35a-cf4fd14608e1:20261129:https://aphid.fireside.fm/d/1437767933/f0f20376-8faf-4940-b920-84af6c734e2d/9bea3e0f-8ae1-4832-a35a-cf4fd14608e1.mp3:mimo:2026-11-30T18:24:13.513Z
+    provider: mimo
+    id: 9bea3e0f-8ae1-4832-a35a-cf4fd14608e1
+    source: sv101
+    title: E262｜Claude证明黎曼猜想背后：AI数学、Lean验证、与数学研究之美
+    audio_url: https://aphid.fireside.fm/d/1437767933/f0f20376-8faf-4940-b920-84af6c734e2d/9bea3e0f-8ae1-4832-a35a-cf4fd14608e1.mp3
+    task_id: 5ba473ae-81e9-43cd-b140-dd7ebfb3dd18_2twexyg5vxm6b4obgg_67c715fc3e4448c4b9875b1d55157ecd
+    submission_mode: data_uri
+    chunk_index: 7
+    chunk_count: 8
+    status: succeeded
+    retries: 0
+    submitted_at: 2026-11-30T18:24:13.513Z
+    updated_at: 2026-11-30T18:34:25.088Z
+    completed_at: 2026-11-30T18:34:25.088Z

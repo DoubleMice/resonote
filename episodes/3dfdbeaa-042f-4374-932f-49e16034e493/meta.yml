@@ -1,0 +1,31 @@
+title: 191：详解 COINS 和 BIS 算力新规：遏制中国前沿科技的三连招
+guest: 刘夏意、熊伟明
+guest_role: 科技律师、风险投资人
+tags:
+  - chips
+  - hardware
+  - startup
+  - interview
+  - strategic
+summary: >
+  本期《晚点聊》邀请汉坤律师事务所合伙人刘夏意和 Argo Venture Partners 联创熊伟明，解释 COINS 投资限制与 BIS
+  远程算力、晶圆代工新规如何影响中国科技公司的融资、算力和供应链。两位嘉宾还讨论了美国投资人的控制关系、绿地投资、红筹架构拆分，以及中国创业者如何按市场和技术来源选择公司所在地，并把合规前置。
+core_ideas:
+  - COINS 实施细则扩大了投资限制的技术范围，agent、后训练、微调和具身智能等业务的适用边界变得更难判断。
+  - 美国投资人能否参与中国前沿科技项目，重点看投资委员会、投票权和实际影响，而不只是基金里是否出现美国 LP。
+  - BIS 远程算力新规把数据中心和最终用户纳入许可与尽职调查，训练和推理的算力使用也可能按同一最终用户合并计算。
+  - 芯片代工限制会把合规压力传导到晶圆厂和芯片设计公司，先进制程项目可能先面临许可、停交或重新证明。
+  - 创业公司需要从第一天同时设计市场、公司结构、资本来源、技术出口、供应链和合规方案，并为政策继续收紧准备 Plan B。
+id: 3dfdbeaa-042f-4374-932f-49e16034e493
+source: latepost
+source_title: "191: 详解COINS和BIS算力新规：遏制中国前沿科技的三连招"
+published: 2026-11
+published_sort: "20261129"
+duration: 1h43m
+url: https://podcast.latepost.com/191
+status: generated
+article_path: episodes/3dfdbeaa-042f-4374-932f-49e16034e493/article.html
+base: /episodes/3dfdbeaa-042f-4374-932f-49e16034e493/
+visual_notes: false
+thumbnail: https://cdn.fireside.fm/file/fireside-images-2024/podcasts/images/1/19a49f52-28ee-4e25-b8e9-4f0ee70917e0/episodes/3/3dfdbeaa-042f-4374-932f-49e16034e493/cover.jpg?v=1
+generated_at: 2026-11-30T18:47:52.775Z

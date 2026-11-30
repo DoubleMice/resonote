@@ -1,0 +1,34 @@
+title: E262｜Claude证明黎曼猜想背后：AI数学、Lean验证、与数学研究之美
+guest: 刘书瑞、李元山、林天
+guest_role: 数学与逻辑研究者、Google DeepMind研究员
+tags:
+  - ai-research
+  - interview
+  - researcher
+  - technical
+  - deep-dive
+summary: >
+  节目从一份与 Claude 合作完成的黎曼猜想 Lean 形式化证明出发，解释黎曼猜想与素数分布的关系，以及 Lean
+  如何把数学推导交给程序和内核检查。嘉宾同时指出，代码通过不等于自然语言命题翻译无误，也不等于数学家已经理解证明背后的结构；大规模验证的工程问题、人的提示作用和数学研究的价值仍有争议。
+
+  讨论随后转向 AI 对数学家的影响：AI 可以承担高频推理和长程搜索，降低形式化与探索的门槛，但提出新问题、形成理论和公平分配算力并不会自动随技术进步解决。
+core_ideas:
+  - 黎曼猜想把素数分布编码到黎曼 ζ 函数的零点问题中；它的重要性既来自可推出的解析数论结果，也来自可能揭示的新结构。
+  - Lean 能严格检查形式化代码，却不能自动保证自然语言命题翻译忠实、没有额外公理，或形式化过程表达了数学家的原意。
+  - 这份证明的规模带来长时间编译、海量警告、资源上限和元编程审查等工程问题；嘉宾对其可靠性的判断并不完全一致。
+  - AI 可以在固定搜索空间中执行大量推理，数学家的提示可能帮助设定框架、节省成本或跳出死循环，但人类贡献是否必要仍缺少对照实验。
+  - 证明一个结论与理解它背后的理论是两件事；数学的价值还包括提出问题、形成可迁移的概念以及加深对世界的理解。
+  - AI 可能降低数学与编程的参与门槛，但失业、算力垄断、战争和社会分配会决定这种可能性能否兑现。
+id: 9bea3e0f-8ae1-4832-a35a-cf4fd14608e1
+source: sv101
+source_title: E262｜Claude证明黎曼猜想背后：AI数学、Lean验证、与数学研究之美
+published: 2026-11
+published_sort: "20261129"
+duration: 1h49m
+url: https://sv101.fireside.fm/276
+status: generated
+article_path: episodes/9bea3e0f-8ae1-4832-a35a-cf4fd14608e1/article.html
+base: /episodes/9bea3e0f-8ae1-4832-a35a-cf4fd14608e1/
+visual_notes: false
+thumbnail: https://cdn.fireside.fm/file/fireside-images-2024/podcasts/images/f/f0f20376-8faf-4940-b920-84af6c734e2d/cover.jpg?v=6
+generated_at: 2026-11-30T18:49:39.639Z
