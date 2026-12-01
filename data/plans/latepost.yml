@@ -1,5 +1,5 @@
 source: latepost
-refreshed_at: 2026-11-30T18:09:31.998Z
+refreshed_at: 2026-12-01T03:04:24.912Z
 min_duration: 1800
 min_date: "20260101"
 total_candidates: 10
@@ -205,8 +205,8 @@ episodes:
     status: generated
     priority: 1
     transcript_provider: mimo
-    transcript_submitted_at: 2026-11-30T18:09:33.247Z
     transcript_job_id: 836caf33-9b0e-4cc8-8954-22f4f46cb7af_2twcy1g5vvgla8bri8_f1cbcf12f4204112baf36c5cd2240727,47e9b8af-9366-4598-8394-9777506b71cb_2u53png5vvmq0vwef4_8d8d4c8930ea4fcc908c0665b2eb37df,cf38e7e9-bebd-4df3-8c21-974d6a011446_2u6fbtg5vvrl47e3gg_61fc5524a23a499ab107f10bf192c9e7,32b7b4a4-8a19-401d-a980-1540b57d13ea_2twl7jg5vvycu23t34_11b0e6e2e1df439bb8aad8f182b1104f,c9f172e2-4d6e-4ee6-af9b-8338b02c28b8_2tvsp4g5vw5ei6x3wg_1773a06c0ea946e6943341e22e382af7,a65e6afa-6467-43a4-9b1a-bde25bb90807_2twnojg5vwdj6c6dxc_3e2cafa6833d45719f01570b3653eb48,87e68267-2d93-4118-9d64-341a961dd878_2twj2gg5vwkgjiuh34_db05c060def142d7b1f00b928eae91f7
+    transcript_submitted_at: 2026-11-30T18:09:33.247Z
     transcript_completed_at: 2026-11-30T18:24:12.969Z
   - id: 7bc6cc68-a934-4e3a-9f88-52564246590b
     guid: 7bc6cc68-a934-4e3a-9f88-52564246590b
