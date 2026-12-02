@@ -41306,3 +41306,275 @@ jobs:
     submitted_at: 2026-11-30T18:24:13.513Z
     updated_at: 2026-11-30T18:34:25.088Z
     completed_at: 2026-11-30T18:34:25.088Z
+  - key: lex-fridman:p-7841:20261201:https://media.blubrry.com/takeituneasy/ins.blubrry.com/takeituneasy/lex_ai_daniel_kokotajlo.mp3:mimo:2026-12-02T18:11:30.384Z:chunk:0
+    parent_key: lex-fridman:p-7841:20261201:https://media.blubrry.com/takeituneasy/ins.blubrry.com/takeituneasy/lex_ai_daniel_kokotajlo.mp3
+    attempt_key: lex-fridman:p-7841:20261201:https://media.blubrry.com/takeituneasy/ins.blubrry.com/takeituneasy/lex_ai_daniel_kokotajlo.mp3:mimo:2026-12-02T18:11:30.384Z
+    provider: mimo
+    id: p-7841
+    source: lex-fridman
+    title: "#506 – Threat of Superintelligent AI and the Future of Human Civilization"
+    audio_url: https://media.blubrry.com/takeituneasy/ins.blubrry.com/takeituneasy/lex_ai_daniel_kokotajlo.mp3
+    task_id: b6d51ec8-d6e5-4df6-a04e-aea45c00fe96_2sn09gg630lhjtt6o0_fcc5d301b4a94ea7ac732cbe5f8067c4
+    submission_mode: data_uri
+    chunk_index: 0
+    chunk_count: 16
+    status: succeeded
+    retries: 0
+    submitted_at: 2026-12-02T18:11:30.384Z
+    updated_at: 2026-12-02T18:13:22.485Z
+    completed_at: 2026-12-02T18:13:22.485Z
+  - key: lex-fridman:p-7841:20261201:https://media.blubrry.com/takeituneasy/ins.blubrry.com/takeituneasy/lex_ai_daniel_kokotajlo.mp3:mimo:2026-12-02T18:11:30.384Z:chunk:1
+    parent_key: lex-fridman:p-7841:20261201:https://media.blubrry.com/takeituneasy/ins.blubrry.com/takeituneasy/lex_ai_daniel_kokotajlo.mp3
+    attempt_key: lex-fridman:p-7841:20261201:https://media.blubrry.com/takeituneasy/ins.blubrry.com/takeituneasy/lex_ai_daniel_kokotajlo.mp3:mimo:2026-12-02T18:11:30.384Z
+    provider: mimo
+    id: p-7841
+    source: lex-fridman
+    title: "#506 – Threat of Superintelligent AI and the Future of Human Civilization"
+    audio_url: https://media.blubrry.com/takeituneasy/ins.blubrry.com/takeituneasy/lex_ai_daniel_kokotajlo.mp3
+    task_id: 24356d00-91e0-471c-9525-786a6f67a68c_2twbu5g630ojchpa0w_6f0da678396846e88ff01d2e3c760d4c
+    submission_mode: data_uri
+    chunk_index: 1
+    chunk_count: 16
+    status: succeeded
+    retries: 0
+    submitted_at: 2026-12-02T18:11:30.384Z
+    updated_at: 2026-12-02T18:15:30.526Z
+    completed_at: 2026-12-02T18:15:30.526Z
+  - key: lex-fridman:p-7841:20261201:https://media.blubrry.com/takeituneasy/ins.blubrry.com/takeituneasy/lex_ai_daniel_kokotajlo.mp3:mimo:2026-12-02T18:11:30.384Z:chunk:2
+    parent_key: lex-fridman:p-7841:20261201:https://media.blubrry.com/takeituneasy/ins.blubrry.com/takeituneasy/lex_ai_daniel_kokotajlo.mp3
+    attempt_key: lex-fridman:p-7841:20261201:https://media.blubrry.com/takeituneasy/ins.blubrry.com/takeituneasy/lex_ai_daniel_kokotajlo.mp3:mimo:2026-12-02T18:11:30.384Z
+    provider: mimo
+    id: p-7841
+    source: lex-fridman
+    title: "#506 – Threat of Superintelligent AI and the Future of Human Civilization"
+    audio_url: https://media.blubrry.com/takeituneasy/ins.blubrry.com/takeituneasy/lex_ai_daniel_kokotajlo.mp3
+    task_id: b491a817-f926-40e3-9c08-ce36afae583d_2twhdbg630ve55osn4_b968a1996035482da8976a667c64b24b
+    submission_mode: data_uri
+    chunk_index: 2
+    chunk_count: 16
+    status: succeeded
+    retries: 0
+    submitted_at: 2026-12-02T18:11:30.384Z
+    updated_at: 2026-12-02T18:16:50.295Z
+    completed_at: 2026-12-02T18:16:50.295Z
+  - key: lex-fridman:p-7841:20261201:https://media.blubrry.com/takeituneasy/ins.blubrry.com/takeituneasy/lex_ai_daniel_kokotajlo.mp3:mimo:2026-12-02T18:11:30.384Z:chunk:3
+    parent_key: lex-fridman:p-7841:20261201:https://media.blubrry.com/takeituneasy/ins.blubrry.com/takeituneasy/lex_ai_daniel_kokotajlo.mp3
+    attempt_key: lex-fridman:p-7841:20261201:https://media.blubrry.com/takeituneasy/ins.blubrry.com/takeituneasy/lex_ai_daniel_kokotajlo.mp3:mimo:2026-12-02T18:11:30.384Z
+    provider: mimo
+    id: p-7841
+    source: lex-fridman
+    title: "#506 – Threat of Superintelligent AI and the Future of Human Civilization"
+    audio_url: https://media.blubrry.com/takeituneasy/ins.blubrry.com/takeituneasy/lex_ai_daniel_kokotajlo.mp3
+    task_id: 128f235c-d796-43af-a065-9684b98fc710_2twcesg630znsw91j4_755193cd743c4440908d2a0a7828f223
+    submission_mode: data_uri
+    chunk_index: 3
+    chunk_count: 16
+    status: succeeded
+    retries: 0
+    submitted_at: 2026-12-02T18:11:30.384Z
+    updated_at: 2026-12-02T18:18:23.823Z
+    completed_at: 2026-12-02T18:18:23.823Z
+  - key: lex-fridman:p-7841:20261201:https://media.blubrry.com/takeituneasy/ins.blubrry.com/takeituneasy/lex_ai_daniel_kokotajlo.mp3:mimo:2026-12-02T18:11:30.384Z:chunk:4
+    parent_key: lex-fridman:p-7841:20261201:https://media.blubrry.com/takeituneasy/ins.blubrry.com/takeituneasy/lex_ai_daniel_kokotajlo.mp3
+    attempt_key: lex-fridman:p-7841:20261201:https://media.blubrry.com/takeituneasy/ins.blubrry.com/takeituneasy/lex_ai_daniel_kokotajlo.mp3:mimo:2026-12-02T18:11:30.384Z
+    provider: mimo
+    id: p-7841
+    source: lex-fridman
+    title: "#506 – Threat of Superintelligent AI and the Future of Human Civilization"
+    audio_url: https://media.blubrry.com/takeituneasy/ins.blubrry.com/takeituneasy/lex_ai_daniel_kokotajlo.mp3
+    task_id: ade28d13-df8d-4ac8-8a3c-0dc525f8dcf2_2twbwog6314o1al62o_3a72263f25cf43779d4d556288a56322
+    submission_mode: data_uri
+    chunk_index: 4
+    chunk_count: 16
+    status: succeeded
+    retries: 0
+    submitted_at: 2026-12-02T18:11:30.384Z
+    updated_at: 2026-12-02T18:19:59.378Z
+    completed_at: 2026-12-02T18:19:59.378Z
+  - key: lex-fridman:p-7841:20261201:https://media.blubrry.com/takeituneasy/ins.blubrry.com/takeituneasy/lex_ai_daniel_kokotajlo.mp3:mimo:2026-12-02T18:11:30.384Z:chunk:5
+    parent_key: lex-fridman:p-7841:20261201:https://media.blubrry.com/takeituneasy/ins.blubrry.com/takeituneasy/lex_ai_daniel_kokotajlo.mp3
+    attempt_key: lex-fridman:p-7841:20261201:https://media.blubrry.com/takeituneasy/ins.blubrry.com/takeituneasy/lex_ai_daniel_kokotajlo.mp3:mimo:2026-12-02T18:11:30.384Z
+    provider: mimo
+    id: p-7841
+    source: lex-fridman
+    title: "#506 – Threat of Superintelligent AI and the Future of Human Civilization"
+    audio_url: https://media.blubrry.com/takeituneasy/ins.blubrry.com/takeituneasy/lex_ai_daniel_kokotajlo.mp3
+    task_id: e13ad171-fa98-43b7-ac69-c961fbbdcd00_2smzw6g6319s2jk1kw_ab35326edee94f88bb8f295c3d79f4b8
+    submission_mode: data_uri
+    chunk_index: 5
+    chunk_count: 16
+    status: succeeded
+    retries: 0
+    submitted_at: 2026-12-02T18:11:30.384Z
+    updated_at: 2026-12-02T18:21:45.447Z
+    completed_at: 2026-12-02T18:21:45.447Z
+  - key: lex-fridman:p-7841:20261201:https://media.blubrry.com/takeituneasy/ins.blubrry.com/takeituneasy/lex_ai_daniel_kokotajlo.mp3:mimo:2026-12-02T18:11:30.384Z:chunk:6
+    parent_key: lex-fridman:p-7841:20261201:https://media.blubrry.com/takeituneasy/ins.blubrry.com/takeituneasy/lex_ai_daniel_kokotajlo.mp3
+    attempt_key: lex-fridman:p-7841:20261201:https://media.blubrry.com/takeituneasy/ins.blubrry.com/takeituneasy/lex_ai_daniel_kokotajlo.mp3:mimo:2026-12-02T18:11:30.384Z
+    provider: mimo
+    id: p-7841
+    source: lex-fridman
+    title: "#506 – Threat of Superintelligent AI and the Future of Human Civilization"
+    audio_url: https://media.blubrry.com/takeituneasy/ins.blubrry.com/takeituneasy/lex_ai_daniel_kokotajlo.mp3
+    task_id: mimo:p-7841:6:2026-12-02T18:11:30.384Z
+    submission_mode: data_uri
+    chunk_index: 6
+    chunk_count: 16
+    status: succeeded
+    retries: 0
+    submitted_at: 2026-12-02T18:11:30.384Z
+    updated_at: 2026-12-02T18:22:07.230Z
+    completed_at: 2026-12-02T18:22:07.230Z
+  - key: lex-fridman:p-7841:20261201:https://media.blubrry.com/takeituneasy/ins.blubrry.com/takeituneasy/lex_ai_daniel_kokotajlo.mp3:mimo:2026-12-02T18:11:30.384Z:chunk:7
+    parent_key: lex-fridman:p-7841:20261201:https://media.blubrry.com/takeituneasy/ins.blubrry.com/takeituneasy/lex_ai_daniel_kokotajlo.mp3
+    attempt_key: lex-fridman:p-7841:20261201:https://media.blubrry.com/takeituneasy/ins.blubrry.com/takeituneasy/lex_ai_daniel_kokotajlo.mp3:mimo:2026-12-02T18:11:30.384Z
+    provider: mimo
+    id: p-7841
+    source: lex-fridman
+    title: "#506 – Threat of Superintelligent AI and the Future of Human Civilization"
+    audio_url: https://media.blubrry.com/takeituneasy/ins.blubrry.com/takeituneasy/lex_ai_daniel_kokotajlo.mp3
+    task_id: 60114a28-645e-4bc3-8b92-60d012f84ce8_2twhdbg631gmfs8gzk_081fca252ce24c04a76841497873dda8
+    submission_mode: data_uri
+    chunk_index: 7
+    chunk_count: 16
+    status: succeeded
+    retries: 0
+    submitted_at: 2026-12-02T18:11:30.384Z
+    updated_at: 2026-12-02T18:24:07.643Z
+    completed_at: 2026-12-02T18:24:07.643Z
+  - key: lex-fridman:p-7841:20261201:https://media.blubrry.com/takeituneasy/ins.blubrry.com/takeituneasy/lex_ai_daniel_kokotajlo.mp3:mimo:2026-12-02T18:11:30.384Z:chunk:8
+    parent_key: lex-fridman:p-7841:20261201:https://media.blubrry.com/takeituneasy/ins.blubrry.com/takeituneasy/lex_ai_daniel_kokotajlo.mp3
+    attempt_key: lex-fridman:p-7841:20261201:https://media.blubrry.com/takeituneasy/ins.blubrry.com/takeituneasy/lex_ai_daniel_kokotajlo.mp3:mimo:2026-12-02T18:11:30.384Z
+    provider: mimo
+    id: p-7841
+    source: lex-fridman
+    title: "#506 – Threat of Superintelligent AI and the Future of Human Civilization"
+    audio_url: https://media.blubrry.com/takeituneasy/ins.blubrry.com/takeituneasy/lex_ai_daniel_kokotajlo.mp3
+    task_id: 5d159ab5-4a61-4b9f-8c0e-695704aa56ab_2twcesg631n2fe66f4_55c4f205be254abbb71b528503f9177b
+    submission_mode: data_uri
+    chunk_index: 8
+    chunk_count: 16
+    status: succeeded
+    retries: 0
+    submitted_at: 2026-12-02T18:11:30.384Z
+    updated_at: 2026-12-02T18:25:09.927Z
+    completed_at: 2026-12-02T18:25:09.927Z
+  - key: lex-fridman:p-7841:20261201:https://media.blubrry.com/takeituneasy/ins.blubrry.com/takeituneasy/lex_ai_daniel_kokotajlo.mp3:mimo:2026-12-02T18:11:30.384Z:chunk:9
+    parent_key: lex-fridman:p-7841:20261201:https://media.blubrry.com/takeituneasy/ins.blubrry.com/takeituneasy/lex_ai_daniel_kokotajlo.mp3
+    attempt_key: lex-fridman:p-7841:20261201:https://media.blubrry.com/takeituneasy/ins.blubrry.com/takeituneasy/lex_ai_daniel_kokotajlo.mp3:mimo:2026-12-02T18:11:30.384Z
+    provider: mimo
+    id: p-7841
+    source: lex-fridman
+    title: "#506 – Threat of Superintelligent AI and the Future of Human Civilization"
+    audio_url: https://media.blubrry.com/takeituneasy/ins.blubrry.com/takeituneasy/lex_ai_daniel_kokotajlo.mp3
+    task_id: f910b297-7f81-4018-a341-e876dd01e311_2tvmokg631qee47qww_555988e9de9b4d5c8e0f998479882007
+    submission_mode: data_uri
+    chunk_index: 9
+    chunk_count: 16
+    status: succeeded
+    retries: 0
+    submitted_at: 2026-12-02T18:11:30.384Z
+    updated_at: 2026-12-02T18:26:25.013Z
+    completed_at: 2026-12-02T18:26:25.013Z
+  - key: lex-fridman:p-7841:20261201:https://media.blubrry.com/takeituneasy/ins.blubrry.com/takeituneasy/lex_ai_daniel_kokotajlo.mp3:mimo:2026-12-02T18:11:30.384Z:chunk:10
+    parent_key: lex-fridman:p-7841:20261201:https://media.blubrry.com/takeituneasy/ins.blubrry.com/takeituneasy/lex_ai_daniel_kokotajlo.mp3
+    attempt_key: lex-fridman:p-7841:20261201:https://media.blubrry.com/takeituneasy/ins.blubrry.com/takeituneasy/lex_ai_daniel_kokotajlo.mp3:mimo:2026-12-02T18:11:30.384Z
+    provider: mimo
+    id: p-7841
+    source: lex-fridman
+    title: "#506 – Threat of Superintelligent AI and the Future of Human Civilization"
+    audio_url: https://media.blubrry.com/takeituneasy/ins.blubrry.com/takeituneasy/lex_ai_daniel_kokotajlo.mp3
+    task_id: ed336cc3-7ef5-45f0-a996-d537e81f31d2_2twndfg631uf3pbdvk_7d5f13a2a0d94bc9bdea01789976a59e
+    submission_mode: data_uri
+    chunk_index: 10
+    chunk_count: 16
+    status: succeeded
+    retries: 0
+    submitted_at: 2026-12-02T18:11:30.384Z
+    updated_at: 2026-12-02T18:28:09.721Z
+    completed_at: 2026-12-02T18:28:09.721Z
+  - key: lex-fridman:p-7841:20261201:https://media.blubrry.com/takeituneasy/ins.blubrry.com/takeituneasy/lex_ai_daniel_kokotajlo.mp3:mimo:2026-12-02T18:11:30.384Z:chunk:11
+    parent_key: lex-fridman:p-7841:20261201:https://media.blubrry.com/takeituneasy/ins.blubrry.com/takeituneasy/lex_ai_daniel_kokotajlo.mp3
+    attempt_key: lex-fridman:p-7841:20261201:https://media.blubrry.com/takeituneasy/ins.blubrry.com/takeituneasy/lex_ai_daniel_kokotajlo.mp3:mimo:2026-12-02T18:11:30.384Z
+    provider: mimo
+    id: p-7841
+    source: lex-fridman
+    title: "#506 – Threat of Superintelligent AI and the Future of Human Civilization"
+    audio_url: https://media.blubrry.com/takeituneasy/ins.blubrry.com/takeituneasy/lex_ai_daniel_kokotajlo.mp3
+    task_id: cc661bfd-7322-42b1-8fcb-67a20a837fca_2twbwog63200v0os1s_803dd5f0898740e3adef0e590d64d621
+    submission_mode: data_uri
+    chunk_index: 11
+    chunk_count: 16
+    status: succeeded
+    retries: 0
+    submitted_at: 2026-12-02T18:11:30.384Z
+    updated_at: 2026-12-02T18:29:40.951Z
+    completed_at: 2026-12-02T18:29:40.951Z
+  - key: lex-fridman:p-7841:20261201:https://media.blubrry.com/takeituneasy/ins.blubrry.com/takeituneasy/lex_ai_daniel_kokotajlo.mp3:mimo:2026-12-02T18:11:30.384Z:chunk:12
+    parent_key: lex-fridman:p-7841:20261201:https://media.blubrry.com/takeituneasy/ins.blubrry.com/takeituneasy/lex_ai_daniel_kokotajlo.mp3
+    attempt_key: lex-fridman:p-7841:20261201:https://media.blubrry.com/takeituneasy/ins.blubrry.com/takeituneasy/lex_ai_daniel_kokotajlo.mp3:mimo:2026-12-02T18:11:30.384Z
+    provider: mimo
+    id: p-7841
+    source: lex-fridman
+    title: "#506 – Threat of Superintelligent AI and the Future of Human Civilization"
+    audio_url: https://media.blubrry.com/takeituneasy/ins.blubrry.com/takeituneasy/lex_ai_daniel_kokotajlo.mp3
+    task_id: efbcbe4b-b476-4626-a3a5-3126e5fcb2f5_2twflbg6324wn1mbcw_13e228b9224142d89ffbff550899c939
+    submission_mode: data_uri
+    chunk_index: 12
+    chunk_count: 16
+    status: succeeded
+    retries: 0
+    submitted_at: 2026-12-02T18:11:30.384Z
+    updated_at: 2026-12-02T18:31:02.824Z
+    completed_at: 2026-12-02T18:31:02.824Z
+  - key: lex-fridman:p-7841:20261201:https://media.blubrry.com/takeituneasy/ins.blubrry.com/takeituneasy/lex_ai_daniel_kokotajlo.mp3:mimo:2026-12-02T18:11:30.384Z:chunk:13
+    parent_key: lex-fridman:p-7841:20261201:https://media.blubrry.com/takeituneasy/ins.blubrry.com/takeituneasy/lex_ai_daniel_kokotajlo.mp3
+    attempt_key: lex-fridman:p-7841:20261201:https://media.blubrry.com/takeituneasy/ins.blubrry.com/takeituneasy/lex_ai_daniel_kokotajlo.mp3:mimo:2026-12-02T18:11:30.384Z
+    provider: mimo
+    id: p-7841
+    source: lex-fridman
+    title: "#506 – Threat of Superintelligent AI and the Future of Human Civilization"
+    audio_url: https://media.blubrry.com/takeituneasy/ins.blubrry.com/takeituneasy/lex_ai_daniel_kokotajlo.mp3
+    task_id: 916ea7db-6463-4180-acf8-4508116ef241_2twflbg6329aciu0hs_155348bc72da45a98ab8a0fc61a86dd6
+    submission_mode: data_uri
+    chunk_index: 13
+    chunk_count: 16
+    status: succeeded
+    retries: 0
+    submitted_at: 2026-12-02T18:11:30.384Z
+    updated_at: 2026-12-02T18:32:49.344Z
+    completed_at: 2026-12-02T18:32:49.344Z
+  - key: lex-fridman:p-7841:20261201:https://media.blubrry.com/takeituneasy/ins.blubrry.com/takeituneasy/lex_ai_daniel_kokotajlo.mp3:mimo:2026-12-02T18:11:30.384Z:chunk:14
+    parent_key: lex-fridman:p-7841:20261201:https://media.blubrry.com/takeituneasy/ins.blubrry.com/takeituneasy/lex_ai_daniel_kokotajlo.mp3
+    attempt_key: lex-fridman:p-7841:20261201:https://media.blubrry.com/takeituneasy/ins.blubrry.com/takeituneasy/lex_ai_daniel_kokotajlo.mp3:mimo:2026-12-02T18:11:30.384Z
+    provider: mimo
+    id: p-7841
+    source: lex-fridman
+    title: "#506 – Threat of Superintelligent AI and the Future of Human Civilization"
+    audio_url: https://media.blubrry.com/takeituneasy/ins.blubrry.com/takeituneasy/lex_ai_daniel_kokotajlo.mp3
+    task_id: 22db8596-fa57-4241-836d-d78e3dbaf15a_2twi0ug632eznz8lxc_5e165e5741e641118741acd5ea1f1599
+    submission_mode: data_uri
+    chunk_index: 14
+    chunk_count: 16
+    status: succeeded
+    retries: 0
+    submitted_at: 2026-12-02T18:11:30.384Z
+    updated_at: 2026-12-02T18:34:32.864Z
+    completed_at: 2026-12-02T18:34:32.864Z
+  - key: lex-fridman:p-7841:20261201:https://media.blubrry.com/takeituneasy/ins.blubrry.com/takeituneasy/lex_ai_daniel_kokotajlo.mp3:mimo:2026-12-02T18:11:30.384Z:chunk:15
+    parent_key: lex-fridman:p-7841:20261201:https://media.blubrry.com/takeituneasy/ins.blubrry.com/takeituneasy/lex_ai_daniel_kokotajlo.mp3
+    attempt_key: lex-fridman:p-7841:20261201:https://media.blubrry.com/takeituneasy/ins.blubrry.com/takeituneasy/lex_ai_daniel_kokotajlo.mp3:mimo:2026-12-02T18:11:30.384Z
+    provider: mimo
+    id: p-7841
+    source: lex-fridman
+    title: "#506 – Threat of Superintelligent AI and the Future of Human Civilization"
+    audio_url: https://media.blubrry.com/takeituneasy/ins.blubrry.com/takeituneasy/lex_ai_daniel_kokotajlo.mp3
+    task_id: e368be03-ace4-45cd-ac6a-17dae5a1c3a2_2twntlg632ki8ckkcg_3b37021c93224a3d8d5ba1a9f6f9ca3a
+    submission_mode: data_uri
+    chunk_index: 15
+    chunk_count: 16
+    status: succeeded
+    retries: 0
+    submitted_at: 2026-12-02T18:11:30.384Z
+    updated_at: 2026-12-02T18:34:55.197Z
+    completed_at: 2026-12-02T18:34:55.197Z
