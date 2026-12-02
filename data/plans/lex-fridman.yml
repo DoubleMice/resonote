@@ -1,15 +1,27 @@
 source: lex-fridman
-refreshed_at: 2026-12-01T18:12:01.728Z
+refreshed_at: 2026-12-02T03:04:11.068Z
 min_duration: 3600
 min_date: "20260101"
-total_candidates: 11
+total_candidates: 12
 done: 11
 pending: 0
-needs_transcript: 0
+needs_transcript: 1
 transcribing: 0
 transcribe_failed: 0
 downloaded: 0
 episodes:
+  - id: p-7841
+    guid: https://lexfridman.com/?p=7841
+    title: "#506 – Threat of Superintelligent AI and the Future of Human Civilization"
+    duration: 13681
+    published: Tue, 01 Dec 2026 22:43:29 +0000
+    published_sort: "20261201"
+    first_seen_at: 2026-12-02T03:04:11.068Z
+    url: https://lexfridman.com/daniel-kokotajlo/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=daniel-kokotajlo
+    audio_url: https://media.blubrry.com/takeituneasy/ins.blubrry.com/takeituneasy/lex_ai_daniel_kokotajlo.mp3
+    image: https://lexfridman.com/wordpress/wp-content/uploads/powerpress/lex_fridman_podcast_cover_3000.jpg
+    status: needs_transcript
+    priority: 1
   - id: p-7826
     guid: https://lexfridman.com/?p=7826
     title: "#505 – GTA 6, Crime, Jewel Heists, Prison, Corrupt Cops, Mafia, Miami &#038; Money"
