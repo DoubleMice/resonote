@@ -41578,3 +41578,173 @@ jobs:
     submitted_at: 2026-12-02T18:11:30.384Z
     updated_at: 2026-12-02T18:34:55.197Z
     completed_at: 2026-12-02T18:34:55.197Z
+  - key: latepost:afa991a9-cbf3-4e71-865a-294632eac334:20261202:https://aphid.fireside.fm/d/1437767933/19a49f52-28ee-4e25-b8e9-4f0ee70917e0/afa991a9-cbf3-4e71-865a-294632eac334.mp3:mimo:2026-12-03T18:36:13.720Z:chunk:0
+    parent_key: latepost:afa991a9-cbf3-4e71-865a-294632eac334:20261202:https://aphid.fireside.fm/d/1437767933/19a49f52-28ee-4e25-b8e9-4f0ee70917e0/afa991a9-cbf3-4e71-865a-294632eac334.mp3
+    attempt_key: latepost:afa991a9-cbf3-4e71-865a-294632eac334:20261202:https://aphid.fireside.fm/d/1437767933/19a49f52-28ee-4e25-b8e9-4f0ee70917e0/afa991a9-cbf3-4e71-865a-294632eac334.mp3:mimo:2026-12-03T18:36:13.720Z
+    provider: mimo
+    id: afa991a9-cbf3-4e71-865a-294632eac334
+    source: latepost
+    title: "192: 直击AI数学冲击：瘫坐、投怀、反击，人类还剩什么？"
+    audio_url: https://aphid.fireside.fm/d/1437767933/19a49f52-28ee-4e25-b8e9-4f0ee70917e0/afa991a9-cbf3-4e71-865a-294632eac334.mp3
+    task_id: bf09553d-b535-47d4-ae45-df8acb950948_2u6erug66n79b8cyyo_f3d7929164684a76aaf81061569c72d7
+    submission_mode: data_uri
+    chunk_index: 0
+    chunk_count: 5
+    status: succeeded
+    retries: 0
+    submitted_at: 2026-12-03T18:36:13.720Z
+    updated_at: 2026-12-03T18:37:51.710Z
+    completed_at: 2026-12-03T18:37:51.710Z
+  - key: latepost:afa991a9-cbf3-4e71-865a-294632eac334:20261202:https://aphid.fireside.fm/d/1437767933/19a49f52-28ee-4e25-b8e9-4f0ee70917e0/afa991a9-cbf3-4e71-865a-294632eac334.mp3:mimo:2026-12-03T18:36:13.720Z:chunk:1
+    parent_key: latepost:afa991a9-cbf3-4e71-865a-294632eac334:20261202:https://aphid.fireside.fm/d/1437767933/19a49f52-28ee-4e25-b8e9-4f0ee70917e0/afa991a9-cbf3-4e71-865a-294632eac334.mp3
+    attempt_key: latepost:afa991a9-cbf3-4e71-865a-294632eac334:20261202:https://aphid.fireside.fm/d/1437767933/19a49f52-28ee-4e25-b8e9-4f0ee70917e0/afa991a9-cbf3-4e71-865a-294632eac334.mp3:mimo:2026-12-03T18:36:13.720Z
+    provider: mimo
+    id: afa991a9-cbf3-4e71-865a-294632eac334
+    source: latepost
+    title: "192: 直击AI数学冲击：瘫坐、投怀、反击，人类还剩什么？"
+    audio_url: https://aphid.fireside.fm/d/1437767933/19a49f52-28ee-4e25-b8e9-4f0ee70917e0/afa991a9-cbf3-4e71-865a-294632eac334.mp3
+    task_id: 6c48c406-f39c-4085-b348-05885bc9860c_2twhdbg66nbkxz93b4_df09d15dea4e41329724f9b319821222
+    submission_mode: data_uri
+    chunk_index: 1
+    chunk_count: 5
+    status: succeeded
+    retries: 0
+    submitted_at: 2026-12-03T18:36:13.720Z
+    updated_at: 2026-12-03T18:38:59.011Z
+    completed_at: 2026-12-03T18:38:59.011Z
+  - key: latepost:afa991a9-cbf3-4e71-865a-294632eac334:20261202:https://aphid.fireside.fm/d/1437767933/19a49f52-28ee-4e25-b8e9-4f0ee70917e0/afa991a9-cbf3-4e71-865a-294632eac334.mp3:mimo:2026-12-03T18:36:13.720Z:chunk:2
+    parent_key: latepost:afa991a9-cbf3-4e71-865a-294632eac334:20261202:https://aphid.fireside.fm/d/1437767933/19a49f52-28ee-4e25-b8e9-4f0ee70917e0/afa991a9-cbf3-4e71-865a-294632eac334.mp3
+    attempt_key: latepost:afa991a9-cbf3-4e71-865a-294632eac334:20261202:https://aphid.fireside.fm/d/1437767933/19a49f52-28ee-4e25-b8e9-4f0ee70917e0/afa991a9-cbf3-4e71-865a-294632eac334.mp3:mimo:2026-12-03T18:36:13.720Z
+    provider: mimo
+    id: afa991a9-cbf3-4e71-865a-294632eac334
+    source: latepost
+    title: "192: 直击AI数学冲击：瘫坐、投怀、反击，人类还剩什么？"
+    audio_url: https://aphid.fireside.fm/d/1437767933/19a49f52-28ee-4e25-b8e9-4f0ee70917e0/afa991a9-cbf3-4e71-865a-294632eac334.mp3
+    task_id: d4dc7169-4963-41eb-8b7d-d796ff400840_2sn09gg66nf6k2vbwg_a290fe6053e946b49b8cdf36c9c7b746
+    submission_mode: data_uri
+    chunk_index: 2
+    chunk_count: 5
+    status: succeeded
+    retries: 0
+    submitted_at: 2026-12-03T18:36:13.720Z
+    updated_at: 2026-12-03T18:40:31.281Z
+    completed_at: 2026-12-03T18:40:31.281Z
+  - key: latepost:afa991a9-cbf3-4e71-865a-294632eac334:20261202:https://aphid.fireside.fm/d/1437767933/19a49f52-28ee-4e25-b8e9-4f0ee70917e0/afa991a9-cbf3-4e71-865a-294632eac334.mp3:mimo:2026-12-03T18:36:13.720Z:chunk:3
+    parent_key: latepost:afa991a9-cbf3-4e71-865a-294632eac334:20261202:https://aphid.fireside.fm/d/1437767933/19a49f52-28ee-4e25-b8e9-4f0ee70917e0/afa991a9-cbf3-4e71-865a-294632eac334.mp3
+    attempt_key: latepost:afa991a9-cbf3-4e71-865a-294632eac334:20261202:https://aphid.fireside.fm/d/1437767933/19a49f52-28ee-4e25-b8e9-4f0ee70917e0/afa991a9-cbf3-4e71-865a-294632eac334.mp3:mimo:2026-12-03T18:36:13.720Z
+    provider: mimo
+    id: afa991a9-cbf3-4e71-865a-294632eac334
+    source: latepost
+    title: "192: 直击AI数学冲击：瘫坐、投怀、反击，人类还剩什么？"
+    audio_url: https://aphid.fireside.fm/d/1437767933/19a49f52-28ee-4e25-b8e9-4f0ee70917e0/afa991a9-cbf3-4e71-865a-294632eac334.mp3
+    task_id: 7abc2f4b-6c6c-4e8a-85c0-148042a17fa5_2sn0n2g66nk4daig3k_d78602f806a14fe0b245473787b1a5dd
+    submission_mode: data_uri
+    chunk_index: 3
+    chunk_count: 5
+    status: succeeded
+    retries: 0
+    submitted_at: 2026-12-03T18:36:13.720Z
+    updated_at: 2026-12-03T18:41:57.001Z
+    completed_at: 2026-12-03T18:41:57.001Z
+  - key: latepost:afa991a9-cbf3-4e71-865a-294632eac334:20261202:https://aphid.fireside.fm/d/1437767933/19a49f52-28ee-4e25-b8e9-4f0ee70917e0/afa991a9-cbf3-4e71-865a-294632eac334.mp3:mimo:2026-12-03T18:36:13.720Z:chunk:4
+    parent_key: latepost:afa991a9-cbf3-4e71-865a-294632eac334:20261202:https://aphid.fireside.fm/d/1437767933/19a49f52-28ee-4e25-b8e9-4f0ee70917e0/afa991a9-cbf3-4e71-865a-294632eac334.mp3
+    attempt_key: latepost:afa991a9-cbf3-4e71-865a-294632eac334:20261202:https://aphid.fireside.fm/d/1437767933/19a49f52-28ee-4e25-b8e9-4f0ee70917e0/afa991a9-cbf3-4e71-865a-294632eac334.mp3:mimo:2026-12-03T18:36:13.720Z
+    provider: mimo
+    id: afa991a9-cbf3-4e71-865a-294632eac334
+    source: latepost
+    title: "192: 直击AI数学冲击：瘫坐、投怀、反击，人类还剩什么？"
+    audio_url: https://aphid.fireside.fm/d/1437767933/19a49f52-28ee-4e25-b8e9-4f0ee70917e0/afa991a9-cbf3-4e71-865a-294632eac334.mp3
+    task_id: 62a40211-35cf-44bb-856d-8f013ee8e99c_2twkiog66nop3zw1s0_f985a25edcb24747a9506238f70544fb
+    submission_mode: data_uri
+    chunk_index: 4
+    chunk_count: 5
+    status: succeeded
+    retries: 0
+    submitted_at: 2026-12-03T18:36:13.720Z
+    updated_at: 2026-12-03T18:42:24.168Z
+    completed_at: 2026-12-03T18:42:24.168Z
+  - key: unchained:295bdb2e-ee80-11f1-bfb0-e3de170315bd:20261202:https://pdrl.fm/98e0b1/traffic.megaphone.fm/LSHML1517622445.mp3:mimo:2026-12-03T18:42:24.774Z:chunk:0
+    parent_key: unchained:295bdb2e-ee80-11f1-bfb0-e3de170315bd:20261202:https://pdrl.fm/98e0b1/traffic.megaphone.fm/LSHML1517622445.mp3
+    attempt_key: unchained:295bdb2e-ee80-11f1-bfb0-e3de170315bd:20261202:https://pdrl.fm/98e0b1/traffic.megaphone.fm/LSHML1517622445.mp3:mimo:2026-12-03T18:42:24.774Z
+    provider: mimo
+    id: 295bdb2e-ee80-11f1-bfb0-e3de170315bd
+    source: unchained
+    title: How Anthropic's New Lattice Attack Will Spur the Internet to Become More Like Blockchains
+    audio_url: https://pdrl.fm/98e0b1/traffic.megaphone.fm/LSHML1517622445.mp3
+    task_id: 5ed743cb-bc4a-42fb-bd2c-d2d2e60edd85_2twpyxg66nrag8g3y8_43cd4448fd3049869fc5400a6cfa655d
+    submission_mode: data_uri
+    chunk_index: 0
+    chunk_count: 5
+    status: succeeded
+    retries: 0
+    submitted_at: 2026-12-03T18:42:24.774Z
+    updated_at: 2026-12-03T18:43:45.666Z
+    completed_at: 2026-12-03T18:43:45.666Z
+  - key: unchained:295bdb2e-ee80-11f1-bfb0-e3de170315bd:20261202:https://pdrl.fm/98e0b1/traffic.megaphone.fm/LSHML1517622445.mp3:mimo:2026-12-03T18:42:24.774Z:chunk:1
+    parent_key: unchained:295bdb2e-ee80-11f1-bfb0-e3de170315bd:20261202:https://pdrl.fm/98e0b1/traffic.megaphone.fm/LSHML1517622445.mp3
+    attempt_key: unchained:295bdb2e-ee80-11f1-bfb0-e3de170315bd:20261202:https://pdrl.fm/98e0b1/traffic.megaphone.fm/LSHML1517622445.mp3:mimo:2026-12-03T18:42:24.774Z
+    provider: mimo
+    id: 295bdb2e-ee80-11f1-bfb0-e3de170315bd
+    source: unchained
+    title: How Anthropic's New Lattice Attack Will Spur the Internet to Become More Like Blockchains
+    audio_url: https://pdrl.fm/98e0b1/traffic.megaphone.fm/LSHML1517622445.mp3
+    task_id: f22b8891-ca97-4deb-a92c-183991050816_2tvtwng66nuiwqb9q8_a83d1f70121749dba33d6f22dfabafe0
+    submission_mode: data_uri
+    chunk_index: 1
+    chunk_count: 5
+    status: succeeded
+    retries: 0
+    submitted_at: 2026-12-03T18:42:24.774Z
+    updated_at: 2026-12-03T18:45:06.787Z
+    completed_at: 2026-12-03T18:45:06.787Z
+  - key: unchained:295bdb2e-ee80-11f1-bfb0-e3de170315bd:20261202:https://pdrl.fm/98e0b1/traffic.megaphone.fm/LSHML1517622445.mp3:mimo:2026-12-03T18:42:24.774Z:chunk:2
+    parent_key: unchained:295bdb2e-ee80-11f1-bfb0-e3de170315bd:20261202:https://pdrl.fm/98e0b1/traffic.megaphone.fm/LSHML1517622445.mp3
+    attempt_key: unchained:295bdb2e-ee80-11f1-bfb0-e3de170315bd:20261202:https://pdrl.fm/98e0b1/traffic.megaphone.fm/LSHML1517622445.mp3:mimo:2026-12-03T18:42:24.774Z
+    provider: mimo
+    id: 295bdb2e-ee80-11f1-bfb0-e3de170315bd
+    source: unchained
+    title: How Anthropic's New Lattice Attack Will Spur the Internet to Become More Like Blockchains
+    audio_url: https://pdrl.fm/98e0b1/traffic.megaphone.fm/LSHML1517622445.mp3
+    task_id: cbad4e50-0ff5-4ee4-bb44-b6dac46d3108_2twr8zg66nyv7t7bpc_08d1cd44ad18443e84110653dfef43bc
+    submission_mode: data_uri
+    chunk_index: 2
+    chunk_count: 5
+    status: succeeded
+    retries: 0
+    submitted_at: 2026-12-03T18:42:24.774Z
+    updated_at: 2026-12-03T18:46:30.478Z
+    completed_at: 2026-12-03T18:46:30.478Z
+  - key: unchained:295bdb2e-ee80-11f1-bfb0-e3de170315bd:20261202:https://pdrl.fm/98e0b1/traffic.megaphone.fm/LSHML1517622445.mp3:mimo:2026-12-03T18:42:24.774Z:chunk:3
+    parent_key: unchained:295bdb2e-ee80-11f1-bfb0-e3de170315bd:20261202:https://pdrl.fm/98e0b1/traffic.megaphone.fm/LSHML1517622445.mp3
+    attempt_key: unchained:295bdb2e-ee80-11f1-bfb0-e3de170315bd:20261202:https://pdrl.fm/98e0b1/traffic.megaphone.fm/LSHML1517622445.mp3:mimo:2026-12-03T18:42:24.774Z
+    provider: mimo
+    id: 295bdb2e-ee80-11f1-bfb0-e3de170315bd
+    source: unchained
+    title: How Anthropic's New Lattice Attack Will Spur the Internet to Become More Like Blockchains
+    audio_url: https://pdrl.fm/98e0b1/traffic.megaphone.fm/LSHML1517622445.mp3
+    task_id: 1c72350b-932f-4fe0-9c27-25559d38168b_2twgztg66o3ceib3eo_7c27a0992a024e65a7cf4c3878e7beca
+    submission_mode: data_uri
+    chunk_index: 3
+    chunk_count: 5
+    status: succeeded
+    retries: 0
+    submitted_at: 2026-12-03T18:42:24.774Z
+    updated_at: 2026-12-03T18:47:22.098Z
+    completed_at: 2026-12-03T18:47:22.098Z
+  - key: unchained:295bdb2e-ee80-11f1-bfb0-e3de170315bd:20261202:https://pdrl.fm/98e0b1/traffic.megaphone.fm/LSHML1517622445.mp3:mimo:2026-12-03T18:42:24.774Z:chunk:4
+    parent_key: unchained:295bdb2e-ee80-11f1-bfb0-e3de170315bd:20261202:https://pdrl.fm/98e0b1/traffic.megaphone.fm/LSHML1517622445.mp3
+    attempt_key: unchained:295bdb2e-ee80-11f1-bfb0-e3de170315bd:20261202:https://pdrl.fm/98e0b1/traffic.megaphone.fm/LSHML1517622445.mp3:mimo:2026-12-03T18:42:24.774Z
+    provider: mimo
+    id: 295bdb2e-ee80-11f1-bfb0-e3de170315bd
+    source: unchained
+    title: How Anthropic's New Lattice Attack Will Spur the Internet to Become More Like Blockchains
+    audio_url: https://pdrl.fm/98e0b1/traffic.megaphone.fm/LSHML1517622445.mp3
+    task_id: 0eee1b28-5cfc-478a-ba4e-4ce539383136_2twk4tg66o63fs1ssg_73b098e0b47f450c8567b56a8fce2e18
+    submission_mode: data_uri
+    chunk_index: 4
+    chunk_count: 5
+    status: succeeded
+    retries: 0
+    submitted_at: 2026-12-03T18:42:24.774Z
+    updated_at: 2026-12-03T18:47:53.548Z
+    completed_at: 2026-12-03T18:47:53.548Z

@@ -1,11 +1,11 @@
 source: unchained
-refreshed_at: 2026-12-03T03:04:08.562Z
+refreshed_at: 2026-12-03T18:36:12.290Z
 min_duration: 3300
 min_date: "20261112"
 total_candidates: 6
 done: 5
 pending: 0
-needs_transcript: 1
+needs_transcript: 0
 transcribing: 0
 transcribe_failed: 0
 downloaded: 0
@@ -104,8 +104,12 @@ episodes:
       🔍 01:01:59 Why Justin wants AI labs to publish zero-knowledge proofs of major breaks
 
       Learn more about your ad choices. Visit megaphone.fm/adchoices
-    status: needs_transcript
+    status: failed
     priority: 1
+    transcript_provider: mimo
+    transcript_submitted_at: 2026-12-03T18:42:24.774Z
+    transcript_job_id: 5ed743cb-bc4a-42fb-bd2c-d2d2e60edd85_2twpyxg66nrag8g3y8_43cd4448fd3049869fc5400a6cfa655d,f22b8891-ca97-4deb-a92c-183991050816_2tvtwng66nuiwqb9q8_a83d1f70121749dba33d6f22dfabafe0,cbad4e50-0ff5-4ee4-bb44-b6dac46d3108_2twr8zg66nyv7t7bpc_08d1cd44ad18443e84110653dfef43bc,1c72350b-932f-4fe0-9c27-25559d38168b_2twgztg66o3ceib3eo_7c27a0992a024e65a7cf4c3878e7beca,0eee1b28-5cfc-478a-ba4e-4ce539383136_2twk4tg66o63fs1ssg_73b098e0b47f450c8567b56a8fce2e18
+    transcript_completed_at: 2026-12-03T18:47:53.548Z
   - id: b3b5a62e-e8f4-11f1-b82a-c3a1913aa16f
     guid: b3b5a62e-e8f4-11f1-b82a-c3a1913aa16f
     title: "Uneasy Money: Why Freezing North Korea's $6.4B Binance Haul Gets Harder With Every Hop"
