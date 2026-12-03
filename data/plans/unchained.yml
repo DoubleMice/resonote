@@ -1,15 +1,111 @@
 source: unchained
-refreshed_at: 2026-12-02T18:11:28.789Z
+refreshed_at: 2026-12-03T03:04:08.562Z
 min_duration: 3300
-min_date: "20261111"
+min_date: "20261112"
 total_candidates: 6
-done: 6
+done: 5
 pending: 0
-needs_transcript: 0
+needs_transcript: 1
 transcribing: 0
 transcribe_failed: 0
 downloaded: 0
 episodes:
+  - id: 295bdb2e-ee80-11f1-bfb0-e3de170315bd
+    guid: 295bdb2e-ee80-11f1-bfb0-e3de170315bd
+    title: How Anthropic's New Lattice Attack Will Spur the Internet to Become More Like Blockchains
+    duration: 3963
+    published: Wed, 02 Dec 2026 21:11:23 -0000
+    published_sort: "20261202"
+    first_seen_at: 2026-12-03T03:04:08.557Z
+    url: https://pdrl.fm/98e0b1/traffic.megaphone.fm/LSHML1517622445.mp3
+    audio_url: https://pdrl.fm/98e0b1/traffic.megaphone.fm/LSHML1517622445.mp3
+    image: https://megaphone-images.spotifycdn.com/podcasts/295bdb2e-ee80-11f1-bfb0-e3de170315bd/image/bba780fc69c16e27168989b9ff35a2f9.png?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress
+    summary: >-
+      An unreleased Anthropic model found a quantum attack on the math behind NIST's post-quantum standards. Justin
+      Drake on why its "galactic" numbers may not stay that way.
+
+
+      ========================================================
+
+
+      Thank you to our sponsor!
+
+        Already Have a Crypto-Backed Loan? Get a Better Rate with Arch Lending.
+
+      Arch Lending can beat your current crypto-backed loan interest rate by up to 2%, subject to eligibility. Plus,
+      refinance an eligible third-party loan by November 30 and pay no Arch origination fee. Use code SwitchToArch to
+      explore refinancing. Terms and eligibility apply.
+
+
+      Explore Refinancing
+
+
+      ========================================================
+
+
+      An unreleased Anthropic model has produced a quantum attack on MLWE, the assumption behind ML-KEM and ML-DSA, the
+      post-quantum standards NIST spent a decade building and much of the internet already uses. The attack cannot be
+      executed today, but Anthropic has already cut its runtime from roughly 2^10,000 to 2^1,000.
+
+
+      Justin Drake, researcher at the Ethereum Foundation, tells Laura Shin why those numbers may not stay galactic, why
+      "harvest now, decrypt later" puts encrypted traffic on the clock, and why he now calls hash-based signatures a
+      no-brainer.
+
+
+      He also lays out why Ethereum renamed its post-quantum work PQAI and pulled it forward to the I* fork, which is
+      scheduled for mid-2028, what went wrong inside the CIRG disclosure group, and why AI labs should publish
+      zero-knowledge proofs of catastrophic breaks. The next threat to crypto's cryptography may come from a model, not
+      a quantum computer.
+
+
+      Host:
+
+        Laura Shin - Founder, CEO and Host of Unchained
+
+      Guest:
+
+        Justin Drake - Researcher at the Ethereum Foundation
+
+      Timestamps
+
+
+      🎬 00:00 Intro
+
+
+      🧠 01:18 Why Justin says Anthropic's MLWE attack opens a new era of AI cryptanalysis
+
+
+      🌐 05:38 Who relies on ML-KEM and ML-DSA, and what 'harvest now, decrypt later' means
+
+
+      🧮 13:18 Why a 'galactic' attack could turn practical as Anthropic trims the constants
+
+
+      📣 20:52 Arch Lending: Refinance your crypto-backed loan and use code SwitchToArch at
+      https://unchainedcrypto.com/go/arch-podcast-sn
+
+
+      🔐 22:22 How lattice cryptography works and why Ethereum bet on hash functions instead
+
+
+      ⛓️ 34:20 Why Justin calls hash-based signatures a 'no-brainer' after the lattice attack
+
+
+      🤖 39:52 Why Ethereum now plans for an AI-found classical break before Q-Day
+
+
+      🔑 50:38 Why Justin hopes every blockchain converges on one hash-based signature standard
+
+
+      🚨 56:21 Inside CIRG: how Anthropic's lattice disclosure happened and why rumors spread
+
+
+      🔍 01:01:59 Why Justin wants AI labs to publish zero-knowledge proofs of major breaks
+
+      Learn more about your ad choices. Visit megaphone.fm/adchoices
+    status: needs_transcript
+    priority: 1
   - id: b3b5a62e-e8f4-11f1-b82a-c3a1913aa16f
     guid: b3b5a62e-e8f4-11f1-b82a-c3a1913aa16f
     title: "Uneasy Money: Why Freezing North Korea's $6.4B Binance Haul Gets Harder With Every Hop"
@@ -543,100 +639,3 @@ episodes:
     transcript_job_id: 220b76ae-9e28-42ba-a680-c1e7b68adb8b_2twso4g4mw25uoham8_59c0c947662143cd8fd78db00e6b91d6,c3a95b16-43f7-44c5-b5fb-3fcea1643942_2u6c3tg4mw927pxibk_65d6fc114e3145dbb5debb4ed44d2b61,3c1a679e-21db-40d7-9abd-fc5ebb11f4c9_2twbikg4mwfaj2dslc_047dc49b0c644e3a95c69cf63ffbbc44,ca11f42a-269b-41ac-9cd0-0a5de5ab8ca0_2twtlng4mwl02ihrls_a179acbe10c84c71b76aace52ff8e093,a43097f6-51a1-463e-be9d-cf61ee5e4049_2u6bzeg4mwnfs8c2kg_4e3794fccd044a01bb20dd3023ba9c4b,120b2af0-6955-4319-8d5e-f21cc4e427a4_2twt87g4mwqkq3idj4_44409e8d71e344968dff060f81514428
     transcript_submitted_at: 2026-11-18T03:35:58.447Z
     transcript_completed_at: 2026-11-18T03:44:03.234Z
-  - id: 517d5018-dd6b-11f1-a60d-2bc1d7680ae1
-    guid: 517d5018-dd6b-11f1-a60d-2bc1d7680ae1
-    title: Why Bitwise's CIO Says the Blue Wave Won't Derail Crypto's Bull Market
-    duration: 3395
-    published: Wed, 11 Nov 2026 01:00:00 -0000
-    published_sort: "20261111"
-    first_seen_at: 2026-11-11T03:02:33.842Z
-    url: https://pdrl.fm/98e0b1/traffic.megaphone.fm/LSHML8203108490.mp3
-    audio_url: https://pdrl.fm/98e0b1/traffic.megaphone.fm/LSHML8203108490.mp3
-    image: https://megaphone-images.spotifycdn.com/podcasts/517d5018-dd6b-11f1-a60d-2bc1d7680ae1/image/4f5681e990d2f5bac85e6bdde7922588.png?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress
-    summary: >-
-      Bitwise CIO Matt Hougan says crypto bottomed in June, argues the blue wave may not matter, and lays out the math
-      behind Bitcoin at $1.6 million.
-
-
-      ========================================================
-
-
-      Thank you to our sponsor!
-
-        Put your crypto to work with Nexo: earn daily interest or borrow funds against your assets on one platform trusted by more than 10 million clients.
-
-      Find out more at ⁠⁠⁠⁠⁠⁠⁠⁠https://unchainedcrypto.com/go/nexo-podcast-sn⁠⁠⁠⁠⁠⁠⁠⁠.
-
-
-      Geo-restrictions, eligibility and terms apply.
-
-
-      ========================================================
-
-
-      Crypto just absorbed the biggest hack in its history, a $6.3 billion theft from Binance, plus a Democratic sweep
-      of Congress that dims the odds for the Clarity Act. Bitcoin barely flinched.
-
-
-      Matt Hougan, Chief Investment Officer of Bitwise, tells Laura Shin why he thinks the market bottomed in June and
-      why bad news has stopped mattering. He lays out three AI scenarios he says all end well for Bitcoin, why
-      institutions aren't asking about hacks, and why the average Bitwise client only allocates after eight meetings.
-
-
-      They also cover the quantum threat to Satoshi's coins, why a few dozen public companies opted out of tokenized
-      trading, Hyperliquid as the Amazon of finance, and whether to own Bitcoin or Zcash. Hougan closes with the
-      store-of-value math behind Bitwise's call for a $1.6 million Bitcoin by 2036, a forecast more bullish than
-      JPMorgan's.
-
-
-      Host:
-
-        ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠Laura Shin⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠, Host / Unchained
-
-      Guest:
-
-        Matt Hougan - Chief Investment Officer of Bitwise
-
-      Timestamps
-
-
-      🎬 00:00 Intro
-
-
-      📈 00:56 Why Matt thinks crypto bottomed in June and bad news stopped mattering
-
-
-      🤖 02:53 Why Matt says every AI scenario, boom or bust, ends well for Bitcoin
-
-
-      💰 10:14 Nexo: Generate daily interest on your crypto or borrow funds against your assets at
-      https://unchainedcrypto.com/go/nexo-podcast-yt
-
-
-      🏛️ 10:31 What the Democratic blue wave means for crypto and why DeFi is most at risk
-
-
-      🔐 17:18 Why institutions aren't worried about hacks, and Bitwise's 'rule of 8'
-
-
-      ⚛️ 24:07 Quantum: why Satoshi's coins are the risk that keeps Matt up at night
-
-
-      📊 27:04 Why companies are opting out of tokenized stocks, and NYSE's Avalanche pick
-
-
-      🛒 35:44 How Hyperliquid echoes Amazon, and the risk of a US-only money internet
-
-
-      🚀 42:14 The store-of-value math behind Bitwise's $1.6 million Bitcoin call
-
-
-      🛡️ 49:00 Bitcoin or Zcash? Why Matt would own both, plus which tokenomics work
-
-      Learn more about your ad choices. Visit megaphone.fm/adchoices
-    status: generated
-    priority: 1
-    transcript_provider: mimo
-    transcript_job_id: 7fb5bb02-db79-4ec3-8539-f4389ed45a4a_2twcmig4n1oqb817gg_7a9808d1b1d84c23bcadacb41c9e14e6,bac5584e-548d-4e47-ba20-7e40c6cf5ee9_2twledg4n1udjedn28_89c5377c8cd14ac998c8b30688c70132,a1cdb4a9-adbb-4d9a-94cc-85efbeac12b1_2sn102g4n1z28nz2tc_434185c71da74435a30f5d5ee5a6893d,97510f23-3796-4dd5-bd95-e5a3ca71cd7c_2twg8wg4n20fokvhts_eec2bbebcb2d4e2cbf5979c286708a2c
-    transcript_submitted_at: 2026-11-18T04:39:03.706Z
-    transcript_completed_at: 2026-11-18T04:43:54.808Z
