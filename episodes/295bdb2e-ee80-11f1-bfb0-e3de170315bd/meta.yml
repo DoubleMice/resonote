@@ -1,0 +1,30 @@
+title: Anthropic 的格密码攻击，会让互联网更像区块链吗？
+guest: Justin Drake
+guest_role: 以太坊基金会研究员
+tags:
+  - ai-safety
+  - ai-research
+  - interview
+  - researcher
+  - technical
+summary: |
+  以太坊基金会研究员 Justin Drake 解读 Anthropic 针对格密码的理论量子攻击，说明其现实限制、长期保密风险和可能的替代方案。他还讨论以太坊如何同时准备量子与 AI 驱动的密码分析风险，以及重大漏洞应如何协调披露。
+core_ideas:
+  - 新攻击涉及 MLWE 和两项后量子标准，但当前资源要求极高，尚无法实际实施。
+  - 长期保密的通信可能面临先收集密文、以后解密的风险，前提是未来攻击足够实用。
+  - Drake 倾向用哈希签名替代格签名；加密则需要 FrodoKEM 或 HQC 等其他选择。
+  - 以太坊同时考虑量子计算和 AI 发现经典攻击的风险，迁移时间仍需社区协调。
+  - Drake 支持开放研究，并建议对灾难性密码突破采取兼顾预警与安全的披露方式。
+id: 295bdb2e-ee80-11f1-bfb0-e3de170315bd
+source: unchained
+source_title: How Anthropic's New Lattice Attack Will Spur the Internet to Become More Like Blockchains
+published: 2026-12
+published_sort: "20261202"
+duration: 1h6m
+url: https://pdrl.fm/98e0b1/traffic.megaphone.fm/LSHML1517622445.mp3
+status: generated
+article_path: episodes/295bdb2e-ee80-11f1-bfb0-e3de170315bd/article.html
+base: /episodes/295bdb2e-ee80-11f1-bfb0-e3de170315bd/
+visual_notes: false
+thumbnail: https://megaphone-images.spotifycdn.com/podcasts/295bdb2e-ee80-11f1-bfb0-e3de170315bd/image/bba780fc69c16e27168989b9ff35a2f9.png?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress
+generated_at: 2026-12-04T18:36:39.010Z

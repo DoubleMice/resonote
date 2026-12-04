@@ -1,0 +1,29 @@
+title: 区块链为何急需应对 AI 与量子计算带来的密码学风险
+guest: Justin Drake、Alex Pruden
+guest_role: 以太坊基金会研究员；Project Eleven 联合创始人兼首席执行官
+tags:
+  - interview
+  - technical
+  - ai-safety
+summary: >
+  Justin Drake 和 Alex Pruden 讨论 AI
+  可能发现的密码学攻击为何威胁区块链交易授权，以及公开信息不足带来的不确定性。两人分析大型托管机构的短期防护、后量子迁移的工程难题，以及以太坊、比特币和隐私协议面临的不同取舍。
+core_ideas:
+  - 椭圆曲线攻击若足以从公钥推算私钥，可能危及资产授权；攻击是否可用以及成本仍存在分歧。
+  - Drake 建议大型托管机构尽快迁移到未暴露公钥的新地址，并认为多数普通持有人短期内无需立即行动。
+  - 后量子迁移需要钱包和基础设施配合，也需要在未来能够切换受到挑战的密码方案。
+  - 以太坊正在重新安排升级优先级；Drake 对提速更乐观，Pruden 强调工程和验证所需时间。
+  - 隐私池可能使滥发更难察觉，但隐私也能减少针对用户的攻击；替代其复杂密码功能仍有困难。
+id: 6a9675e2-f004-11f1-9d95-fbc26d313d93
+source: unchained
+source_title: Why All Blockchains Must Become Post-AI and Post-Quantum Secure ASAP
+published: 2026-12
+published_sort: "20261204"
+duration: 1h0m
+url: https://pdrl.fm/98e0b1/traffic.megaphone.fm/LSHML1485038284.mp3
+status: generated
+article_path: episodes/6a9675e2-f004-11f1-9d95-fbc26d313d93/article.html
+base: /episodes/6a9675e2-f004-11f1-9d95-fbc26d313d93/
+visual_notes: false
+thumbnail: https://megaphone-images.spotifycdn.com/podcasts/6a9675e2-f004-11f1-9d95-fbc26d313d93/image/d0c8820cde0c469b79ddf4b27342866e.png?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress
+generated_at: 2026-12-04T18:33:59.152Z

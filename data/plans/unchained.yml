@@ -1,15 +1,117 @@
 source: unchained
-refreshed_at: 2026-12-04T03:03:33.226Z
+refreshed_at: 2026-12-04T18:08:51.402Z
 min_duration: 3300
 min_date: "20261113"
-total_candidates: 6
-done: 4
+total_candidates: 7
+done: 7
 pending: 0
-needs_transcript: 1
+needs_transcript: 0
 transcribing: 0
 transcribe_failed: 0
 downloaded: 0
 episodes:
+  - id: 6a9675e2-f004-11f1-9d95-fbc26d313d93
+    guid: 6a9675e2-f004-11f1-9d95-fbc26d313d93
+    title: Why All Blockchains Must Become Post-AI and Post-Quantum Secure ASAP
+    duration: 3626
+    published: Fri, 04 Dec 2026 17:11:30 -0000
+    published_sort: "20261204"
+    first_seen_at: 2026-12-04T18:08:51.396Z
+    url: https://pdrl.fm/98e0b1/traffic.megaphone.fm/LSHML1485038284.mp3
+    audio_url: https://pdrl.fm/98e0b1/traffic.megaphone.fm/LSHML1485038284.mp3
+    image: https://megaphone-images.spotifycdn.com/podcasts/6a9675e2-f004-11f1-9d95-fbc26d313d93/image/d0c8820cde0c469b79ddf4b27342866e.png?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress
+    summary: >-
+      The NSA said migrate now, CISA said there's no immediate threat, and bitcoin fell about 15%. Justin Drake and Alex
+      Pruden on what the AI cryptography scare means.
+
+
+      ========================================================
+
+
+      Thank you to our sponsor!
+
+        Already Have a Crypto-Backed Loan? Get a Better Rate with Arch Lending.
+
+      Arch Lending can beat your current crypto-backed loan interest rate by up to 2%, subject to eligibility. Plus,
+      refinance an eligible third-party crypto loan by December 31 and pay no Arch origination fee. Use code
+      SwitchToArch to explore refinancing. Terms and eligibility apply.
+
+
+      Explore Refinancing
+
+
+      ========================================================
+
+
+      The NSA told industry to begin migrating to post-quantum cryptography immediately, Cloudflare CEO Matthew Prince
+      warned that anything using RSA or elliptic curve cryptography could be at risk, and bitcoin fell roughly 15%
+      overnight.
+
+
+      Justin Drake, researcher at the Ethereum Foundation, says crypto's cherished secp256k1 curve can no longer be
+      considered unconditionally safe after frontier AI found an improved classical attack, no quantum computer
+      required. He makes the case for big custodians entering "bunker mode" within 8 to 12 weeks, says the FOCIL upgrade
+      was pulled to make room for post-quantum work, and maps why Zcash's privacy pools could be an early target.
+
+
+      Alex Pruden, CEO of Project Eleven, then untangles the NSA's mixed signals, lays out what every chain should
+      prioritize, and argues Bitcoin is "intellectually very confused" about where its value comes from. The open
+      question: can crypto finish years of upgrades in months?
+
+
+      Host:
+
+        Laura Shin - Founder, CEO and Host of Unchained
+
+      Guests:
+
+        Justin Drake - Researcher at the Ethereum Foundation
+
+        Alex Pruden - CEO of Project Eleven
+
+      Timestamps
+
+
+      🎬 00:00 Intro
+
+
+      🧠 00:19 Why Justin says superintelligent AI forced a 'Lindy reset' on cryptography
+
+
+      🛡️ 12:04 Why most holders can wait while ultra-high-value addresses face real risk
+
+
+      🔐 21:25 Justin on Zcash's Tachyon pivot and why stealth minting makes it a target
+
+
+      💳 28:36 Arch Lending: Refinance an eligible crypto loan by December 31 and Arch will waive your origination fee
+      at https://unchainedcrypto.com/go/arch-podcast-sn
+
+
+      📉 29:26 Bitcoin's 15% drop and what the AI cryptography scare means for bags
+
+
+      🚨 33:20 Why Alex says the NSA set off a fire alarm, then said don't leave
+
+
+      ☁️ 37:57 Did Matthew Prince's RSA and elliptic curve warning sink crypto prices?
+
+
+      ⛓️ 41:37 Why Alex says a broken elliptic curve would mean 'ownership is gone'
+
+
+      🧭 46:24 Alex's four rules for every chain's post-quantum and post-AI upgrade
+
+
+      🟠 50:41 Why Alex says Bitcoin is 'intellectually very confused' about its value
+
+      Learn more about your ad choices. Visit megaphone.fm/adchoices
+    status: generated
+    priority: 1
+    transcript_provider: mimo
+    transcript_submitted_at: 2026-12-04T18:08:52.623Z
+    transcript_job_id: 2bc3709d-0b01-481e-b6b0-dd4fdde56049_2rzj8ag6a57p1uv8qo_2bc6d1ffcea3463eb8a6c51aa2557edd,1952ab8a-6ee5-4f08-b1a3-ddb599356d70_2u539wg6a5avf5fcw0_387e0848ef09492ab7cc078583f34114,ee1ee3d6-58a4-4142-90ee-c2636adbc796_2rzkihg6a5pb4skh6o_0904605871cb4bbf8aac06ced76bf1d0,3dc0cfda-91f3-438d-abc6-29aafad3afe1_2tvod0g6a64r9xe3uo_70f118c6aa174252bad10b31fe36aedb,12dbea7e-00ce-4a31-8475-a179f90fad20_2twugmg6a6iiphpvcw_37fdbec01f4e4a098ed339d99ebcdcea
+    transcript_completed_at: 2026-12-04T18:23:50.201Z
   - id: a2374688-ef60-11f1-ad49-eb5adeaca9a0
     guid: a2374688-ef60-11f1-ad49-eb5adeaca9a0
     title: "Uneasy Money: Why AI Has Turned Cryptography's Solid Ground Into 'Sand'"
@@ -102,8 +204,12 @@ episodes:
       🚪 01:00:36 Is Starknet leaving Ethereum? Eli says ask again in one week
 
       Learn more about your ad choices. Visit megaphone.fm/adchoices
-    status: needs_transcript
+    status: generated
     priority: 1
+    transcript_provider: mimo
+    transcript_submitted_at: 2026-12-04T18:23:50.617Z
+    transcript_job_id: d90ed0a4-d1b4-4c45-b186-b82b7935d6eb_2rzjykg6a6jt1kcf7k_38b3fe2fac16464283d9b1683f004df8,7f804380-4e29-49cf-98d4-794afd6f29f7_2rzjawg6a6o2y66f40_e59393b95f8c432ba76c9582a46ffd85,7049bedd-daab-41c6-b240-b2f8b9894e42_2sn0ugg6a6t43bjw1s_5634042c636f4e60a92500e50b2159d8,a93def3a-56c6-4420-a7f3-30a7e2e4061b_2rzkceg6a6yugfhkao_7dbd63420f714e75b77a2527bc531462,bc88f32f-0e98-4f58-a5e5-d56eda6a332f_2twgs5g6a75ol5ne2o_6ab79e23b8d241a79b1bda068586dc17
+    transcript_completed_at: 2026-12-04T18:31:20.901Z
   - id: 295bdb2e-ee80-11f1-bfb0-e3de170315bd
     guid: 295bdb2e-ee80-11f1-bfb0-e3de170315bd
     title: How Anthropic's New Lattice Attack Will Spur the Internet to Become More Like Blockchains
@@ -198,7 +304,7 @@ episodes:
       🔍 01:01:59 Why Justin wants AI labs to publish zero-knowledge proofs of major breaks
 
       Learn more about your ad choices. Visit megaphone.fm/adchoices
-    status: failed
+    status: generated
     priority: 1
     transcript_provider: mimo
     transcript_job_id: 5ed743cb-bc4a-42fb-bd2c-d2d2e60edd85_2twpyxg66nrag8g3y8_43cd4448fd3049869fc5400a6cfa655d,f22b8891-ca97-4deb-a92c-183991050816_2tvtwng66nuiwqb9q8_a83d1f70121749dba33d6f22dfabafe0,cbad4e50-0ff5-4ee4-bb44-b6dac46d3108_2twr8zg66nyv7t7bpc_08d1cd44ad18443e84110653dfef43bc,1c72350b-932f-4fe0-9c27-25559d38168b_2twgztg66o3ceib3eo_7c27a0992a024e65a7cf4c3878e7beca,0eee1b28-5cfc-478a-ba4e-4ce539383136_2twk4tg66o63fs1ssg_73b098e0b47f450c8567b56a8fce2e18

@@ -41748,3 +41748,173 @@ jobs:
     submitted_at: 2026-12-03T18:42:24.774Z
     updated_at: 2026-12-03T18:47:53.548Z
     completed_at: 2026-12-03T18:47:53.548Z
+  - key: unchained:6a9675e2-f004-11f1-9d95-fbc26d313d93:20261204:https://pdrl.fm/98e0b1/traffic.megaphone.fm/LSHML1485038284.mp3:mimo:2026-12-04T18:08:52.623Z:chunk:0
+    parent_key: unchained:6a9675e2-f004-11f1-9d95-fbc26d313d93:20261204:https://pdrl.fm/98e0b1/traffic.megaphone.fm/LSHML1485038284.mp3
+    attempt_key: unchained:6a9675e2-f004-11f1-9d95-fbc26d313d93:20261204:https://pdrl.fm/98e0b1/traffic.megaphone.fm/LSHML1485038284.mp3:mimo:2026-12-04T18:08:52.623Z
+    provider: mimo
+    id: 6a9675e2-f004-11f1-9d95-fbc26d313d93
+    source: unchained
+    title: Why All Blockchains Must Become Post-AI and Post-Quantum Secure ASAP
+    audio_url: https://pdrl.fm/98e0b1/traffic.megaphone.fm/LSHML1485038284.mp3
+    task_id: 2bc3709d-0b01-481e-b6b0-dd4fdde56049_2rzj8ag6a57p1uv8qo_2bc6d1ffcea3463eb8a6c51aa2557edd
+    submission_mode: data_uri
+    chunk_index: 0
+    chunk_count: 5
+    status: succeeded
+    retries: 0
+    submitted_at: 2026-12-04T18:08:52.623Z
+    updated_at: 2026-12-04T18:10:06.719Z
+    completed_at: 2026-12-04T18:10:06.719Z
+  - key: unchained:6a9675e2-f004-11f1-9d95-fbc26d313d93:20261204:https://pdrl.fm/98e0b1/traffic.megaphone.fm/LSHML1485038284.mp3:mimo:2026-12-04T18:08:52.623Z:chunk:1
+    parent_key: unchained:6a9675e2-f004-11f1-9d95-fbc26d313d93:20261204:https://pdrl.fm/98e0b1/traffic.megaphone.fm/LSHML1485038284.mp3
+    attempt_key: unchained:6a9675e2-f004-11f1-9d95-fbc26d313d93:20261204:https://pdrl.fm/98e0b1/traffic.megaphone.fm/LSHML1485038284.mp3:mimo:2026-12-04T18:08:52.623Z
+    provider: mimo
+    id: 6a9675e2-f004-11f1-9d95-fbc26d313d93
+    source: unchained
+    title: Why All Blockchains Must Become Post-AI and Post-Quantum Secure ASAP
+    audio_url: https://pdrl.fm/98e0b1/traffic.megaphone.fm/LSHML1485038284.mp3
+    task_id: 1952ab8a-6ee5-4f08-b1a3-ddb599356d70_2u539wg6a5avf5fcw0_387e0848ef09492ab7cc078583f34114
+    submission_mode: data_uri
+    chunk_index: 1
+    chunk_count: 5
+    status: succeeded
+    retries: 0
+    submitted_at: 2026-12-04T18:08:52.623Z
+    updated_at: 2026-12-04T18:14:36.453Z
+    completed_at: 2026-12-04T18:14:36.453Z
+  - key: unchained:6a9675e2-f004-11f1-9d95-fbc26d313d93:20261204:https://pdrl.fm/98e0b1/traffic.megaphone.fm/LSHML1485038284.mp3:mimo:2026-12-04T18:08:52.623Z:chunk:2
+    parent_key: unchained:6a9675e2-f004-11f1-9d95-fbc26d313d93:20261204:https://pdrl.fm/98e0b1/traffic.megaphone.fm/LSHML1485038284.mp3
+    attempt_key: unchained:6a9675e2-f004-11f1-9d95-fbc26d313d93:20261204:https://pdrl.fm/98e0b1/traffic.megaphone.fm/LSHML1485038284.mp3:mimo:2026-12-04T18:08:52.623Z
+    provider: mimo
+    id: 6a9675e2-f004-11f1-9d95-fbc26d313d93
+    source: unchained
+    title: Why All Blockchains Must Become Post-AI and Post-Quantum Secure ASAP
+    audio_url: https://pdrl.fm/98e0b1/traffic.megaphone.fm/LSHML1485038284.mp3
+    task_id: ee1ee3d6-58a4-4142-90ee-c2636adbc796_2rzkihg6a5pb4skh6o_0904605871cb4bbf8aac06ced76bf1d0
+    submission_mode: data_uri
+    chunk_index: 2
+    chunk_count: 5
+    status: succeeded
+    retries: 0
+    submitted_at: 2026-12-04T18:08:52.623Z
+    updated_at: 2026-12-04T18:19:25.121Z
+    completed_at: 2026-12-04T18:19:25.121Z
+  - key: unchained:6a9675e2-f004-11f1-9d95-fbc26d313d93:20261204:https://pdrl.fm/98e0b1/traffic.megaphone.fm/LSHML1485038284.mp3:mimo:2026-12-04T18:08:52.623Z:chunk:3
+    parent_key: unchained:6a9675e2-f004-11f1-9d95-fbc26d313d93:20261204:https://pdrl.fm/98e0b1/traffic.megaphone.fm/LSHML1485038284.mp3
+    attempt_key: unchained:6a9675e2-f004-11f1-9d95-fbc26d313d93:20261204:https://pdrl.fm/98e0b1/traffic.megaphone.fm/LSHML1485038284.mp3:mimo:2026-12-04T18:08:52.623Z
+    provider: mimo
+    id: 6a9675e2-f004-11f1-9d95-fbc26d313d93
+    source: unchained
+    title: Why All Blockchains Must Become Post-AI and Post-Quantum Secure ASAP
+    audio_url: https://pdrl.fm/98e0b1/traffic.megaphone.fm/LSHML1485038284.mp3
+    task_id: 3dc0cfda-91f3-438d-abc6-29aafad3afe1_2tvod0g6a64r9xe3uo_70f118c6aa174252bad10b31fe36aedb
+    submission_mode: data_uri
+    chunk_index: 3
+    chunk_count: 5
+    status: succeeded
+    retries: 0
+    submitted_at: 2026-12-04T18:08:52.623Z
+    updated_at: 2026-12-04T18:23:43.268Z
+    completed_at: 2026-12-04T18:23:43.268Z
+  - key: unchained:6a9675e2-f004-11f1-9d95-fbc26d313d93:20261204:https://pdrl.fm/98e0b1/traffic.megaphone.fm/LSHML1485038284.mp3:mimo:2026-12-04T18:08:52.623Z:chunk:4
+    parent_key: unchained:6a9675e2-f004-11f1-9d95-fbc26d313d93:20261204:https://pdrl.fm/98e0b1/traffic.megaphone.fm/LSHML1485038284.mp3
+    attempt_key: unchained:6a9675e2-f004-11f1-9d95-fbc26d313d93:20261204:https://pdrl.fm/98e0b1/traffic.megaphone.fm/LSHML1485038284.mp3:mimo:2026-12-04T18:08:52.623Z
+    provider: mimo
+    id: 6a9675e2-f004-11f1-9d95-fbc26d313d93
+    source: unchained
+    title: Why All Blockchains Must Become Post-AI and Post-Quantum Secure ASAP
+    audio_url: https://pdrl.fm/98e0b1/traffic.megaphone.fm/LSHML1485038284.mp3
+    task_id: 12dbea7e-00ce-4a31-8475-a179f90fad20_2twugmg6a6iiphpvcw_37fdbec01f4e4a098ed339d99ebcdcea
+    submission_mode: data_uri
+    chunk_index: 4
+    chunk_count: 5
+    status: succeeded
+    retries: 0
+    submitted_at: 2026-12-04T18:08:52.623Z
+    updated_at: 2026-12-04T18:23:50.201Z
+    completed_at: 2026-12-04T18:23:50.201Z
+  - key: unchained:a2374688-ef60-11f1-ad49-eb5adeaca9a0:20261203:https://pdrl.fm/98e0b1/traffic.megaphone.fm/LSHML1558975581.mp3:mimo:2026-12-04T18:23:50.617Z:chunk:0
+    parent_key: unchained:a2374688-ef60-11f1-ad49-eb5adeaca9a0:20261203:https://pdrl.fm/98e0b1/traffic.megaphone.fm/LSHML1558975581.mp3
+    attempt_key: unchained:a2374688-ef60-11f1-ad49-eb5adeaca9a0:20261203:https://pdrl.fm/98e0b1/traffic.megaphone.fm/LSHML1558975581.mp3:mimo:2026-12-04T18:23:50.617Z
+    provider: mimo
+    id: a2374688-ef60-11f1-ad49-eb5adeaca9a0
+    source: unchained
+    title: "Uneasy Money: Why AI Has Turned Cryptography's Solid Ground Into 'Sand'"
+    audio_url: https://pdrl.fm/98e0b1/traffic.megaphone.fm/LSHML1558975581.mp3
+    task_id: d90ed0a4-d1b4-4c45-b186-b82b7935d6eb_2rzjykg6a6jt1kcf7k_38b3fe2fac16464283d9b1683f004df8
+    submission_mode: data_uri
+    chunk_index: 0
+    chunk_count: 5
+    status: succeeded
+    retries: 0
+    submitted_at: 2026-12-04T18:23:50.617Z
+    updated_at: 2026-12-04T18:25:26.126Z
+    completed_at: 2026-12-04T18:25:26.126Z
+  - key: unchained:a2374688-ef60-11f1-ad49-eb5adeaca9a0:20261203:https://pdrl.fm/98e0b1/traffic.megaphone.fm/LSHML1558975581.mp3:mimo:2026-12-04T18:23:50.617Z:chunk:1
+    parent_key: unchained:a2374688-ef60-11f1-ad49-eb5adeaca9a0:20261203:https://pdrl.fm/98e0b1/traffic.megaphone.fm/LSHML1558975581.mp3
+    attempt_key: unchained:a2374688-ef60-11f1-ad49-eb5adeaca9a0:20261203:https://pdrl.fm/98e0b1/traffic.megaphone.fm/LSHML1558975581.mp3:mimo:2026-12-04T18:23:50.617Z
+    provider: mimo
+    id: a2374688-ef60-11f1-ad49-eb5adeaca9a0
+    source: unchained
+    title: "Uneasy Money: Why AI Has Turned Cryptography's Solid Ground Into 'Sand'"
+    audio_url: https://pdrl.fm/98e0b1/traffic.megaphone.fm/LSHML1558975581.mp3
+    task_id: 7f804380-4e29-49cf-98d4-794afd6f29f7_2rzjawg6a6o2y66f40_e59393b95f8c432ba76c9582a46ffd85
+    submission_mode: data_uri
+    chunk_index: 1
+    chunk_count: 5
+    status: succeeded
+    retries: 0
+    submitted_at: 2026-12-04T18:23:50.617Z
+    updated_at: 2026-12-04T18:27:00.160Z
+    completed_at: 2026-12-04T18:27:00.160Z
+  - key: unchained:a2374688-ef60-11f1-ad49-eb5adeaca9a0:20261203:https://pdrl.fm/98e0b1/traffic.megaphone.fm/LSHML1558975581.mp3:mimo:2026-12-04T18:23:50.617Z:chunk:2
+    parent_key: unchained:a2374688-ef60-11f1-ad49-eb5adeaca9a0:20261203:https://pdrl.fm/98e0b1/traffic.megaphone.fm/LSHML1558975581.mp3
+    attempt_key: unchained:a2374688-ef60-11f1-ad49-eb5adeaca9a0:20261203:https://pdrl.fm/98e0b1/traffic.megaphone.fm/LSHML1558975581.mp3:mimo:2026-12-04T18:23:50.617Z
+    provider: mimo
+    id: a2374688-ef60-11f1-ad49-eb5adeaca9a0
+    source: unchained
+    title: "Uneasy Money: Why AI Has Turned Cryptography's Solid Ground Into 'Sand'"
+    audio_url: https://pdrl.fm/98e0b1/traffic.megaphone.fm/LSHML1558975581.mp3
+    task_id: 7049bedd-daab-41c6-b240-b2f8b9894e42_2sn0ugg6a6t43bjw1s_5634042c636f4e60a92500e50b2159d8
+    submission_mode: data_uri
+    chunk_index: 2
+    chunk_count: 5
+    status: succeeded
+    retries: 0
+    submitted_at: 2026-12-04T18:23:50.617Z
+    updated_at: 2026-12-04T18:28:47.274Z
+    completed_at: 2026-12-04T18:28:47.274Z
+  - key: unchained:a2374688-ef60-11f1-ad49-eb5adeaca9a0:20261203:https://pdrl.fm/98e0b1/traffic.megaphone.fm/LSHML1558975581.mp3:mimo:2026-12-04T18:23:50.617Z:chunk:3
+    parent_key: unchained:a2374688-ef60-11f1-ad49-eb5adeaca9a0:20261203:https://pdrl.fm/98e0b1/traffic.megaphone.fm/LSHML1558975581.mp3
+    attempt_key: unchained:a2374688-ef60-11f1-ad49-eb5adeaca9a0:20261203:https://pdrl.fm/98e0b1/traffic.megaphone.fm/LSHML1558975581.mp3:mimo:2026-12-04T18:23:50.617Z
+    provider: mimo
+    id: a2374688-ef60-11f1-ad49-eb5adeaca9a0
+    source: unchained
+    title: "Uneasy Money: Why AI Has Turned Cryptography's Solid Ground Into 'Sand'"
+    audio_url: https://pdrl.fm/98e0b1/traffic.megaphone.fm/LSHML1558975581.mp3
+    task_id: a93def3a-56c6-4420-a7f3-30a7e2e4061b_2rzkceg6a6yugfhkao_7dbd63420f714e75b77a2527bc531462
+    submission_mode: data_uri
+    chunk_index: 3
+    chunk_count: 5
+    status: succeeded
+    retries: 0
+    submitted_at: 2026-12-04T18:23:50.617Z
+    updated_at: 2026-12-04T18:30:55.462Z
+    completed_at: 2026-12-04T18:30:55.462Z
+  - key: unchained:a2374688-ef60-11f1-ad49-eb5adeaca9a0:20261203:https://pdrl.fm/98e0b1/traffic.megaphone.fm/LSHML1558975581.mp3:mimo:2026-12-04T18:23:50.617Z:chunk:4
+    parent_key: unchained:a2374688-ef60-11f1-ad49-eb5adeaca9a0:20261203:https://pdrl.fm/98e0b1/traffic.megaphone.fm/LSHML1558975581.mp3
+    attempt_key: unchained:a2374688-ef60-11f1-ad49-eb5adeaca9a0:20261203:https://pdrl.fm/98e0b1/traffic.megaphone.fm/LSHML1558975581.mp3:mimo:2026-12-04T18:23:50.617Z
+    provider: mimo
+    id: a2374688-ef60-11f1-ad49-eb5adeaca9a0
+    source: unchained
+    title: "Uneasy Money: Why AI Has Turned Cryptography's Solid Ground Into 'Sand'"
+    audio_url: https://pdrl.fm/98e0b1/traffic.megaphone.fm/LSHML1558975581.mp3
+    task_id: bc88f32f-0e98-4f58-a5e5-d56eda6a332f_2twgs5g6a75ol5ne2o_6ab79e23b8d241a79b1bda068586dc17
+    submission_mode: data_uri
+    chunk_index: 4
+    chunk_count: 5
+    status: succeeded
+    retries: 0
+    submitted_at: 2026-12-04T18:23:50.617Z
+    updated_at: 2026-12-04T18:31:20.901Z
+    completed_at: 2026-12-04T18:31:20.901Z

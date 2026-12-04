@@ -1,0 +1,30 @@
+title: AI 动摇密码学的安全假设：从格攻击到比特币的应对
+guest: Eli Ben-Sasson
+guest_role: StarkWare 联合创始人兼首席执行官
+tags:
+  - ai-safety
+  - ai-research
+  - interview
+  - technical
+summary: >
+  StarkWare 联合创始人 Eli Ben-Sasson 讨论 AI 参与发现的格密码量子攻击，以及攻击距离实际应用仍十分遥远的限制。他与主持人谈到哈希函数、比特币的安全迁移、AI
+  研发速度和数学教育的未来，也简述了加密市场杠杆风险与 Starknet 的去向。
+core_ideas:
+  - 本次格攻击需要量子计算机，且只有在极大的输入规模下才比经典穷举更有效，已部署系统并未因此被攻破。
+  - 密码方案依赖数学问题难解的假设；Ben-Sasson 认为 AI 可能改变研究者对这些假设的信心，也可能帮助证明计算难度的下界。
+  - 哈希函数可能在某些公钥加密方案失效后继续发挥作用，但不能直接替代陌生双方建立加密通信的全部功能。
+  - Ben-Sasson 呼吁比特币社区讨论安全迁移，并认为技术修改之外还需要形成共识。
+  - 主持人与嘉宾讨论了放慢 AI 研发的现实障碍，以及教育在更强 AI 出现后可能承担的作用。
+id: a2374688-ef60-11f1-ad49-eb5adeaca9a0
+source: unchained
+source_title: "Uneasy Money: Why AI Has Turned Cryptography's Solid Ground Into 'Sand'"
+published: 2026-12
+published_sort: "20261203"
+duration: 1h3m
+url: https://pdrl.fm/98e0b1/traffic.megaphone.fm/LSHML1558975581.mp3
+status: generated
+article_path: episodes/a2374688-ef60-11f1-ad49-eb5adeaca9a0/article.html
+base: /episodes/a2374688-ef60-11f1-ad49-eb5adeaca9a0/
+visual_notes: false
+thumbnail: https://megaphone-images.spotifycdn.com/podcasts/a2374688-ef60-11f1-ad49-eb5adeaca9a0/image/9b4e8dbbb8989fbcde0f212844dec7c9.png?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress
+generated_at: 2026-12-04T18:36:39.540Z
