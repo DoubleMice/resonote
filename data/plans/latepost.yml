@@ -1,5 +1,5 @@
 source: latepost
-refreshed_at: 2026-12-03T18:36:12.343Z
+refreshed_at: 2026-12-04T03:03:33.281Z
 min_duration: 1800
 min_date: "20260101"
 total_candidates: 11
@@ -187,8 +187,8 @@ episodes:
     status: failed
     priority: 1
     transcript_provider: mimo
-    transcript_submitted_at: 2026-12-03T18:36:13.720Z
     transcript_job_id: bf09553d-b535-47d4-ae45-df8acb950948_2u6erug66n79b8cyyo_f3d7929164684a76aaf81061569c72d7,6c48c406-f39c-4085-b348-05885bc9860c_2twhdbg66nbkxz93b4_df09d15dea4e41329724f9b319821222,d4dc7169-4963-41eb-8b7d-d796ff400840_2sn09gg66nf6k2vbwg_a290fe6053e946b49b8cdf36c9c7b746,7abc2f4b-6c6c-4e8a-85c0-148042a17fa5_2sn0n2g66nk4daig3k_d78602f806a14fe0b245473787b1a5dd,62a40211-35cf-44bb-856d-8f013ee8e99c_2twkiog66nop3zw1s0_f985a25edcb24747a9506238f70544fb
+    transcript_submitted_at: 2026-12-03T18:36:13.720Z
     transcript_completed_at: 2026-12-03T18:42:24.168Z
   - id: 3dfdbeaa-042f-4374-932f-49e16034e493
     guid: 3dfdbeaa-042f-4374-932f-49e16034e493

@@ -1,15 +1,109 @@
 source: unchained
-refreshed_at: 2026-12-03T18:36:12.290Z
+refreshed_at: 2026-12-04T03:03:33.226Z
 min_duration: 3300
-min_date: "20261112"
+min_date: "20261113"
 total_candidates: 6
-done: 5
+done: 4
 pending: 0
-needs_transcript: 0
+needs_transcript: 1
 transcribing: 0
 transcribe_failed: 0
 downloaded: 0
 episodes:
+  - id: a2374688-ef60-11f1-ad49-eb5adeaca9a0
+    guid: a2374688-ef60-11f1-ad49-eb5adeaca9a0
+    title: "Uneasy Money: Why AI Has Turned Cryptography's Solid Ground Into 'Sand'"
+    duration: 3773
+    published: Thu, 03 Dec 2026 22:05:11 -0000
+    published_sort: "20261203"
+    first_seen_at: 2026-12-04T03:03:33.219Z
+    url: https://pdrl.fm/98e0b1/traffic.megaphone.fm/LSHML1558975581.mp3
+    audio_url: https://pdrl.fm/98e0b1/traffic.megaphone.fm/LSHML1558975581.mp3
+    image: https://megaphone-images.spotifycdn.com/podcasts/a2374688-ef60-11f1-ad49-eb5adeaca9a0/image/9b4e8dbbb8989fbcde0f212844dec7c9.png?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress
+    summary: >-
+      StarkWare's Eli Ben-Sasson says AI has turned cryptography's ground into "sand" and lays out which post-quantum
+      options still hold up.
+
+
+      ========================================================
+
+
+      Thank you to our sponsor!
+
+
+      Your personal information may be more exposed than you think. Cape is a privacy-first mobile carrier built to help
+      protect your data and reduce unwanted tracking. Get 33% off your first 6 months with code UNCHAINED.
+
+
+      ========================================================
+
+
+      An AI-found quantum attack on the lattice math behind ML-KEM and ML-DSA is still "galactic," beating classical
+      methods only on inputs larger than the number of particles in the observable universe. It still shook confidence
+      in the internet's main post-quantum fallback.
+
+
+      Eli Ben-Sasson, CEO of StarkWare, joins Kain Warwick, Taylor Monahan, and Austin Griffith to argue that AI has
+      turned cryptography's Lindy foundations into sand. Ben-Sasson explains why lattices are TLS 1.3's quantum backup,
+      why hash functions like SHA-2 and Keccak sit on higher ground, and why AI proving lower bounds could one day make
+      cryptography trustworthy again.
+
+
+      The panel also weighs Dario Amodei and Sam Altman's talk of slowing down, whether math becomes a field like the
+      classics, and Galaxy's bailout of Sky. Ben-Sasson issues a warning for Bitcoin: start the soft-fork conversation
+      now, or risk going the way of the dinosaurs.
+
+
+      Hosts:
+
+        Kain Warwick - Host of Uneasy Money and Founder of Infinex and Synthetix
+
+        Taylor Monahan - Co-host of Uneasy Money and Security Expert
+
+        Austin Griffith - Co-host of Uneasy Money and Builder Enablement at the Ethereum Foundation
+
+      Guest:
+
+        Eli Ben-Sasson - CEO of StarkWare
+
+      Timestamps
+
+
+      🎬 00:00 Intro
+
+
+      🧮 01:06 Anthropic's 'galactic' quantum attack on the math behind ML-KEM and ML-DSA
+
+
+      🏜️ 07:53 Why Eli says AI has turned cryptography's Lindy ground into sand
+
+
+      🔐 17:10 Are hash-based signatures the safe high ground in a post-quantum world?
+
+
+      🧠 22:56 Could AI one day prove cryptography is hard enough to trust?
+
+
+      🪙 29:01 What normies should do, and why Eli says Bitcoin must talk soft forks
+
+
+      📱 37:27 Cape: Use code UNCHAINED for 33% off your first 6 months at https://unchainedcrypto.com/go/cape-sn
+
+
+      🐢 38:25 Dario and Sam talk of slowing down: can anyone actually pause AI now?
+
+
+      🏛️ 48:30 Will math professors end up like professors of the classics?
+
+
+      🛟 55:19 Galaxy's Sky bailout, WLFI's Dolomite loan, and Justin Sun's accusations
+
+
+      🚪 01:00:36 Is Starknet leaving Ethereum? Eli says ask again in one week
+
+      Learn more about your ad choices. Visit megaphone.fm/adchoices
+    status: needs_transcript
+    priority: 1
   - id: 295bdb2e-ee80-11f1-bfb0-e3de170315bd
     guid: 295bdb2e-ee80-11f1-bfb0-e3de170315bd
     title: How Anthropic's New Lattice Attack Will Spur the Internet to Become More Like Blockchains
@@ -107,8 +201,8 @@ episodes:
     status: failed
     priority: 1
     transcript_provider: mimo
-    transcript_submitted_at: 2026-12-03T18:42:24.774Z
     transcript_job_id: 5ed743cb-bc4a-42fb-bd2c-d2d2e60edd85_2twpyxg66nrag8g3y8_43cd4448fd3049869fc5400a6cfa655d,f22b8891-ca97-4deb-a92c-183991050816_2tvtwng66nuiwqb9q8_a83d1f70121749dba33d6f22dfabafe0,cbad4e50-0ff5-4ee4-bb44-b6dac46d3108_2twr8zg66nyv7t7bpc_08d1cd44ad18443e84110653dfef43bc,1c72350b-932f-4fe0-9c27-25559d38168b_2twgztg66o3ceib3eo_7c27a0992a024e65a7cf4c3878e7beca,0eee1b28-5cfc-478a-ba4e-4ce539383136_2twk4tg66o63fs1ssg_73b098e0b47f450c8567b56a8fce2e18
+    transcript_submitted_at: 2026-12-03T18:42:24.774Z
     transcript_completed_at: 2026-12-03T18:47:53.548Z
   - id: b3b5a62e-e8f4-11f1-b82a-c3a1913aa16f
     guid: b3b5a62e-e8f4-11f1-b82a-c3a1913aa16f
@@ -531,115 +625,3 @@ episodes:
     transcript_job_id: 6b2e802b-22ac-466c-965b-d0ee6047d13f_2twg4ig4p2yfowczr4_10ed5a5e56784f3db4e9b6248f4ae294,44df218d-80b1-4947-baf7-6827407a6cef_2twso4g4p34yi03wn4_3e4e9b99512548ef83c5ee1ece200c0b,5bfae5ac-ff1a-4ab1-a4d3-84ae5aa05519_2twil1g4p3ahf1exvk_9bb8ced1c9444f36a4cd1fdc50db8fda,f4d66a68-730e-4287-9252-53d84cf59aee_2twil1g4p3fuhsvcao_ece6d8d5f7e0446884c02cd91d82e263,0f975e17-1ce8-4bd2-9d3d-ebcceef70de4_2tvmopg4p3l7io5pfk_099fad0402e549a3ae778d46882b4e7f
     transcript_submitted_at: 2026-11-18T18:20:23.554Z
     transcript_completed_at: 2026-11-18T18:28:12.829Z
-  - id: b145fc70-dec4-11f1-9671-1b56aa1d87ba
-    guid: b145fc70-dec4-11f1-9671-1b56aa1d87ba
-    title: "Uneasy Money: Why Ethereum's 'Ultrasound Money' Meme Finally Ran Out of Road"
-    duration: 4581
-    published: Thu, 12 Nov 2026 18:12:00 -0000
-    published_sort: "20261112"
-    first_seen_at: 2026-11-13T03:03:23.352Z
-    url: https://pdrl.fm/98e0b1/traffic.megaphone.fm/LSHML9326740660.mp3
-    audio_url: https://pdrl.fm/98e0b1/traffic.megaphone.fm/LSHML9326740660.mp3
-    image: https://megaphone-images.spotifycdn.com/podcasts/b145fc70-dec4-11f1-9671-1b56aa1d87ba/image/eaaf060dbb9efa83899442e7c35cb7c1.png?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress
-    summary: >-
-      Vitalik is moving on from ultrasound money. Ex-core dev Greg Markou joins Kain and Austin to ask who should make
-      the case for ETH instead.
-
-
-      ========================================================
-
-
-      Thank you to our sponsor!
-
-
-      Put your crypto to work with Nexo: earn daily interest or borrow funds against your assets on one platform trusted
-      by more than 10 million clients.
-
-
-      Find out more at⁠⁠⁠⁠ Nexo⁠⁠⁠⁠.
-
-
-      Geo-restrictions, eligibility and terms apply.
-
-
-      ========================================================
-
-
-      Vitalik Buterin is moving on from "ultrasound money," and Kain Warwick reads it as a concession that EIP-1559's
-      fee burn was a meme rather than a reason for ETH to be valuable.
-
-
-      Greg Markou, co-founder and CEO of Sprinter and a former Ethereum core dev, joins Kain and Austin Griffith to ask
-      who should make the case for ETH the asset now, and why Greg thinks it shouldn't be Vitalik. Greg also defends
-      core devs facing an AI-fueled flood of EIPs while app developers push back on gas repricing.
-
-
-      The panel weighs the Ethereum Foundation's seppuku-clause lawsuit, picks apart the telemetry Greg says Ledger's
-      signing SDK sends after a transaction is signed, and unpacks MegaETH's pivot to a marketplace for AI inference.
-      Kain's bet: a multitrillion-dollar gap between AI subscriptions and API pricing is an arbitrage no terms of
-      service can contain.
-
-
-      Hosts:
-
-        ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠Kain Warwick⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠ - Host of Uneasy Money and Founder of Infinex and Synthetix
-
-        Austin Griffith - Co-host of Uneasy Money and Builder Enablement at Ethereum Foundation
-
-      Guest:
-
-        Greg Markou - Co-founder and CEO of Sprinter
-
-      Timestamps
-
-
-      🎬 00:00 Intro
-
-
-      🎙️ 00:40 Bits + Bips: search Bits + Bips and subscribe to the weekly crypto and macro show at
-      https://www.youtube.com/@Bitsandbips
-
-
-      ⚔️ 01:15 Why Kain calls the seppuku clause in the EF lawsuit a 'red herring'
-
-
-      💙 12:38 Nexo: Generate daily interest on your crypto or borrow funds against your assets at
-      https://unchainedcrypto.com/go/nexo-podcast-yt
-
-
-      🦇 13:27 How EIP-1559's burn turned into 'ultrasound money' and why Vitalik moved on
-
-
-      🍳 22:48 Why Greg says Vitalik should 'just cook' and leave the ETH pitch to others
-
-
-      ⛽ 24:14 Why app developers are pushing back on Ethereum's gas repricing
-
-
-      📬 27:52 Greg defends core devs as AI pushes EIP submissions to multiple a day
-
-
-      🤖 34:57 Kain's AGI test: can a model reconstruct his 2020 onchain P&L?
-
-
-      🔐 38:27 What Ledger's signing SDK sends after you sign, and why Greg objects
-
-
-      📱 52:23 Austin's vision for crypto apps: passkeys, multisigs and spending limits
-
-
-      🧮 58:23 MegaETH's pivot to a blockchain marketplace for AI inference
-
-
-      💸 01:07:14 Why Kain says the gap between AI subscriptions and API prices can't last
-
-
-      🧨 01:13:35 The 1inch gas token, gas repricing and the Osaka bug that went undisclosed
-
-      Learn more about your ad choices. Visit megaphone.fm/adchoices
-    status: generated
-    priority: 1
-    transcript_provider: mimo
-    transcript_job_id: 220b76ae-9e28-42ba-a680-c1e7b68adb8b_2twso4g4mw25uoham8_59c0c947662143cd8fd78db00e6b91d6,c3a95b16-43f7-44c5-b5fb-3fcea1643942_2u6c3tg4mw927pxibk_65d6fc114e3145dbb5debb4ed44d2b61,3c1a679e-21db-40d7-9abd-fc5ebb11f4c9_2twbikg4mwfaj2dslc_047dc49b0c644e3a95c69cf63ffbbc44,ca11f42a-269b-41ac-9cd0-0a5de5ab8ca0_2twtlng4mwl02ihrls_a179acbe10c84c71b76aace52ff8e093,a43097f6-51a1-463e-be9d-cf61ee5e4049_2u6bzeg4mwnfs8c2kg_4e3794fccd044a01bb20dd3023ba9c4b,120b2af0-6955-4319-8d5e-f21cc4e427a4_2twt87g4mwqkq3idj4_44409e8d71e344968dff060f81514428
-    transcript_submitted_at: 2026-11-18T03:35:58.447Z
-    transcript_completed_at: 2026-11-18T03:44:03.234Z
