@@ -1,7 +1,7 @@
 source: unchained
-refreshed_at: 2026-12-04T18:08:51.402Z
+refreshed_at: 2026-12-05T03:02:52.676Z
 min_duration: 3300
-min_date: "20261113"
+min_date: "20261114"
 total_candidates: 7
 done: 7
 pending: 0
@@ -109,8 +109,8 @@ episodes:
     status: generated
     priority: 1
     transcript_provider: mimo
-    transcript_submitted_at: 2026-12-04T18:08:52.623Z
     transcript_job_id: 2bc3709d-0b01-481e-b6b0-dd4fdde56049_2rzj8ag6a57p1uv8qo_2bc6d1ffcea3463eb8a6c51aa2557edd,1952ab8a-6ee5-4f08-b1a3-ddb599356d70_2u539wg6a5avf5fcw0_387e0848ef09492ab7cc078583f34114,ee1ee3d6-58a4-4142-90ee-c2636adbc796_2rzkihg6a5pb4skh6o_0904605871cb4bbf8aac06ced76bf1d0,3dc0cfda-91f3-438d-abc6-29aafad3afe1_2tvod0g6a64r9xe3uo_70f118c6aa174252bad10b31fe36aedb,12dbea7e-00ce-4a31-8475-a179f90fad20_2twugmg6a6iiphpvcw_37fdbec01f4e4a098ed339d99ebcdcea
+    transcript_submitted_at: 2026-12-04T18:08:52.623Z
     transcript_completed_at: 2026-12-04T18:23:50.201Z
   - id: a2374688-ef60-11f1-ad49-eb5adeaca9a0
     guid: a2374688-ef60-11f1-ad49-eb5adeaca9a0
@@ -207,8 +207,8 @@ episodes:
     status: generated
     priority: 1
     transcript_provider: mimo
-    transcript_submitted_at: 2026-12-04T18:23:50.617Z
     transcript_job_id: d90ed0a4-d1b4-4c45-b186-b82b7935d6eb_2rzjykg6a6jt1kcf7k_38b3fe2fac16464283d9b1683f004df8,7f804380-4e29-49cf-98d4-794afd6f29f7_2rzjawg6a6o2y66f40_e59393b95f8c432ba76c9582a46ffd85,7049bedd-daab-41c6-b240-b2f8b9894e42_2sn0ugg6a6t43bjw1s_5634042c636f4e60a92500e50b2159d8,a93def3a-56c6-4420-a7f3-30a7e2e4061b_2rzkceg6a6yugfhkao_7dbd63420f714e75b77a2527bc531462,bc88f32f-0e98-4f58-a5e5-d56eda6a332f_2twgs5g6a75ol5ne2o_6ab79e23b8d241a79b1bda068586dc17
+    transcript_submitted_at: 2026-12-04T18:23:50.617Z
     transcript_completed_at: 2026-12-04T18:31:20.901Z
   - id: 295bdb2e-ee80-11f1-bfb0-e3de170315bd
     guid: 295bdb2e-ee80-11f1-bfb0-e3de170315bd
