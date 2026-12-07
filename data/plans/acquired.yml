@@ -1,5 +1,5 @@
 source: acquired
-refreshed_at: 2026-12-06T18:07:54.498Z
+refreshed_at: 2026-12-07T03:03:37.207Z
 min_duration: 3600
 min_date: "20260101"
 total_candidates: 1
@@ -95,9 +95,12 @@ episodes:
       03:41:49 Carve-Outs + Outro
 
 
-      ‍Note: Acquired hosts and guests may hold assets discussed in this episode. This podcast is not investment advice,
+      Note: Acquired hosts and guests may hold assets discussed in this episode. This podcast is not investment advice,
       and is intended for informational and entertainment purposes only. You should do your own research and make your
       own independent decisions when considering any financial transactions.
+
+
+      Credit: “Who Got The Truth?” by Yung Spielberg feat. Mike Taylor
     status: generated
     priority: 1
     transcript_provider: mimo
