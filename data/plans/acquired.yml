@@ -1,15 +1,113 @@
 source: acquired
-refreshed_at: 2026-12-07T03:03:37.207Z
+refreshed_at: 2026-12-07T18:08:21.560Z
 min_duration: 3600
 min_date: "20260101"
-total_candidates: 1
-done: 1
+total_candidates: 2
+done: 2
 pending: 0
 needs_transcript: 0
 transcribing: 0
 transcribe_failed: 0
 downloaded: 0
 episodes:
+  - id: e64dae75-e910-4ac1-995d-d2766fcd27a2
+    guid: e64dae75-e910-4ac1-995d-d2766fcd27a2
+    title: LEGO
+    duration: 14484
+    published: Sun, 06 Dec 2026 19:09:48 -0800
+    published_sort: "20261207"
+    first_seen_at: 2026-12-07T18:08:21.560Z
+    url: https://www.acquired.fm/episodes/lego
+    audio_url: https://pscrb.fm/rss/p/media.transistor.fm/4ee1874c/0e5413b4.mp3
+    image: https://img.transistorcdn.com/mptAxXW11wxifZ7N83IHDU4s-gFewg6I3i_7XFSg6jM/rs:fill:0:0:1/w:1400/h:1400/q:60/mb:500000/aHR0cHM6Ly9pbWct/dXBsb2FkLXByb2R1/Y3Rpb24udHJhbnNp/c3Rvci5mbS9lYWIx/MmU5NmU1Yjk3N2E3/NDFmMmE0YmM4YmQ5/MWZhNS5qcGc.jpg
+    transcript_url: https://share.transistor.fm/s/4ee1874c/transcript.txt
+    transcript_type: text/plain
+    summary: >-
+      The LEGO Group has become the world’s biggest toy company with a single product… Sort of. LEGO’s genius is that it
+      isn’t a product, but rather an entire system upon which products are built. And it has become so much more. It’s a
+      canvas for artists. It’s the premier experiential platform for top-tier global IP like Star Wars, Formula 1 and
+      Nike. And LEGO itself has become one of the world’s most iconic brands in any category, not just toys. Which makes
+      it all the more surprising that a mere two decades ago the company nearly went bankrupt, only to be saved by
+      returning to the bricks that built it. Tune in for one truly AWESOME Acquired story.
+
+
+      Sponsors:
+
+
+      Many thanks to our fantastic Fall '26 Season partners:
+
+
+      SierraWorkOSSentryAnthropicLinks:
+
+
+      Sign up for email updates, get our takeaways and research photos from each episode, and vote on future topics!The
+      Acquired LEGO Artifacts: Every visual we discuss on airThe Acquired LEGO Companion PDF: Charts, timelines, and
+      illustrationsThe Acquired LEGO Partners Website: Every outside brand LEGO has made sets of, from 1955 to 2026The
+      LEGO Story by Jens AndersenBrick by Brick by David Robertson and Bill BreenMiraklet i LEGO by Niels LundeWorldly
+      Partners' LEGO Study by Arvind NavaratnamBen + Claude’s Analysis on LEGO Price per PieceAll episode sourcesCarve
+      Outs:
+
+
+      The Wall Street Journal Weekend Edition (Physical Print Subscription)Project Hail MaryEleven ReaderLorneYou Can
+      See EverythingMore Acquired:
+
+
+      Get email updates and vote on future episodes!Join the SlackCheck out the latest swag in the ACQ Merch
+      Store!00:00:00 Start
+
+      00:00:32 Intro
+
+      00:04:04 Origins in Billund: Ole Kirk Christiansen (1916-1934)
+
+      00:26:32 Plastics & Automatic Binding Bricks (1947-1950)
+
+      00:38:14 GKC Takes Over & The LEGO System in Play (1950-1957)
+
+      00:59:43 Inventing the Modern LEGO Brick (1958)
+
+      01:04:28 Global Expansion & The Samsonite Mistake (1960s)
+
+      01:13:52 The Lost Decade & The Minifig (1970s)
+
+      01:19:27 Kjeld's Golden Age & McDonald's Partnership (1978-1993)
+
+      01:25:36 Patent Expiration, Tyco & Mega Bloks
+
+      01:34:42 Overexpansion & The 1990s Crisis (1994-1998)
+
+      01:46:48 Star Wars, Harry Potter & The Burning Platform (1998-2003)
+
+      02:09:17 Jørgen Vig Knudstorp & The Turnaround (2004-2006)
+
+      02:18:48 Returning to the System & Outsourcing Disaster (2005-2008)
+
+      02:32:24 Minecraft, NINJAGO & The LEGO Movie (2009-2015)
+
+      02:42:51 Niels Christiansen & The "Adults Welcome" Strategy (2017-2020)
+
+      03:03:28 LEGO's Experiential Brand & IP Platform
+
+      03:16:17 The Business Today & Pricing Analysis
+
+      03:28:09 Analysis: KIRKBI, Retail & Secondary Market
+
+      03:35:45 Bear vs. Bull Cases & N of 1
+
+      03:45:38 7 Powers
+
+      03:51:15 Valuation & Quintessence
+
+      03:54:41 Carve-Outs + Outro
+
+
+      Note: Acquired hosts and guests may hold assets discussed in this episode. This podcast is not investment advice,
+      and is intended for informational and entertainment purposes only. You should do your own research and make your
+      own independent decisions when considering any financial transactions.
+
+
+      Credit: “Who Got The Truth?” by Yung Spielberg feat. Mike Taylor
+    status: generated
+    priority: 1
   - id: 9c3ce276-af3c-49a3-9d45-94b784b9c6a5
     guid: 9c3ce276-af3c-49a3-9d45-94b784b9c6a5
     title: Seinfeld
