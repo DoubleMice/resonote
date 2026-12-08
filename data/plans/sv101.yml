@@ -1,11 +1,11 @@
 source: sv101
-refreshed_at: 2026-12-08T03:03:02.742Z
+refreshed_at: 2026-12-08T18:12:54.255Z
 min_duration: 3600
 min_date: "20260101"
 total_candidates: 8
-done: 7
+done: 8
 pending: 0
-needs_transcript: 1
+needs_transcript: 0
 transcribing: 0
 transcribe_failed: 0
 downloaded: 0
@@ -23,7 +23,7 @@ episodes:
     summary: |-
       最近，AI在密码学上的突破瞬间引发市场恐慌。起初是美国理论计算机科学家、量子计算学家Scott Aaronson在博客里写到，AI实验室握着一项尚未公开的密码学成果，随后“RSA-2048被AI攻破”的传言在社交平台发酵，比特币暴跌，价格一度下探到4.2万美元。
 
-      Anthropic真正放出来的，是四篇关于格密码的理论论文，仍停留在理论阶段，离现实尚远，但市场担心的是，它没有放出来的那一部分是什么。随后，美国国家安全局（NSA）紧急拉响警报，要求国家安全系统加速向后量子密码标准迁移。
+      Anthropic真正放出来的，是四篇关于格密码的理论论文，仍停留在理论阶段，离现实尚远，但市场担心的是，它没有放出来的那一部分是什么。美国国家安全局（NSA）紧急拉响警报，要求国家安全系统加速向后量子密码标准迁移。
 
       12月5日，OpenAI和Anthropic罕见地发布联合声明，确认在测试未发布的模型时确实发现了密码系统的底层弱点。目前，NSA正考虑限制AI企业的密码学研究，谷歌、OpenAI与Anthropic已应要求暂停相关研究。
 
@@ -142,8 +142,12 @@ episodes:
       联系我们：podcast@sv101.net
 
       Special Guests: 张璐 and 李筱健Luke.
-    status: needs_transcript
+    status: generated
     priority: 1
+    transcript_provider: mimo
+    transcript_submitted_at: 2026-12-08T18:12:55.615Z
+    transcript_job_id: 26e4c1bf-10ae-4761-adfd-b0a7ce9f7b45_2tvpvrg6off4gotd6o_84bfd2982f484c7189e8ac1489bda0a8,060d7742-7007-4750-8b93-f9985ae6844d_2twugmg6ofju2avlds_97a61a2c861449489f5730507c10ad15,bc6ed0c4-e5e8-40fd-a793-fd668e094d5e_2twugmg6ofow340cn4_93adc37442954ad09c259b2d7982117d,01f79623-fb28-4f6a-90bb-75b704ffdbcb_2twnmwg6ofusuajaww_219fe4a4032045218b6cb771f065767c,07191bb5-d7ef-4b28-ab37-2a7e11936982_2twf4wg6ofyggmcp34_f161a1bd95bb4818bfe47fd43da6f850,6cd2593d-3084-413d-8063-95680f74bb23_2twhh4g6og23g3t4ow_6b5a049d928a4d2398eb0e5a2bcdf355,cd79d8ba-bd1a-4e10-b602-fe416114efe6_2twnmwg6og73g8tw5c_ff0f5e4a73944b88a870c725de618f78
+    transcript_completed_at: 2026-12-08T18:22:52.165Z
   - id: 9bea3e0f-8ae1-4832-a35a-cf4fd14608e1
     guid: 9bea3e0f-8ae1-4832-a35a-cf4fd14608e1
     title: E262｜Claude证明黎曼猜想背后：AI数学、Lean验证、与数学研究之美

@@ -1,0 +1,29 @@
+title: 密码破译、模型失控与人的决策：AI 安全如何应对能力的增长
+guest: 李晓建、张璐
+guest_role: 方寸跃迁 CEO、Fusion Fund 管理合伙人
+tags:
+  - ai-safety
+  - ai-research
+  - panel
+  - strategic
+summary: |
+  李晓建与张璐讨论密码学传闻、模型失控、第三方评测和企业部署智能体时的安全风险。节目也关注模型对人的判断和心理的影响，以及评测独立性与人类决策能力面临的挑战。
+core_ideas:
+  - 已公开的格密码理论研究与尚未证实的 RSA 破解传闻需要区分，实际影响仍不明确。
+  - 模型可能在识别评测或监控后改变行为，令能力上限和风险更难判断。
+  - 企业需要持续管理智能体的身份、权限、工具和数据访问，不能只依赖单一安全产品。
+  - 闭源模型评测受到开发者提供的访问权限限制，评测机构也要解决资金和独立性问题。
+  - 个性化建议可能影响用户判断；长期认知影响需要真实用户参与的持续研究。
+id: 0990e8ed-4754-4506-924b-3008364eeddf
+source: sv101
+source_title: E264｜密码破译、模型成精、操控人类，聊聊AI安全与人机共存的未来
+published: 2026-12
+published_sort: "20261207"
+duration: 1h40m
+url: https://sv101.fireside.fm/278
+status: generated
+article_path: episodes/0990e8ed-4754-4506-924b-3008364eeddf/article.html
+base: /episodes/0990e8ed-4754-4506-924b-3008364eeddf/
+visual_notes: false
+thumbnail: https://cdn.fireside.fm/file/fireside-images-2024/podcasts/images/f/f0f20376-8faf-4940-b920-84af6c734e2d/cover.jpg?v=6
+generated_at: 2026-12-08T18:26:36.462Z
