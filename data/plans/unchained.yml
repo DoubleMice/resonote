@@ -1,15 +1,122 @@
 source: unchained
-refreshed_at: 2026-12-08T18:12:54.215Z
+refreshed_at: 2026-12-09T03:03:54.502Z
 min_duration: 3300
-min_date: "20261117"
-total_candidates: 7
+min_date: "20261118"
+total_candidates: 8
 done: 7
 pending: 0
-needs_transcript: 0
+needs_transcript: 1
 transcribing: 0
 transcribe_failed: 0
 downloaded: 0
 episodes:
+  - id: a78a6bb2-f341-11f1-83e1-a3e5e1a5e338
+    guid: a78a6bb2-f341-11f1-83e1-a3e5e1a5e338
+    title: Why Moving Bitcoin to Post-Quantum Keys Is Harder Than Picking a Scheme
+    duration: 4391
+    published: Tue, 08 Dec 2026 20:07:26 -0000
+    published_sort: "20261208"
+    first_seen_at: 2026-12-09T03:03:54.497Z
+    url: https://pdrl.fm/98e0b1/traffic.megaphone.fm/LSHML4576786379.mp3
+    audio_url: https://pdrl.fm/98e0b1/traffic.megaphone.fm/LSHML4576786379.mp3
+    image: https://megaphone-images.spotifycdn.com/podcasts/a78a6bb2-f341-11f1-83e1-a3e5e1a5e338/image/f1ca1de661d2c327182db1760e106950.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress
+    summary: >-
+      Picking a new post-AI signature scheme for Bitcoin may be the easy part. Getting wallets, exchanges and holders to
+      migrate before a break? Not so much.
+
+
+      ========================================================
+
+
+      Thank you to our sponsors!
+
+        Your personal information may be more exposed than you think. Cape is a privacy-first mobile carrier built to help protect your data and reduce unwanted tracking. Get 33% off your first 6 months with code UNCHAINED.
+
+        Already Have a Crypto-Backed Loan? Get a Better Rate with Arch Lending.
+
+      Arch Lending can beat your current crypto-backed loan interest rate by up to 2%, subject to eligibility. Plus,
+      refinance an eligible third-party crypto loan by December 31 and pay no Arch origination fee. Use code
+      SwitchToArch to explore refinancing. Terms and eligibility apply.
+
+
+      Explore Refinancing
+
+
+      ========================================================
+
+
+      After frontier AI labs said they had found weaknesses in cryptography now in use, and Cloudflare CEO Matthew
+      Prince told people to assume anything built on RSA or elliptic curves was affected, Bitcoin fell 15% overnight and
+      touched about $41,000. A group of Bitcoin developers then made post-quantum signatures their top priority, with
+      proposals due by the end of January 2027.
+
+
+      Jameson Lopp, Chief Security Officer of Casa, Ian Smith, CEO of Quantum EVM, and Muneeb Ali, Founder of Stacks,
+      join Laura Shin to work through the timeline. All three expect a new scheme to arrive in time; the migration is
+      where their confidence drops. They cover hash-based SHRINCS signatures and transactions roughly 10x bigger, Galaxy
+      data on how fast most of Bitcoin's value could move, and Lopp's BIP-361 proposal for coins left on exposed keys.
+
+
+      The hardest question may not be technical: who decides what happens to the coins nobody moves, like Satoshi's?
+
+
+      Host:
+
+        Laura Shin - Founder, CEO and Host of Unchained
+
+      Guests:
+
+        Jameson Lopp - Chief Security Officer of Casa
+
+        Ian Smith - CEO of Quantum EVM
+
+        Muneeb Ali - Founder of Stacks
+
+      Timestamps
+
+
+      🎬 00:00 Intro
+
+
+      🔐 01:35 How a warning about elliptic curve cryptography sent Bitcoin down to $41K
+
+
+      🎯 03:30 On a scale of 1 to 10, will Bitcoin meet the AI and quantum threat in time?
+
+
+      📊 09:25 Why Muneeb says 90% of Bitcoin's value could migrate in a couple of days
+
+
+      🗓️ 11:23 Jameson's roadmap: pick a scheme, activate it, upgrade wallets, move coins
+
+
+      🧮 20:15 Why Muneeb thinks a weakened curve still wouldn't touch smaller addresses
+
+
+      💳 24:34 Arch Lending: Refinance an eligible crypto loan by December 31 and Arch will waive your origination fee
+      at https://unchainedcrypto.com/go/arch-podcast-sn
+
+
+      📱 25:23 Cape: Get 33% off your first 6 months with code UNCHAINED at https://unchainedcrypto.com/go/cape-sn
+
+
+      ⏱️ 26:22 Ian's timeline: specs by January, wallets by April, testing by September
+
+
+      🧱 32:09 Will hash-based signatures push Bitcoin toward bigger blocks?
+
+
+      🪙 39:14 What to do with coins on exposed keys, like Satoshi's, from 'code is law' to BIP-361
+
+
+      🔥 53:38 Muneeb's case for a rate limit on coins leaving exposed addresses
+
+
+      🔏 01:02:09 SHRINCS, BIP-360 or Espresso: which post-quantum path the panel backs
+
+      Learn more about your ad choices. Visit megaphone.fm/adchoices
+    status: needs_transcript
+    priority: 1
   - id: 6a9675e2-f004-11f1-9d95-fbc26d313d93
     guid: 6a9675e2-f004-11f1-9d95-fbc26d313d93
     title: Why All Blockchains Must Become Post-AI and Post-Quantum Secure ASAP
@@ -19,7 +126,7 @@ episodes:
     first_seen_at: 2026-12-04T18:08:51.396Z
     url: https://pdrl.fm/98e0b1/traffic.megaphone.fm/LSHML1485038284.mp3
     audio_url: https://pdrl.fm/98e0b1/traffic.megaphone.fm/LSHML1485038284.mp3
-    image: https://megaphone-images.spotifycdn.com/podcasts/6a9675e2-f004-11f1-9d95-fbc26d313d93/image/d0c8820cde0c469b79ddf4b27342866e.png?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress
+    image: https://megaphone-images.spotifycdn.com/podcasts/6a9675e2-f004-11f1-9d95-fbc26d313d93/image/d0c8820cde0c469b79ddf4b27342866e.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress
     summary: >-
       The NSA said migrate now, CISA said there's no immediate threat, and bitcoin fell about 15%. Justin Drake and Alex
       Pruden on what the AI cryptography scare means.
@@ -121,7 +228,7 @@ episodes:
     first_seen_at: 2026-12-04T03:03:33.219Z
     url: https://pdrl.fm/98e0b1/traffic.megaphone.fm/LSHML1558975581.mp3
     audio_url: https://pdrl.fm/98e0b1/traffic.megaphone.fm/LSHML1558975581.mp3
-    image: https://megaphone-images.spotifycdn.com/podcasts/a2374688-ef60-11f1-ad49-eb5adeaca9a0/image/9b4e8dbbb8989fbcde0f212844dec7c9.png?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress
+    image: https://megaphone-images.spotifycdn.com/podcasts/a2374688-ef60-11f1-ad49-eb5adeaca9a0/image/9b4e8dbbb8989fbcde0f212844dec7c9.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress
     summary: >-
       StarkWare's Eli Ben-Sasson says AI has turned cryptography's ground into "sand" and lays out which post-quantum
       options still hold up.
@@ -219,7 +326,7 @@ episodes:
     first_seen_at: 2026-12-03T03:04:08.557Z
     url: https://pdrl.fm/98e0b1/traffic.megaphone.fm/LSHML1517622445.mp3
     audio_url: https://pdrl.fm/98e0b1/traffic.megaphone.fm/LSHML1517622445.mp3
-    image: https://megaphone-images.spotifycdn.com/podcasts/295bdb2e-ee80-11f1-bfb0-e3de170315bd/image/bba780fc69c16e27168989b9ff35a2f9.png?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress
+    image: https://megaphone-images.spotifycdn.com/podcasts/295bdb2e-ee80-11f1-bfb0-e3de170315bd/image/bba780fc69c16e27168989b9ff35a2f9.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress
     summary: >-
       An unreleased Anthropic model found a quantum attack on the math behind NIST's post-quantum standards. Justin
       Drake on why its "galactic" numbers may not stay that way.
@@ -319,7 +426,7 @@ episodes:
     first_seen_at: 2026-11-25T18:09:19.870Z
     url: https://pdrl.fm/98e0b1/traffic.megaphone.fm/LSHML9748430360.mp3
     audio_url: https://pdrl.fm/98e0b1/traffic.megaphone.fm/LSHML9748430360.mp3
-    image: https://megaphone-images.spotifycdn.com/podcasts/b3b5a62e-e8f4-11f1-b82a-c3a1913aa16f/image/55ae5888a520e9591d70a7638a5a5bc0.png?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress
+    image: https://megaphone-images.spotifycdn.com/podcasts/b3b5a62e-e8f4-11f1-b82a-c3a1913aa16f/image/55ae5888a520e9591d70a7638a5a5bc0.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress
     summary: >-
       North Korea drained $6.4 billion from Binance. Taylor Monahan lays out why most of the record 44% frozen came
       early, and why tracing the rest rarely pays off now.
@@ -427,7 +534,7 @@ episodes:
     first_seen_at: 2026-11-25T03:03:22.690Z
     url: https://pdrl.fm/98e0b1/traffic.megaphone.fm/LSHML5242191082.mp3
     audio_url: https://pdrl.fm/98e0b1/traffic.megaphone.fm/LSHML5242191082.mp3
-    image: https://megaphone-images.spotifycdn.com/podcasts/04211822-e838-11f1-8bbe-0b7c80bf7a3f/image/7359a000a8a436dbffae7248b37d323c.png?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress
+    image: https://megaphone-images.spotifycdn.com/podcasts/04211822-e838-11f1-8bbe-0b7c80bf7a3f/image/7359a000a8a436dbffae7248b37d323c.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress
     summary: >-
       What if AI data centers mined crypto on the side? Ryan Watkins of Syncracy Capital lays out how Pearl's footprint
       could pass Bitcoin's with about 12.5% of data center capacity.
@@ -531,7 +638,7 @@ episodes:
     first_seen_at: 2026-11-20T03:03:14.867Z
     url: https://pdrl.fm/98e0b1/traffic.megaphone.fm/LSHML2189071904.mp3
     audio_url: https://pdrl.fm/98e0b1/traffic.megaphone.fm/LSHML2189071904.mp3
-    image: https://megaphone-images.spotifycdn.com/podcasts/2fabddb8-e457-11f1-a5c5-d7971c18aa50/image/4d93529665531945bae49a2c424a46d6.png?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress
+    image: https://megaphone-images.spotifycdn.com/podcasts/2fabddb8-e457-11f1-a5c5-d7971c18aa50/image/4d93529665531945bae49a2c424a46d6.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress
     summary: >-
       Anthropic is raising $81.3 billion at a $1.5 trillion valuation. Kain, Tay and Austin ask whether an IPO this
       risky, existentially and financially, is one to buy.
@@ -641,7 +748,7 @@ episodes:
     first_seen_at: 2026-11-18T05:22:51.283Z
     url: https://pdrl.fm/98e0b1/traffic.megaphone.fm/LSHML6962118769.mp3
     audio_url: https://pdrl.fm/98e0b1/traffic.megaphone.fm/LSHML6962118769.mp3
-    image: https://megaphone-images.spotifycdn.com/podcasts/7e252e40-e2fe-11f1-927a-fbe1f6fcd054/image/6da3918c7c015617ee87db8f4414b201.png?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress
+    image: https://megaphone-images.spotifycdn.com/podcasts/7e252e40-e2fe-11f1-927a-fbe1f6fcd054/image/6da3918c7c015617ee87db8f4414b201.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress
     summary: >-
       SEC Director Jamie Selway and Securitize President Brett Redfearn on why 67 companies opted out of OKX ICE, and
       what could bring them back.
