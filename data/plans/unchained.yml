@@ -1,9 +1,9 @@
 source: unchained
-refreshed_at: 2026-12-09T18:10:28.351Z
+refreshed_at: 2026-12-10T03:03:37.966Z
 min_duration: 3300
-min_date: "20261118"
-total_candidates: 8
-done: 7
+min_date: "20261119"
+total_candidates: 7
+done: 6
 pending: 0
 needs_transcript: 0
 transcribing: 0
@@ -118,8 +118,8 @@ episodes:
     status: failed
     priority: 1
     transcript_provider: mimo
-    transcript_submitted_at: 2026-12-09T18:10:29.286Z
     transcript_job_id: 53774c84-e40f-451e-901a-3d31673acaa8_2tvlj1g6rzmvfkujuo_028c8f734d374edc964d588a58c24fff,28c6e8ac-6459-4df8-919e-d15c04c835dd_2tvqqpg6rzr285yark_2ede2c6dee4c41ce9e0057675d7afd64,b09a91f7-f03e-4869-b9c0-dc95a2290207_2u542ag6rzu6k5vu9s_d77697be1b4d4654840bf5d5d4cccb9a,9bdc44d0-aaea-4c89-8782-435c7a1bd642_2twu75g6rzx7q31lvk_90279f738646443989ea07919aa34268,e01ad8de-41b7-4044-8a31-db5644a36205_2twl07g6s01o0v1l34_1f69d857962140fba644d82ff832a659
+    transcript_submitted_at: 2026-12-09T18:10:29.286Z
     transcript_completed_at: 2026-12-09T18:16:29.095Z
   - id: 6a9675e2-f004-11f1-9d95-fbc26d313d93
     guid: 6a9675e2-f004-11f1-9d95-fbc26d313d93
@@ -743,102 +743,3 @@ episodes:
     transcript_job_id: 159b7cbb-c952-4e8e-a142-87f5e76653a1_2twee0g56z1uzqojr4_7ae6e413af644e4d8279975e725492e3,0a78d4f5-6fd5-416d-bb52-06cefe5f1491_2twfkag56z8hpczk00_d26699180d6d45128d8df83b54ef23ab,0c930291-3d09-4602-86b1-dc94b4ed5800_2tvsing56zfi7pd534_223f4bb3b6dc4ca98398924dd9676eba,402d7389-f6a5-403d-b610-a706081e7666_2twm9wg56zr8w0vls0_cd1cb5c0a6e746d1ab6ca89ab16d5190,08b549c9-1ff7-48d8-8297-62f46650be63_2smzk6g56zwu24ey2o_3f8a923017634f069565b39c802976ce
     transcript_submitted_at: 2026-11-23T18:40:52.132Z
     transcript_completed_at: 2026-11-23T18:51:10.652Z
-  - id: 7e252e40-e2fe-11f1-927a-fbe1f6fcd054
-    guid: 7e252e40-e2fe-11f1-927a-fbe1f6fcd054
-    title: Why So Many Public Companies Are Saying No to Tokenized Stocks
-    duration: 3862
-    published: Wed, 18 Nov 2026 03:16:00 -0000
-    published_sort: "20261118"
-    first_seen_at: 2026-11-18T05:22:51.283Z
-    url: https://pdrl.fm/98e0b1/traffic.megaphone.fm/LSHML6962118769.mp3
-    audio_url: https://pdrl.fm/98e0b1/traffic.megaphone.fm/LSHML6962118769.mp3
-    image: https://megaphone-images.spotifycdn.com/podcasts/7e252e40-e2fe-11f1-927a-fbe1f6fcd054/image/6da3918c7c015617ee87db8f4414b201.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress
-    summary: >-
-      SEC Director Jamie Selway and Securitize President Brett Redfearn on why 67 companies opted out of OKX ICE, and
-      what could bring them back.
-
-
-      ========================================================
-
-
-      Thank you to our sponsor!
-
-        Put your crypto to work with Nexo: earn daily interest or borrow funds against your assets on one platform trusted by more than 10 million clients.
-
-      Find out more at ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠https://unchainedcrypto.com/go/nexo-podcast-sn⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠.
-
-
-      Geo-restrictions, eligibility and terms apply.
-
-
-      ========================================================
-
-
-      Sixty-seven companies have opted out so far of having their shares traded on OKX ICE's tokenized stock venue, and
-      a full-page Wall Street Journal ad warned CEOs that crypto would soon tokenize their stock on unregulated venues.
-
-
-      Jamie Selway, Director of the SEC's Division of Trading and Markets, and Brett Redfearn, President of Securitize,
-      join Laura Shin to sort out what the SEC's innovation exemption actually allows. Selway lays out its design: a
-      five-year term, volume caps as low as 25 basis points, and a 30-day issuer consent window. Redfearn argues that
-      tokenizing a stock and trading it on a TSV are two different things.
-
-
-      They also cover the Hims & Hers token that hit $132 offshore, weekend pricing, why synthetics are off the table
-      for now, and the "investomer." Selway says a rule proposal has to be a 2027 event, so the next year of trading may
-      shape the rules that follow.
-
-
-      Host:
-
-        ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠Laura Shin⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠, Host / Unchained
-
-      Guests:
-
-        Brett Redfearn - President of Securitize
-
-        Jamie Selway - Director of the Division of Trading and Markets at the SEC
-
-      Timestamps
-
-
-      🎬 00:00 Intro
-
-
-      🚪 01:26 Why 67 companies opted out of OKX ICE, and whether they can opt back in
-
-
-      📰 07:09 From the AMC spat to the WSJ ad: where the issuer pushback came from
-
-
-      💙 14:32 Nexo: Earn daily interest on your crypto or borrow funds against your assets at
-      https://unchainedcrypto.com/go/nexo-podcast-yt
-
-
-      🔗 14:57 Why Brett says tokenizing a stock and trading it on a TSV aren't the same
-
-
-      📊 23:19 How Jamie and Brett answer issuers worried about price and volatility
-
-
-      🏛️ 28:26 Jamie on the exemption's design: 5 years, volume caps, 30-day consent
-
-
-      🪙 35:25 How Securitize's tokenized stocks trade outside the exemption
-
-
-      💊 48:37 The Hims & Hers token that traded 4.5x higher than the stock: could it happen under the exemption?
-
-
-      🌍 55:01 Will the SEC ever allow tokenized synthetics in the US?
-
-
-      📅 01:02:33 When Jamie expects the SEC to propose final rules for tokenized trading
-
-      Learn more about your ad choices. Visit megaphone.fm/adchoices
-    status: generated
-    priority: 1
-    transcript_provider: mimo
-    transcript_job_id: 6b2e802b-22ac-466c-965b-d0ee6047d13f_2twg4ig4p2yfowczr4_10ed5a5e56784f3db4e9b6248f4ae294,44df218d-80b1-4947-baf7-6827407a6cef_2twso4g4p34yi03wn4_3e4e9b99512548ef83c5ee1ece200c0b,5bfae5ac-ff1a-4ab1-a4d3-84ae5aa05519_2twil1g4p3ahf1exvk_9bb8ced1c9444f36a4cd1fdc50db8fda,f4d66a68-730e-4287-9252-53d84cf59aee_2twil1g4p3fuhsvcao_ece6d8d5f7e0446884c02cd91d82e263,0f975e17-1ce8-4bd2-9d3d-ebcceef70de4_2tvmopg4p3l7io5pfk_099fad0402e549a3ae778d46882b4e7f
-    transcript_submitted_at: 2026-11-18T18:20:23.554Z
-    transcript_completed_at: 2026-11-18T18:28:12.829Z
