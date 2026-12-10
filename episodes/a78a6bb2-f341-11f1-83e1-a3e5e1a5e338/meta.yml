@@ -1,0 +1,27 @@
+title: 比特币迁往抗量子密钥，为何比选择签名方案更难
+guest: Jameson Lopp、Ian Smith、Manibali
+guest_role: Casa 首席安全官、Quantum EVM 首席执行官兼首席技术官、Stacks 创始人
+tags:
+  - panel
+  - technical
+summary: |
+  比特币开发者准备提出抗量子签名方案，但协议升级、钱包适配和资金迁移各有不同的时间与空间约束。三位嘉宾讨论攻击成本、区块容量和暴露公钥的旧币如何处置，并对迁移速度和限制旧币交易存在分歧。
+core_ideas:
+  - 新签名方案仍需社区审议、协议启用和钱包等基础设施适配，用户迁移可能持续多年。
+  - 按资金价值计算的迁移时间可能短于迁移全部交易输出的时间，但攻击成本会改变需要保护的范围。
+  - 抗量子签名的数据量可能增加交易对区块空间的需求，并与迁移争用容量。
+  - 对未迁移旧币的选择包括维持现状、限制转移速度，以及设置迁移期限并研究恢复机制。
+  - 候选方案在签名大小、状态管理、钱包兼容性与密码算法灵活性之间存在不同取舍。
+id: a78a6bb2-f341-11f1-83e1-a3e5e1a5e338
+source: unchained
+source_title: Why Moving Bitcoin to Post-Quantum Keys Is Harder Than Picking a Scheme
+published: 2026-12
+published_sort: "20261208"
+duration: 1h13m
+url: https://pdrl.fm/98e0b1/traffic.megaphone.fm/LSHML4576786379.mp3
+status: generated
+article_path: episodes/a78a6bb2-f341-11f1-83e1-a3e5e1a5e338/article.html
+base: /episodes/a78a6bb2-f341-11f1-83e1-a3e5e1a5e338/
+visual_notes: false
+thumbnail: https://megaphone-images.spotifycdn.com/podcasts/a78a6bb2-f341-11f1-83e1-a3e5e1a5e338/image/f1ca1de661d2c327182db1760e106950.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress
+generated_at: 2026-12-10T18:12:07.155Z

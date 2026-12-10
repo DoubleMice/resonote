@@ -1,9 +1,9 @@
 source: unchained
-refreshed_at: 2026-12-10T03:03:37.966Z
+refreshed_at: 2026-12-10T18:08:43.060Z
 min_duration: 3300
 min_date: "20261119"
 total_candidates: 7
-done: 6
+done: 7
 pending: 0
 needs_transcript: 0
 transcribing: 0
@@ -115,7 +115,7 @@ episodes:
       🔏 01:02:09 SHRINCS, BIP-360 or Espresso: which post-quantum path the panel backs
 
       Learn more about your ad choices. Visit megaphone.fm/adchoices
-    status: failed
+    status: generated
     priority: 1
     transcript_provider: mimo
     transcript_job_id: 53774c84-e40f-451e-901a-3d31673acaa8_2tvlj1g6rzmvfkujuo_028c8f734d374edc964d588a58c24fff,28c6e8ac-6459-4df8-919e-d15c04c835dd_2tvqqpg6rzr285yark_2ede2c6dee4c41ce9e0057675d7afd64,b09a91f7-f03e-4869-b9c0-dc95a2290207_2u542ag6rzu6k5vu9s_d77697be1b4d4654840bf5d5d4cccb9a,9bdc44d0-aaea-4c89-8782-435c7a1bd642_2twu75g6rzx7q31lvk_90279f738646443989ea07919aa34268,e01ad8de-41b7-4044-8a31-db5644a36205_2twl07g6s01o0v1l34_1f69d857962140fba644d82ff832a659
