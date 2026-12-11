@@ -1,15 +1,134 @@
 source: unchained
-refreshed_at: 2026-12-11T03:03:59.159Z
+refreshed_at: 2026-12-11T18:25:41.424Z
 min_duration: 3300
 min_date: "20261120"
-total_candidates: 6
-done: 6
+total_candidates: 7
+done: 7
 pending: 0
 needs_transcript: 0
 transcribing: 0
 transcribe_failed: 0
 downloaded: 0
 episodes:
+  - id: 8d0aa0b2-f51d-11f1-ba44-c76e8e841faf
+    guid: 8d0aa0b2-f51d-11f1-ba44-c76e8e841faf
+    title: "Uneasy Money: How Base Is Rebuilding Its Accounts to Survive the Next Cryptography Break"
+    duration: 4454
+    published: Fri, 11 Dec 2026 06:01:18 -0000
+    published_sort: "20261211"
+    first_seen_at: 2026-12-11T18:25:41.418Z
+    url: https://pdrl.fm/98e0b1/traffic.megaphone.fm/LSHML5671636348.mp3
+    audio_url: https://pdrl.fm/98e0b1/traffic.megaphone.fm/LSHML5671636348.mp3
+    image: https://megaphone-images.spotifycdn.com/podcasts/8d0aa0b2-f51d-11f1-ba44-c76e8e841faf/image/6a6ee41cdd6d6d43dc82828e6c4af39b.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress
+    summary: >-
+      AI labs found weaknesses in some cryptography. Base creator Jesse Pollak lays out why Coinbase is moving with
+      urgency, not panic, and what Base ships in Q1.
+
+
+      ========================================================
+
+
+      Thank you to our sponsor!
+
+
+      Your personal information may be more exposed than you think. Cape is a privacy-first mobile carrier built to help
+      protect your data and reduce unwanted tracking. Get 33% off your first 6 months with code UNCHAINED.
+
+        Already Have a Crypto-Backed Loan? Get a Better Rate with Arch Lending.
+
+      Arch Lending can beat your current crypto-backed loan interest rate by up to 2%, subject to eligibility. Plus,
+      refinance an eligible third-party crypto loan by December 31 and pay no Arch origination fee. Use code
+      SwitchToArch to explore refinancing. Terms and eligibility apply.
+
+
+      Explore Refinancing
+
+
+      ========================================================
+
+
+      On December 2, the NSA, CISA, and the White House cyber office said AI labs had found weaknesses in some of the
+      cryptography crypto relies on. Now every major network is racing to upgrade.
+
+
+      Jesse Pollak, creator and head of Base, joins Kain Warwick, Taylor Monahan, and Austin Griffith to lay out why
+      Coinbase is treating the moment as urgent but not existential. Pollak argues crypto can upgrade its financial
+      rails once, while legacy institutions play whack-a-mole for years.
+
+
+      They cover how Base's layered proof systems contained the BN254 risk, the Q1 plan for post-quantum signatures, a
+      push for 12 to 24 hard forks next year, the Ethereum Foundation's three planned upgrades, the AI controls behind
+      Coinbase's security culture, Base's shift to two-person product pods, and Anthropic's new limits on using Claude
+      for cryptanalysis.
+
+
+      The bet underneath it all: the same AI that exposed the cracks may be what lets crypto patch them first.
+
+
+      Hosts:
+
+        Kain Warwick - Host of Uneasy Money and Founder of Infinex and Synthetix
+
+        Taylor Monahan - Co-host of Uneasy Money and Security Expert
+
+        Austin Griffith - Co-host of Uneasy Money and Builder Enablement at Ethereum Foundation
+
+      Guest:
+
+        Jesse Pollak - Creator and Head of Base
+
+      Timestamps
+
+
+      🎬 00:00 Intro
+
+
+      🔐 01:31 AI labs found weak cryptography: why Jesse sees urgency, not panic
+
+
+      🧬 13:05 How Base's layered proof systems kept the BN254 risk contained
+
+
+      🏗️ 15:47 Austin on why the EF plans three hard forks next year
+
+
+      🛡️ 21:34 How Coinbase uses Mythos and AI auditing to harden Base
+
+
+      💸 23:52 Arch Lending: Beat your current crypto-backed loan rate by up to 2% with code SwitchToArch at
+      https://unchainedcrypto.com/go/arch-podcast-sn
+
+
+      📱 24:40 Cape: Get 33% off your first 6 months with code UNCHAINED at https://unchainedcrypto.com/go/cape-sn
+
+
+      🔑 25:36 Base's Q1 plan for post-quantum signatures and configurable accounts
+
+
+      ⚙️ 28:10 Why Jesse wants Base shipping a hard fork every two to four weeks
+
+
+      🧑‍💻 39:46 Inside Jesse's agent harness: 15 projects, a chief of staff, one inbox
+
+
+      🔒 47:16 How Coinbase is rethinking security for an agent-native company
+
+
+      👥 54:37 Why Base replaced 10-person teams with two-person product pods
+
+
+      🤖 01:01:29 Claude's new cryptanalysis limits and why Jesse says open models matter
+
+
+      🚀 01:05:25 How engineers who dislike managing people can now manage agents
+
+      Learn more about your ad choices. Visit megaphone.fm/adchoices
+    status: generated
+    priority: 1
+    transcript_provider: mimo
+    transcript_submitted_at: 2026-12-11T18:25:42.700Z
+    transcript_job_id: a2d97541-b202-4e34-8a82-2abc366468ae_2u526bg6z5wrwj6e4g_f369a68587f84684b1b0ad94c70d9903,0e92a055-3a92-4e35-9770-944d1288f813_2twrgdg6z60z3hckjk_11bc873cd6d7438cb0390fdeb574a568,16a2c53e-beb7-46d3-9791-bbfa4c824426_2sn0eug6z64w4d0jk0_ec0f0c12d6994c4e9a7376af59c2807c,48236b65-0f68-4cc5-b672-96302db5e9bc_2rzjtcg6z6a93ufklc_27afd436b1e7494c8a85fa8de70b1b0a,3881bd6f-73af-45f7-9f1c-7540172b5f7d_2twmu1g6z6eeax2l1c_c9b0063344124cfa83d85e21333958f9
+    transcript_completed_at: 2026-12-11T18:32:50.155Z
   - id: a78a6bb2-f341-11f1-83e1-a3e5e1a5e338
     guid: a78a6bb2-f341-11f1-83e1-a3e5e1a5e338
     title: Why Moving Bitcoin to Post-Quantum Keys Is Harder Than Picking a Scheme

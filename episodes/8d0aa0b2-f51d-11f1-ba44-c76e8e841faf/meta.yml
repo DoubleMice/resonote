@@ -1,0 +1,29 @@
+title: Base 如何重建账户，以应对下一次密码学突破
+guest: Jesse Pollak
+guest_role: Base 创建者及负责人
+tags:
+  - interview
+  - engineer
+  - technical
+  - ai-products
+summary: |
+  Base 负责人 Jesse Pollak 介绍账户签名方案迁移、分层防护和后量子升级计划，并说明新算法本身也可能需要更换。访谈还讨论 Coinbase 如何使用 AI 审计和限制智能体权限，以及 Base 如何重新组织开发团队。
+core_ideas:
+  - Base 计划在 2027 年第一季度支持后量子签名，随后逐步升级证明和网络通信等组件。
+  - Pollak 希望账户可以更换验证方案，并与其他生态协调有限的一组标准；旧私钥的权限也需要处理。
+  - Coinbase 使用 AI 辅助安全审计，同时限制数据保留、敏感信息外传和智能体操作权限。
+  - Base 将团队改为产品与工程负责人组成的双人小组，但安全、法务等团队可能面临新的协调压力。
+  - Pollak 认为智能体会改变工程师的工作，产品决策与技术架构仍需要不同的专长。
+id: 8d0aa0b2-f51d-11f1-ba44-c76e8e841faf
+source: unchained
+source_title: "Uneasy Money: How Base Is Rebuilding Its Accounts to Survive the Next Cryptography Break"
+published: 2026-12
+published_sort: "20261211"
+duration: 1h14m
+url: https://pdrl.fm/98e0b1/traffic.megaphone.fm/LSHML5671636348.mp3
+status: generated
+article_path: episodes/8d0aa0b2-f51d-11f1-ba44-c76e8e841faf/article.html
+base: /episodes/8d0aa0b2-f51d-11f1-ba44-c76e8e841faf/
+visual_notes: false
+thumbnail: https://megaphone-images.spotifycdn.com/podcasts/8d0aa0b2-f51d-11f1-ba44-c76e8e841faf/image/6a6ee41cdd6d6d43dc82828e6c4af39b.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress
+generated_at: 2026-12-11T18:36:23.807Z
