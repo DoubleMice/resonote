@@ -42207,3 +42207,71 @@ jobs:
     submitted_at: 2026-12-11T18:25:42.700Z
     updated_at: 2026-12-11T18:32:50.155Z
     completed_at: 2026-12-11T18:32:50.155Z
+  - key: flirting-with-models:6d888a01-f2ed-40e4-a764-d6b0257ad860:20261214:https://episodes.captivate.fm/episode/6d888a01-f2ed-40e4-a764-d6b0257ad860.mp3:mimo:2026-12-14T18:33:41.293Z:chunk:0
+    parent_key: flirting-with-models:6d888a01-f2ed-40e4-a764-d6b0257ad860:20261214:https://episodes.captivate.fm/episode/6d888a01-f2ed-40e4-a764-d6b0257ad860.mp3
+    attempt_key: flirting-with-models:6d888a01-f2ed-40e4-a764-d6b0257ad860:20261214:https://episodes.captivate.fm/episode/6d888a01-f2ed-40e4-a764-d6b0257ad860.mp3:mimo:2026-12-14T18:33:41.293Z
+    provider: mimo
+    id: 6d888a01-f2ed-40e4-a764-d6b0257ad860
+    source: flirting-with-models
+    title: Ori Ben-Akiva – Preparing for the Next Quant Winter (S8E2)
+    audio_url: https://episodes.captivate.fm/episode/6d888a01-f2ed-40e4-a764-d6b0257ad860.mp3
+    task_id: 2039fffa-c49f-4fa4-b3f6-745e13973784_2u6an6g79vzbkek0zk_4a20a0741fe04d2c9c11b56fc35ceff5
+    submission_mode: data_uri
+    chunk_index: 0
+    chunk_count: 4
+    status: succeeded
+    retries: 0
+    submitted_at: 2026-12-14T18:33:41.293Z
+    updated_at: 2026-12-14T18:35:04.203Z
+    completed_at: 2026-12-14T18:35:04.203Z
+  - key: flirting-with-models:6d888a01-f2ed-40e4-a764-d6b0257ad860:20261214:https://episodes.captivate.fm/episode/6d888a01-f2ed-40e4-a764-d6b0257ad860.mp3:mimo:2026-12-14T18:33:41.293Z:chunk:1
+    parent_key: flirting-with-models:6d888a01-f2ed-40e4-a764-d6b0257ad860:20261214:https://episodes.captivate.fm/episode/6d888a01-f2ed-40e4-a764-d6b0257ad860.mp3
+    attempt_key: flirting-with-models:6d888a01-f2ed-40e4-a764-d6b0257ad860:20261214:https://episodes.captivate.fm/episode/6d888a01-f2ed-40e4-a764-d6b0257ad860.mp3:mimo:2026-12-14T18:33:41.293Z
+    provider: mimo
+    id: 6d888a01-f2ed-40e4-a764-d6b0257ad860
+    source: flirting-with-models
+    title: Ori Ben-Akiva – Preparing for the Next Quant Winter (S8E2)
+    audio_url: https://episodes.captivate.fm/episode/6d888a01-f2ed-40e4-a764-d6b0257ad860.mp3
+    task_id: 10266d94-a0a4-441d-9240-6e98fea158a5_2twhprg79w33pyps00_30093fd138ca4116a0243e521e8540c7
+    submission_mode: data_uri
+    chunk_index: 1
+    chunk_count: 4
+    status: succeeded
+    retries: 0
+    submitted_at: 2026-12-14T18:33:41.293Z
+    updated_at: 2026-12-14T18:36:06.509Z
+    completed_at: 2026-12-14T18:36:06.509Z
+  - key: flirting-with-models:6d888a01-f2ed-40e4-a764-d6b0257ad860:20261214:https://episodes.captivate.fm/episode/6d888a01-f2ed-40e4-a764-d6b0257ad860.mp3:mimo:2026-12-14T18:33:41.293Z:chunk:2
+    parent_key: flirting-with-models:6d888a01-f2ed-40e4-a764-d6b0257ad860:20261214:https://episodes.captivate.fm/episode/6d888a01-f2ed-40e4-a764-d6b0257ad860.mp3
+    attempt_key: flirting-with-models:6d888a01-f2ed-40e4-a764-d6b0257ad860:20261214:https://episodes.captivate.fm/episode/6d888a01-f2ed-40e4-a764-d6b0257ad860.mp3:mimo:2026-12-14T18:33:41.293Z
+    provider: mimo
+    id: 6d888a01-f2ed-40e4-a764-d6b0257ad860
+    source: flirting-with-models
+    title: Ori Ben-Akiva – Preparing for the Next Quant Winter (S8E2)
+    audio_url: https://episodes.captivate.fm/episode/6d888a01-f2ed-40e4-a764-d6b0257ad860.mp3
+    task_id: e3749128-c9fe-4681-95f3-5502c39d53c5_2twr5tg79w6fohex34_42a5722483514d1c9cd331d929e6e561
+    submission_mode: data_uri
+    chunk_index: 2
+    chunk_count: 4
+    status: succeeded
+    retries: 0
+    submitted_at: 2026-12-14T18:33:41.293Z
+    updated_at: 2026-12-14T18:36:56.554Z
+    completed_at: 2026-12-14T18:36:56.554Z
+  - key: flirting-with-models:6d888a01-f2ed-40e4-a764-d6b0257ad860:20261214:https://episodes.captivate.fm/episode/6d888a01-f2ed-40e4-a764-d6b0257ad860.mp3:mimo:2026-12-14T18:33:41.293Z:chunk:3
+    parent_key: flirting-with-models:6d888a01-f2ed-40e4-a764-d6b0257ad860:20261214:https://episodes.captivate.fm/episode/6d888a01-f2ed-40e4-a764-d6b0257ad860.mp3
+    attempt_key: flirting-with-models:6d888a01-f2ed-40e4-a764-d6b0257ad860:20261214:https://episodes.captivate.fm/episode/6d888a01-f2ed-40e4-a764-d6b0257ad860.mp3:mimo:2026-12-14T18:33:41.293Z
+    provider: mimo
+    id: 6d888a01-f2ed-40e4-a764-d6b0257ad860
+    source: flirting-with-models
+    title: Ori Ben-Akiva – Preparing for the Next Quant Winter (S8E2)
+    audio_url: https://episodes.captivate.fm/episode/6d888a01-f2ed-40e4-a764-d6b0257ad860.mp3
+    task_id: 471e5ddf-4b02-48b1-b426-69127743bd86_2twf2lg79w93ovnpj4_b0c0ad736ad54746b6075de5742270c1
+    submission_mode: data_uri
+    chunk_index: 3
+    chunk_count: 4
+    status: succeeded
+    retries: 0
+    submitted_at: 2026-12-14T18:33:41.293Z
+    updated_at: 2026-12-14T18:37:28.385Z
+    completed_at: 2026-12-14T18:37:28.385Z

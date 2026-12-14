@@ -1,0 +1,30 @@
+title: 为下一次量化寒冬做准备：因子暴露、组合韧性与投资约束
+guest: Ori Ben-Akiva
+guest_role: Man Numeric 系统化投资部门核心及总回报策略负责人
+tags:
+  - interview
+  - investor
+  - technical
+  - strategic
+summary: >
+  Ori Ben-Akiva 回顾 2018 年至 2020 年量化股票策略的困境，介绍团队如何以收益回归研究管理人的因子依赖，并反思 Man Numeric
+  自身的风险暴露。访谈还讨论动态信号、组合容量、指数集中与主动延伸策略，以及历史分析无法预先揭示的风险。
+core_ideas:
+  - 传统因子即使有长期经济逻辑，也可能同时受宏观环境和拥挤交易影响，经历多年回撤。
+  - 九因子回归能够衡量收益波动对所选因子的依赖，但未解释的波动不等于投资能力，也不能揭示暴露形成的原因。
+  - 寒冬前良好的历史指标未能预警 Man Numeric 的风险，Ben-Akiva 因而主张结合当前持仓、拥挤程度和压力测试。
+  - 动态模型可补充分散化，但静态回归中的低平均暴露也可能掩盖随时间变化的因子风险。
+  - 资产规模与指数集中会限制组合构建；主动延伸可扩大选股表达空间，但也引入杠杆和做空。
+id: 6d888a01-f2ed-40e4-a764-d6b0257ad860
+source: flirting-with-models
+source_title: Ori Ben-Akiva – Preparing for the Next Quant Winter (S8E2)
+published: 2026-12
+published_sort: "20261214"
+duration: 51m
+url: http://www.flirtingwithmodels.com/
+status: generated
+article_path: episodes/6d888a01-f2ed-40e4-a764-d6b0257ad860/article.html
+base: /episodes/6d888a01-f2ed-40e4-a764-d6b0257ad860/
+visual_notes: false
+thumbnail: https://artwork.captivate.fm/dba68b56-d44f-49bd-9159-3eaef1ee81d1/ori-ben-akiva-3000x3000.jpg
+generated_at: 2026-12-14T18:40:18.854Z

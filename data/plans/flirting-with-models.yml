@@ -1,15 +1,31 @@
 source: flirting-with-models
-refreshed_at: 2026-12-14T03:04:04.396Z
+refreshed_at: 2026-12-14T18:33:40.106Z
 min_duration: 1800
 min_date: "20260101"
-total_candidates: 2
-done: 2
+total_candidates: 3
+done: 3
 pending: 0
 needs_transcript: 0
 transcribing: 0
 transcribe_failed: 0
 downloaded: 0
 episodes:
+  - id: 6d888a01-f2ed-40e4-a764-d6b0257ad860
+    guid: 6d888a01-f2ed-40e4-a764-d6b0257ad860
+    title: Ori Ben-Akiva – Preparing for the Next Quant Winter (S8E2)
+    duration: 3079
+    published: Mon, 14 Dec 2026 00:00:00 -0500
+    published_sort: "20261214"
+    first_seen_at: 2026-12-14T18:33:40.106Z
+    url: http://www.flirtingwithmodels.com/
+    audio_url: https://episodes.captivate.fm/episode/6d888a01-f2ed-40e4-a764-d6b0257ad860.mp3
+    image: https://artwork.captivate.fm/dba68b56-d44f-49bd-9159-3eaef1ee81d1/ori-ben-akiva-3000x3000.jpg
+    status: generated
+    priority: 1
+    transcript_provider: mimo
+    transcript_submitted_at: 2026-12-14T18:33:41.293Z
+    transcript_job_id: 2039fffa-c49f-4fa4-b3f6-745e13973784_2u6an6g79vzbkek0zk_4a20a0741fe04d2c9c11b56fc35ceff5,10266d94-a0a4-441d-9240-6e98fea158a5_2twhprg79w33pyps00_30093fd138ca4116a0243e521e8540c7,e3749128-c9fe-4681-95f3-5502c39d53c5_2twr5tg79w6fohex34_42a5722483514d1c9cd331d929e6e561,471e5ddf-4b02-48b1-b426-69127743bd86_2twf2lg79w93ovnpj4_b0c0ad736ad54746b6075de5742270c1
+    transcript_completed_at: 2026-12-14T18:37:28.385Z
   - id: 600df4b7-4220-4de9-ab9e-0c5a25e201e2
     guid: 600df4b7-4220-4de9-ab9e-0c5a25e201e2
     title: Richard Falk-Wallace – Risk Models for the Front Office with Arcana (S8E1)
