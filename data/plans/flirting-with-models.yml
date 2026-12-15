@@ -1,5 +1,5 @@
 source: flirting-with-models
-refreshed_at: 2026-12-14T18:33:40.106Z
+refreshed_at: 2026-12-15T03:03:39.036Z
 min_duration: 1800
 min_date: "20260101"
 total_candidates: 3
@@ -23,8 +23,8 @@ episodes:
     status: generated
     priority: 1
     transcript_provider: mimo
-    transcript_submitted_at: 2026-12-14T18:33:41.293Z
     transcript_job_id: 2039fffa-c49f-4fa4-b3f6-745e13973784_2u6an6g79vzbkek0zk_4a20a0741fe04d2c9c11b56fc35ceff5,10266d94-a0a4-441d-9240-6e98fea158a5_2twhprg79w33pyps00_30093fd138ca4116a0243e521e8540c7,e3749128-c9fe-4681-95f3-5502c39d53c5_2twr5tg79w6fohex34_42a5722483514d1c9cd331d929e6e561,471e5ddf-4b02-48b1-b426-69127743bd86_2twf2lg79w93ovnpj4_b0c0ad736ad54746b6075de5742270c1
+    transcript_submitted_at: 2026-12-14T18:33:41.293Z
     transcript_completed_at: 2026-12-14T18:37:28.385Z
   - id: 600df4b7-4220-4de9-ab9e-0c5a25e201e2
     guid: 600df4b7-4220-4de9-ab9e-0c5a25e201e2
