@@ -1,9 +1,9 @@
 source: unchained
-refreshed_at: 2026-12-15T18:10:53.061Z
+refreshed_at: 2026-12-16T03:02:45.367Z
 min_duration: 3300
-min_date: "20261124"
-total_candidates: 7
-done: 7
+min_date: "20261125"
+total_candidates: 6
+done: 6
 pending: 0
 needs_transcript: 0
 transcribing: 0
@@ -648,107 +648,3 @@ episodes:
     transcript_job_id: 2ff67466-e2e7-4fdd-b539-e317c50ca30d_2sn0lug5e15xzm5ce8_a0e08f6358484b82bb098b0215746e2f,65296c4c-f8ae-4b4e-964b-d2af5e4da2b6_2twrgeg5e1dcaton40_8812abffec6448c7a80193b51087f7bc,3875a584-63c8-4fc2-aeb0-d1d0c548e07d_2twnmxg5e1inx7jls0_5537ed2736bd4761b98a1f3c9cfa009e,818be1c5-40e3-4441-99fc-98ba46ee288c_2twnojg5e1pvtjlzwg_a70ac3f2b74c4b77807df0123a399d7c,d653a131-013f-44b4-9304-c3ffed41bcb9_2tvsx6g5e1xtwf6eww_c9f0f0819ace4dd6a487a0661097b885,df9e76a2-687a-4670-b326-f07e67f23387_2u6f0zg5e23n34rtvk_0265d55bf1bc4c4ab3ff73bb00661af3
     transcript_submitted_at: 2026-11-25T18:09:21.088Z
     transcript_completed_at: 2026-11-25T18:21:49.678Z
-  - id: 04211822-e838-11f1-8bbe-0b7c80bf7a3f
-    guid: 04211822-e838-11f1-8bbe-0b7c80bf7a3f
-    title: How Pearl Could Turn AI Data Centers Into a Challenger to Bitcoin
-    duration: 3857
-    published: Tue, 24 Nov 2026 18:51:00 -0000
-    published_sort: "20261124"
-    first_seen_at: 2026-11-25T03:03:22.690Z
-    url: https://pdrl.fm/98e0b1/traffic.megaphone.fm/LSHML5242191082.mp3
-    audio_url: https://pdrl.fm/98e0b1/traffic.megaphone.fm/LSHML5242191082.mp3
-    image: https://megaphone-images.spotifycdn.com/podcasts/04211822-e838-11f1-8bbe-0b7c80bf7a3f/image/7359a000a8a436dbffae7248b37d323c.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress
-    summary: >-
-      What if AI data centers mined crypto on the side? Ryan Watkins of Syncracy Capital lays out how Pearl's footprint
-      could pass Bitcoin's with about 12.5% of data center capacity.
-
-
-      ========================================================
-
-
-      Thank you to our sponsor!
-
-        Already Have a Crypto-Backed Loan? Get a Better Rate with Arch Lending.
-
-      Arch Lending can beat your current crypto-backed loan interest rate by up to 2%, subject to eligibility. Plus,
-      refinance an eligible third-party loan by November 30 and pay no Arch origination fee. Use code SwitchToArch to
-      explore refinancing. Terms and eligibility apply.
-
-
-      Explore Refinancing
-
-
-      ========================================================
-
-
-      Syncracy Capital has made a big investment in Pearl, and co-founder Ryan Watkins opened his case with a line built
-      to rile Bitcoiners: for the first time in years, Bitcoin's long-term viability as a store of value is being
-      tested.
-
-
-      Watkins argues that with no fee market, Bitcoin's security budget now depends on its price doubling every four
-      years. Pearl, which swaps SHA-256 hashing for the matrix multiplication behind AI inference, is his answer, though
-      he frames it as a venture bet, not a call to flip Bitcoin.
-
-
-      He walks Laura Shin through why near-zero mining overhead could pull AI clouds in, the January FP8 upgrade, duplex
-      miners, and "P-Day," when his model says Pearl could pass Bitcoin's compute and energy footprint with about 12.5%
-      of data center capacity. He also answers criticism of Pearl's raise and mining concentration. If he's right, AI's
-      buildout could end up paying for proof-of-work security.
-
-
-      Host:
-
-        ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠Laura Shin⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠, Host / Unchained
-
-      Guest:
-
-        Ryan Watkins - Co-Founder of Syncracy Capital
-
-      Timestamps
-
-
-      🎬 00:00 Intro
-
-
-      🎙️ 00:53 Bits + Bips: Catch the weekly crypto and macro show with Ram, Austin, and Chris at
-      https://www.youtube.com/@Bitsandbips
-
-
-      🧱 01:14 Why Ryan says Bitcoin is being tested for the first time in years
-
-
-      ⚙️ 07:25 Why near-zero overhead would make mining Pearl a no-brainer for AI clouds
-
-
-      💸 11:26 Arch Lending: Refinance an eligible crypto loan by November 30 and get the origination fee waived with
-      code Switch to Arch at https://unchainedcrypto.com/go/arch-podcast-yt&nbsp;
-
-
-      🏦 12:33 How the AI industry could come to treat Pearl as its native store of value
-
-
-      🧮 18:08 What Pearl is today: GPUs mining by proving matrix multiplication
-
-
-      📈 25:46 P-Day: why Ryan thinks Pearl's hash rate could pass Bitcoin's this decade
-
-
-      🔀 31:57 Why duplex miners earning AI revenue could price out synthetic miners
-
-
-      🛡️ 42:29 Why Ryan thinks renting GPUs for a 51% attack on Pearl wouldn't work
-
-
-      🧾 45:23 Ryan answers critics on Pearl's $55M raise, insider supply and fair launch
-
-
-      🔮 57:46 What happens to Bitcoin if Pearl's compute footprint passes it?
-
-      Learn more about your ad choices. Visit megaphone.fm/adchoices
-    status: generated
-    priority: 1
-    transcript_provider: mimo
-    transcript_job_id: e0b76f47-b892-45f7-89be-6c2212cc4b47_2twexyg5e5738wvoxs_838abe8de49340e8a83c39e61fc05163,f7b9a1b1-9743-4931-80f1-679e2edd20d5_2tvlp9g5e5bvwd6osg_bd41c96bf2ea437581b255edf7c7d716,3b232959-57e1-4b97-93b9-cfcd17edbee9_2twj2gg5e5gwqltybk_0652f4572163478d8a128fe14c4ee086,be8e46e3-a8d7-4822-ba6d-d99eb9c44129_2sn00tg5e5l0rafy0w_fbfbfbd3a78d42e182a11c360e56422d,8a40d55e-4e94-4b2c-9142-999503f8894c_2sn0lug5e5p2svzwu8_d408c105d0d0403cb86e015e06d84270
-    transcript_submitted_at: 2026-11-25T18:54:36.994Z
-    transcript_completed_at: 2026-11-25T19:00:56.967Z
