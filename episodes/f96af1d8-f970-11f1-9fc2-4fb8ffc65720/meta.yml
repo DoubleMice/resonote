@@ -1,0 +1,28 @@
+title: Tornado Cash 被视为不安全：AI 数学进展如何影响隐私链？
+guest: Zach Williamson、Ian Miers、Illia Polosukhin
+guest_role: Aztec Foundation 首席执行官、计算机科学教授及 Zcash 共同发明者、NEAR Protocol 联合创始人
+tags:
+  - ai-research
+  - panel
+  - technical
+summary: |
+  以太坊基金会建议 Tornado Cash 用户撤出资金后，三位嘉宾讨论 AI 辅助密码分析对隐私协议的影响。他们区分资金池被盗与历史交易被追溯的风险，并比较密码迁移的证据、时间表和工程代价。
+core_ideas:
+  - BN254 的公开研究结果显示安全余量下降，但嘉宾对实际攻击成本和迁移期限的证据仍有分歧。
+  - Tornado Cash 的历史交易隐私与资金池安全是不同问题；具体操作失误仍可能暴露用户。
+  - 不同协议留在链上的数据和所用密码学不同，未来破解对历史隐私的影响也不同。
+  - 基于哈希的证明和可信执行环境提供不同选择，迁移仍需审查、验证并权衡性能。
+  - 自托管用户可能需要在协议升级后更换密钥或迁移资产，具体步骤取决于所用系统。
+id: f96af1d8-f970-11f1-9fc2-4fb8ffc65720
+source: unchained
+source_title: Tornado Cash Is Now Insecure. What Do AI Advances in Math Mean for Privacy Chains?
+published: 2026-12
+published_sort: "20261216"
+duration: 1h2m
+url: https://pdrl.fm/98e0b1/traffic.megaphone.fm/LSHML9022987678.mp3
+status: generated
+article_path: episodes/f96af1d8-f970-11f1-9fc2-4fb8ffc65720/article.html
+base: /episodes/f96af1d8-f970-11f1-9fc2-4fb8ffc65720/
+visual_notes: false
+thumbnail: https://megaphone-images.spotifycdn.com/podcasts/f96af1d8-f970-11f1-9fc2-4fb8ffc65720/image/84c03c74304bc18896ea2efd9f3e651f.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress
+generated_at: 2026-12-16T18:17:28.895Z

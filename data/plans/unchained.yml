@@ -1,15 +1,124 @@
 source: unchained
-refreshed_at: 2026-12-16T03:02:45.367Z
+refreshed_at: 2026-12-16T18:08:07.680Z
 min_duration: 3300
 min_date: "20261125"
-total_candidates: 6
-done: 6
+total_candidates: 7
+done: 7
 pending: 0
 needs_transcript: 0
 transcribing: 0
 transcribe_failed: 0
 downloaded: 0
 episodes:
+  - id: f96af1d8-f970-11f1-9fc2-4fb8ffc65720
+    guid: f96af1d8-f970-11f1-9fc2-4fb8ffc65720
+    title: Tornado Cash Is Now Insecure. What Do AI Advances in Math Mean for Privacy Chains?
+    duration: 3731
+    published: Wed, 16 Dec 2026 17:35:56 -0000
+    published_sort: "20261216"
+    first_seen_at: 2026-12-16T18:08:07.672Z
+    url: https://pdrl.fm/98e0b1/traffic.megaphone.fm/LSHML9022987678.mp3
+    audio_url: https://pdrl.fm/98e0b1/traffic.megaphone.fm/LSHML9022987678.mp3
+    image: https://megaphone-images.spotifycdn.com/podcasts/f96af1d8-f970-11f1-9fc2-4fb8ffc65720/image/84c03c74304bc18896ea2efd9f3e651f.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress
+    summary: >-
+      The Ethereum Foundation told Tornado Cash users to withdraw. Zac Williamson, Ian Miers and Illia Polosukhin
+      discuss what AI cryptanalysis means for privacy chains.
+
+
+      ========================================================
+
+
+      Thank you to our sponsor!
+
+        Already Have a Crypto-Backed Loan? Get a Better Rate with Arch Lending.
+
+      Arch Lending can beat your current crypto-backed loan interest rate by up to 2%, subject to eligibility. Plus,
+      refinance an eligible third-party crypto loan by December 31 and pay no Arch origination fee. Use code
+      SwitchToArch to explore refinancing. Terms and eligibility apply.
+
+
+      Explore Refinancing
+
+
+      ========================================================
+
+
+      The Ethereum Foundation told Tornado Cash users on December 6 to withdraw their funds, warning that BN254, the
+      elliptic curve securing the protocol, should now be treated as insecure.
+
+
+      Zac Williamson, CEO of Aztec Foundation, Ian Miers, professor of computer science and Zcash co-inventor, and Illia
+      Polosukhin, co-founder of NEAR Protocol, join Laura Shin to sort out what is actually at risk. Miers lays out why
+      past Tornado Cash users stay anonymous even if the curve breaks, and why the real danger is someone forging proofs
+      to drain the pool.
+
+
+      They also debate whether secondhand guidance to migrate to P-521 within six months deserves trust without proof,
+      why Monero's full history could be recoverable, and how Aztec, Zcash and NEAR plan to move to hash-based and
+      lattice-based cryptography, including what self-custody users will need to do.
+
+
+      Polosukhin's closing advice for everyone holding these assets: keep calm and rotate cryptography.
+
+
+      Host:
+
+        Laura Shin - Founder, CEO and Host of Unchained
+
+      Guests:
+
+        Zac Williamson - CEO of Aztec Foundation
+
+        Ian Miers - Professor of Computer Science at the University of Maryland and Co-inventor of Zcash
+
+        Illia Polosukhin - Co-founder of NEAR Protocol
+
+      Timestamps
+
+
+      Timestamps may shift slightly because of ads.
+
+
+      🎬 00:00 Intro
+
+
+      🔐 02:02 Why privacy chains face two distinct risks if elliptic curves break
+
+
+      🏛️ 07:28 Ian on secondhand guidance to migrate to P-521 within six months
+
+
+      🧮 11:51 Why Zac wants a broken 220-bit curve, not closed-door warnings
+
+
+      🔑 17:34 Why self-custody users will have to rotate their own keys
+
+
+      💳 20:45 Arch Lending: Refinance and beat your current crypto loan rate by up to 2%, subject to eligibility, at
+      https://unchainedcrypto.com/go/arch-podcast-sn
+
+
+      🌪️ 21:38 Why the Ethereum Foundation told Tornado Cash users to withdraw
+
+
+      🕵️ 27:26 Could a broken curve expose past Tornado Cash users, or Monero's?
+
+
+      ⏳ 38:55 Why Ian calls an elliptic curve break 'a zero-day on steroids'
+
+
+      🧱 43:33 How Aztec plans to switch to hash-based cryptography by 2027
+
+
+      🔄 48:04 NEAR's crypto agility: why Illia says to run keys in parallel
+
+      Learn more about your ad choices. Visit megaphone.fm/adchoices
+    status: generated
+    priority: 1
+    transcript_provider: mimo
+    transcript_submitted_at: 2026-12-16T18:08:09.314Z
+    transcript_job_id: 89dddded-1be9-48d9-82ae-e4d0f559debd_2twdykg7gymhethpfk_da20260d4b444d2ca107a4937eb4439b,b1e3f302-dec6-41ae-bb72-abf356afcf77_2twammg7gyrmns969s_fd909897e8334f979cc47d7eebd445d7,e24b10f1-10fe-4839-a7e6-c95265269244_2rzgd7g7gyw7xcpgjk_5194ac193c5147a786a64adb8978d621,c27c8c83-8258-4c7b-af34-a0d5ef9bbfc1_2twmxsg7gz054p8gsg_02eda911b5d8428e847d03c45b50dc29,d737a86d-8cef-4eae-8518-a91dcd25afc6_2twomcg7gz5wsb5ds0_5c83054080f04c6c91216a26c5bde2ef
+    transcript_completed_at: 2026-12-16T18:14:42.471Z
   - id: 8d0aa0b2-f51d-11f1-ba44-c76e8e841faf
     guid: 8d0aa0b2-f51d-11f1-ba44-c76e8e841faf
     title: "Uneasy Money: How Base Is Rebuilding Its Accounts to Survive the Next Cryptography Break"

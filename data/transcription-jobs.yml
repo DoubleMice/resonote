@@ -42275,3 +42275,88 @@ jobs:
     submitted_at: 2026-12-14T18:33:41.293Z
     updated_at: 2026-12-14T18:37:28.385Z
     completed_at: 2026-12-14T18:37:28.385Z
+  - key: unchained:f96af1d8-f970-11f1-9fc2-4fb8ffc65720:20261216:https://pdrl.fm/98e0b1/traffic.megaphone.fm/LSHML9022987678.mp3:mimo:2026-12-16T18:08:09.314Z:chunk:0
+    parent_key: unchained:f96af1d8-f970-11f1-9fc2-4fb8ffc65720:20261216:https://pdrl.fm/98e0b1/traffic.megaphone.fm/LSHML9022987678.mp3
+    attempt_key: unchained:f96af1d8-f970-11f1-9fc2-4fb8ffc65720:20261216:https://pdrl.fm/98e0b1/traffic.megaphone.fm/LSHML9022987678.mp3:mimo:2026-12-16T18:08:09.314Z
+    provider: mimo
+    id: f96af1d8-f970-11f1-9fc2-4fb8ffc65720
+    source: unchained
+    title: Tornado Cash Is Now Insecure. What Do AI Advances in Math Mean for Privacy Chains?
+    audio_url: https://pdrl.fm/98e0b1/traffic.megaphone.fm/LSHML9022987678.mp3
+    task_id: 89dddded-1be9-48d9-82ae-e4d0f559debd_2twdykg7gymhethpfk_da20260d4b444d2ca107a4937eb4439b
+    submission_mode: data_uri
+    chunk_index: 0
+    chunk_count: 5
+    status: succeeded
+    retries: 0
+    submitted_at: 2026-12-16T18:08:09.314Z
+    updated_at: 2026-12-16T18:10:03.793Z
+    completed_at: 2026-12-16T18:10:03.793Z
+  - key: unchained:f96af1d8-f970-11f1-9fc2-4fb8ffc65720:20261216:https://pdrl.fm/98e0b1/traffic.megaphone.fm/LSHML9022987678.mp3:mimo:2026-12-16T18:08:09.314Z:chunk:1
+    parent_key: unchained:f96af1d8-f970-11f1-9fc2-4fb8ffc65720:20261216:https://pdrl.fm/98e0b1/traffic.megaphone.fm/LSHML9022987678.mp3
+    attempt_key: unchained:f96af1d8-f970-11f1-9fc2-4fb8ffc65720:20261216:https://pdrl.fm/98e0b1/traffic.megaphone.fm/LSHML9022987678.mp3:mimo:2026-12-16T18:08:09.314Z
+    provider: mimo
+    id: f96af1d8-f970-11f1-9fc2-4fb8ffc65720
+    source: unchained
+    title: Tornado Cash Is Now Insecure. What Do AI Advances in Math Mean for Privacy Chains?
+    audio_url: https://pdrl.fm/98e0b1/traffic.megaphone.fm/LSHML9022987678.mp3
+    task_id: b1e3f302-dec6-41ae-bb72-abf356afcf77_2twammg7gyrmns969s_fd909897e8334f979cc47d7eebd445d7
+    submission_mode: data_uri
+    chunk_index: 1
+    chunk_count: 5
+    status: succeeded
+    retries: 0
+    submitted_at: 2026-12-16T18:08:09.314Z
+    updated_at: 2026-12-16T18:11:29.563Z
+    completed_at: 2026-12-16T18:11:29.563Z
+  - key: unchained:f96af1d8-f970-11f1-9fc2-4fb8ffc65720:20261216:https://pdrl.fm/98e0b1/traffic.megaphone.fm/LSHML9022987678.mp3:mimo:2026-12-16T18:08:09.314Z:chunk:2
+    parent_key: unchained:f96af1d8-f970-11f1-9fc2-4fb8ffc65720:20261216:https://pdrl.fm/98e0b1/traffic.megaphone.fm/LSHML9022987678.mp3
+    attempt_key: unchained:f96af1d8-f970-11f1-9fc2-4fb8ffc65720:20261216:https://pdrl.fm/98e0b1/traffic.megaphone.fm/LSHML9022987678.mp3:mimo:2026-12-16T18:08:09.314Z
+    provider: mimo
+    id: f96af1d8-f970-11f1-9fc2-4fb8ffc65720
+    source: unchained
+    title: Tornado Cash Is Now Insecure. What Do AI Advances in Math Mean for Privacy Chains?
+    audio_url: https://pdrl.fm/98e0b1/traffic.megaphone.fm/LSHML9022987678.mp3
+    task_id: e24b10f1-10fe-4839-a7e6-c95265269244_2rzgd7g7gyw7xcpgjk_5194ac193c5147a786a64adb8978d621
+    submission_mode: data_uri
+    chunk_index: 2
+    chunk_count: 5
+    status: succeeded
+    retries: 0
+    submitted_at: 2026-12-16T18:08:09.314Z
+    updated_at: 2026-12-16T18:12:42.828Z
+    completed_at: 2026-12-16T18:12:42.828Z
+  - key: unchained:f96af1d8-f970-11f1-9fc2-4fb8ffc65720:20261216:https://pdrl.fm/98e0b1/traffic.megaphone.fm/LSHML9022987678.mp3:mimo:2026-12-16T18:08:09.314Z:chunk:3
+    parent_key: unchained:f96af1d8-f970-11f1-9fc2-4fb8ffc65720:20261216:https://pdrl.fm/98e0b1/traffic.megaphone.fm/LSHML9022987678.mp3
+    attempt_key: unchained:f96af1d8-f970-11f1-9fc2-4fb8ffc65720:20261216:https://pdrl.fm/98e0b1/traffic.megaphone.fm/LSHML9022987678.mp3:mimo:2026-12-16T18:08:09.314Z
+    provider: mimo
+    id: f96af1d8-f970-11f1-9fc2-4fb8ffc65720
+    source: unchained
+    title: Tornado Cash Is Now Insecure. What Do AI Advances in Math Mean for Privacy Chains?
+    audio_url: https://pdrl.fm/98e0b1/traffic.megaphone.fm/LSHML9022987678.mp3
+    task_id: c27c8c83-8258-4c7b-af34-a0d5ef9bbfc1_2twmxsg7gz054p8gsg_02eda911b5d8428e847d03c45b50dc29
+    submission_mode: data_uri
+    chunk_index: 3
+    chunk_count: 5
+    status: succeeded
+    retries: 0
+    submitted_at: 2026-12-16T18:08:09.314Z
+    updated_at: 2026-12-16T18:14:31.324Z
+    completed_at: 2026-12-16T18:14:31.324Z
+  - key: unchained:f96af1d8-f970-11f1-9fc2-4fb8ffc65720:20261216:https://pdrl.fm/98e0b1/traffic.megaphone.fm/LSHML9022987678.mp3:mimo:2026-12-16T18:08:09.314Z:chunk:4
+    parent_key: unchained:f96af1d8-f970-11f1-9fc2-4fb8ffc65720:20261216:https://pdrl.fm/98e0b1/traffic.megaphone.fm/LSHML9022987678.mp3
+    attempt_key: unchained:f96af1d8-f970-11f1-9fc2-4fb8ffc65720:20261216:https://pdrl.fm/98e0b1/traffic.megaphone.fm/LSHML9022987678.mp3:mimo:2026-12-16T18:08:09.314Z
+    provider: mimo
+    id: f96af1d8-f970-11f1-9fc2-4fb8ffc65720
+    source: unchained
+    title: Tornado Cash Is Now Insecure. What Do AI Advances in Math Mean for Privacy Chains?
+    audio_url: https://pdrl.fm/98e0b1/traffic.megaphone.fm/LSHML9022987678.mp3
+    task_id: d737a86d-8cef-4eae-8518-a91dcd25afc6_2twomcg7gz5wsb5ds0_5c83054080f04c6c91216a26c5bde2ef
+    submission_mode: data_uri
+    chunk_index: 4
+    chunk_count: 5
+    status: succeeded
+    retries: 0
+    submitted_at: 2026-12-16T18:08:09.314Z
+    updated_at: 2026-12-16T18:14:42.471Z
+    completed_at: 2026-12-16T18:14:42.471Z
