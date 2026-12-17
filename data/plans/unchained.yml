@@ -1,9 +1,9 @@
 source: unchained
-refreshed_at: 2026-12-16T18:08:07.680Z
+refreshed_at: 2026-12-17T03:02:51.717Z
 min_duration: 3300
-min_date: "20261125"
-total_candidates: 7
-done: 7
+min_date: "20261126"
+total_candidates: 6
+done: 6
 pending: 0
 needs_transcript: 0
 transcribing: 0
@@ -116,8 +116,8 @@ episodes:
     status: generated
     priority: 1
     transcript_provider: mimo
-    transcript_submitted_at: 2026-12-16T18:08:09.314Z
     transcript_job_id: 89dddded-1be9-48d9-82ae-e4d0f559debd_2twdykg7gymhethpfk_da20260d4b444d2ca107a4937eb4439b,b1e3f302-dec6-41ae-bb72-abf356afcf77_2twammg7gyrmns969s_fd909897e8334f979cc47d7eebd445d7,e24b10f1-10fe-4839-a7e6-c95265269244_2rzgd7g7gyw7xcpgjk_5194ac193c5147a786a64adb8978d621,c27c8c83-8258-4c7b-af34-a0d5ef9bbfc1_2twmxsg7gz054p8gsg_02eda911b5d8428e847d03c45b50dc29,d737a86d-8cef-4eae-8518-a91dcd25afc6_2twomcg7gz5wsb5ds0_5c83054080f04c6c91216a26c5bde2ef
+    transcript_submitted_at: 2026-12-16T18:08:09.314Z
     transcript_completed_at: 2026-12-16T18:14:42.471Z
   - id: 8d0aa0b2-f51d-11f1-ba44-c76e8e841faf
     guid: 8d0aa0b2-f51d-11f1-ba44-c76e8e841faf
@@ -649,111 +649,3 @@ episodes:
     transcript_job_id: 5ed743cb-bc4a-42fb-bd2c-d2d2e60edd85_2twpyxg66nrag8g3y8_43cd4448fd3049869fc5400a6cfa655d,f22b8891-ca97-4deb-a92c-183991050816_2tvtwng66nuiwqb9q8_a83d1f70121749dba33d6f22dfabafe0,cbad4e50-0ff5-4ee4-bb44-b6dac46d3108_2twr8zg66nyv7t7bpc_08d1cd44ad18443e84110653dfef43bc,1c72350b-932f-4fe0-9c27-25559d38168b_2twgztg66o3ceib3eo_7c27a0992a024e65a7cf4c3878e7beca,0eee1b28-5cfc-478a-ba4e-4ce539383136_2twk4tg66o63fs1ssg_73b098e0b47f450c8567b56a8fce2e18
     transcript_submitted_at: 2026-12-03T18:42:24.774Z
     transcript_completed_at: 2026-12-03T18:47:53.548Z
-  - id: b3b5a62e-e8f4-11f1-b82a-c3a1913aa16f
-    guid: b3b5a62e-e8f4-11f1-b82a-c3a1913aa16f
-    title: "Uneasy Money: Why Freezing North Korea's $6.4B Binance Haul Gets Harder With Every Hop"
-    duration: 5369
-    published: Wed, 25 Nov 2026 17:21:00 -0000
-    published_sort: "20261125"
-    first_seen_at: 2026-11-25T18:09:19.870Z
-    url: https://pdrl.fm/98e0b1/traffic.megaphone.fm/LSHML9748430360.mp3
-    audio_url: https://pdrl.fm/98e0b1/traffic.megaphone.fm/LSHML9748430360.mp3
-    image: https://megaphone-images.spotifycdn.com/podcasts/b3b5a62e-e8f4-11f1-b82a-c3a1913aa16f/image/55ae5888a520e9591d70a7638a5a5bc0.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress
-    summary: >-
-      North Korea drained $6.4 billion from Binance. Taylor Monahan lays out why most of the record 44% frozen came
-      early, and why tracing the rest rarely pays off now.
-
-
-      ========================================================
-
-
-      Thank you to our sponsor!
-
-
-      Your personal information may be more exposed than you think. Cape is a privacy-first mobile carrier built to help
-      protect your data and reduce unwanted tracking. Get 33% off your first 6 months with code UNCHAINED.
-
-
-      ========================================================
-
-
-      Nvidia's board reinstated Jensen Huang after removing him over affairs, one of them reportedly with a woman US
-      intelligence suspects of spying for China. Kain Warwick, Taylor Monahan, and Austin Griffith ask why a board would
-      wipe out $1.2 trillion in value and then reverse course, and whether the alleged spy got Huang to do anything
-      Nvidia didn't already want.
-
-
-      Then SKY, the former MakerDAO, saw about $2 billion in USDS outflows after a report tied half a billion dollars of
-      PSM swaps to illicit funds and stUSDS users can’t withdraw with&nbsp; founder Rune Christensen blaming a $77
-      million SKY-backed loan. Kain recalls selling 30,000 ETH in 2022 to keep Synthetix from imploding.
-
-
-      Taylor walks through why a record 44% of North Korea's $6.4 billion Binance haul is frozen and why the rest is so
-      hard to catch, while Austin lays out why post-quantum work now outranks UX upgrades at the Ethereum Foundation.
-      Kain closes on a big claim: AI labs are mispriced because they sell to the one industry they are deflating.
-
-
-      Hosts:
-
-        ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠Kain Warwick⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠ - Host of Uneasy Money and Founder of Infinex and Synthetix
-
-        ⁠Taylor Monahan⁠ - Co-host of Uneasy Money and Security Expert
-
-        ⁠⁠Austin Griffith⁠⁠ - Co-host of Uneasy Money and Builder Enablement at Ethereum Foundation
-
-      Timestamps
-
-
-      🎬 00:00 Intro
-
-
-      🔁 01:01 Nvidia reinstates Jensen Huang: why the rehire wasn't priced in
-
-
-      🕵️ 11:13 If you were Nvidia's board: Tay weighs the spy angle against the affairs
-
-
-      🧠 17:26 Why Kain's esteem for human intelligence keeps falling next to AI
-
-
-      📱 19:54 Cape: Get 33% off your first 6 months with code UNCHAINED at
-      https://unchainedcrypto.com/go/cape-yt&nbsp;&nbsp;&nbsp;
-
-
-      🎙️ 20:48 Bits + Bips: Watch the weekly crypto and macro show on its own channel at
-      https://www.youtube.com/@Bitsandbips&nbsp;&nbsp;
-
-
-      🏦 21:11 SKY's rough week: North Korea-linked PSM swaps and Rune's $77M loan
-
-
-      ⚖️ 28:51 Why Synthetix forced Kain to borrow, and how he levered SNX into ETH
-
-
-      🩹 40:19 Why Kain thinks early ETH whales share a high tolerance for pain
-
-
-      🔐 42:26 PQAI: why the EF is putting hash-based signatures ahead of UX upgrades
-
-
-      🤖 44:19 How the EF is using AI: local models, evals, and 'AI is the new UI'
-
-
-      🧊 51:20 Tay on why tracing the $6.4B Binance haul is rarely worth it anymore
-
-
-      💎 01:01:24 Why Kain would rather talk to Google's Neon than the pricier Carbon
-
-
-      📐 01:14:17 The AI-assisted Riemann proof and what it means for academia
-
-
-      💸 01:18:19 Kain's bull case: why AI labs are mispriced as software deflates
-
-      Learn more about your ad choices. Visit megaphone.fm/adchoices
-    status: generated
-    priority: 1
-    transcript_provider: mimo
-    transcript_job_id: 2ff67466-e2e7-4fdd-b539-e317c50ca30d_2sn0lug5e15xzm5ce8_a0e08f6358484b82bb098b0215746e2f,65296c4c-f8ae-4b4e-964b-d2af5e4da2b6_2twrgeg5e1dcaton40_8812abffec6448c7a80193b51087f7bc,3875a584-63c8-4fc2-aeb0-d1d0c548e07d_2twnmxg5e1inx7jls0_5537ed2736bd4761b98a1f3c9cfa009e,818be1c5-40e3-4441-99fc-98ba46ee288c_2twnojg5e1pvtjlzwg_a70ac3f2b74c4b77807df0123a399d7c,d653a131-013f-44b4-9304-c3ffed41bcb9_2tvsx6g5e1xtwf6eww_c9f0f0819ace4dd6a487a0661097b885,df9e76a2-687a-4670-b326-f07e67f23387_2u6f0zg5e23n34rtvk_0265d55bf1bc4c4ab3ff73bb00661af3
-    transcript_submitted_at: 2026-11-25T18:09:21.088Z
-    transcript_completed_at: 2026-11-25T18:21:49.678Z
