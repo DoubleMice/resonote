@@ -1,0 +1,31 @@
+title: 当 AI 助手接入邮箱，攻击者也获得了入口
+guest: Josh Cammert
+guest_role: Sublime Security 首席执行官
+tags:
+  - ai-safety
+  - ai-products
+  - interview
+  - quick-take
+  - technical
+summary: >
+  Sublime Security 首席执行官 Josh Cammert 与主持人 Patrick Gray 讨论 AI
+  助手接入邮箱后面临的提示词注入、摘要误导与数据泄露风险。两人结合邮件攻击案例、模型测试和防护架构，讨论组织上下文及拦截时机的作用，并展望攻击者使用 AI 的变化。
+core_ideas:
+  - 外部邮件既可能包含供助手处理的数据，也可能夹带试图诱导助手行动的指令。
+  - 即使由人审核，助手也可能把冒充者的邮件整理成看似可信的待办事项。
+  - Cammert 称其团队的邮件威胁测试中，表现最好的模型仍漏掉超过四分之一的攻击；结果限于该测试数据集。
+  - Cammert 认为识别冒充需要组织历史上下文，并主张在邮件投递或助手行动前进行检查。
+  - 针对性钓鱼的自动化仍在演变，Cammert 对更自主的攻击工具提出了预测。
+id: SOAPBOX114
+source: risky-business
+source_title: "Soap Box: AI assistants are being attacked via email"
+published: 2026-12
+published_sort: "20261218"
+duration: 30m
+url: https://risky.biz/SOAPBOX114/
+status: generated
+article_path: episodes/SOAPBOX114/article.html
+base: /episodes/SOAPBOX114/
+visual_notes: false
+thumbnail: https://risky.biz/static/img/rb-feed-main.png
+generated_at: 2026-12-18T18:43:23.046Z

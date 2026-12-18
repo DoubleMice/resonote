@@ -1,15 +1,301 @@
 source: latepost
-refreshed_at: 2026-12-18T03:02:55.698Z
+refreshed_at: 2026-12-18T18:08:19.371Z
 min_duration: 1800
 min_date: "20260101"
-total_candidates: 11
-done: 11
+total_candidates: 12
+done: 12
 pending: 0
 needs_transcript: 0
 transcribing: 0
 transcribe_failed: 0
 downloaded: 0
 episodes:
+  - id: 4dc7b362-ca94-4be5-92ac-1ee3ce2659ca
+    guid: 4dc7b362-ca94-4be5-92ac-1ee3ce2659ca
+    title: "193: 对话妙动杨硕：机器人工程师也可以很浪漫"
+    duration: 13781
+    published: Fri, 18 Dec 2026 15:00:00 +0800
+    published_sort: "20261218"
+    first_seen_at: 2026-12-18T18:08:19.370Z
+    url: https://podcast.latepost.com/193
+    audio_url: https://aphid.fireside.fm/d/1437767933/19a49f52-28ee-4e25-b8e9-4f0ee70917e0/4dc7b362-ca94-4be5-92ac-1ee3ce2659ca.mp3
+    image: https://cdn.fireside.fm/file/fireside-images-2024/podcasts/images/1/19a49f52-28ee-4e25-b8e9-4f0ee70917e0/episodes/4/4dc7b362-ca94-4be5-92ac-1ee3ce2659ca/cover.jpg?v=1
+    summary: >-
+      「大疆、CMU、Optimus，一个机器人工程师的十年和他的新选择。」
+
+
+      “死亡对人是生来就要接受的事，对机器人却是一个选择。”这是一个从 Optimus 走出来的工程师，在思考机器人和人的关系时想到的问题。
+
+
+      2025 年杨硕回国创立妙动时，多数人以为他会直奔人形机器人。他是李泽湘的学生、大疆最早期无人机工程师、卡内基梅隆大学机器人学博士，也是特斯拉 Optimus 的核心控制工程师。但妙动的第一款产品，是一台 18 厘米高、1.75
+      公斤重、长着两只发光大眼的双轮足跟拍机器人 Beni。
+
+
+      -Beni 一下能跳 25 厘米，会用介于小狗和机器之间的声音“啾啾”叫。上线 Kickstarter 后，它吸引了超过 7900 名支持者的 500 万美元众筹，创下该平台消费级机器人的众筹纪录。
+
+
+      -妙动从第一天就定了两条线：先用一年做出一台今天就有人买单的产品，跑通从技术、供应链到销售的闭环，再把利润和能力投到人形机器人研发。杨硕说，“任何时候，对技术的追求一定不能脱离对商业目标的追求”。今年 8
+      月，妙动做出了第一版人形本体。
+
+
+      -他和妙动另一位联创高建荣在大疆时一起办起 RoboMaster 赛事，2016 年写下《机器人工程师学习计划》，激励过许多机器人方向的学生；但组建新团队时，他又反对个人英雄主义。
+
+
+      -我们聊过去十年 Robotics 的发展脉络，那些关键突破和背后人物，他如数家珍，就像在安利钟爱的歌或电影。
+
+
+      -这位理性的工程师也有柔软、浪漫的一面：在 Optimus 时，他每天给儿子讲小男孩皮克和机器人朋友尼克的睡前故事。“做出一个能和我儿子做朋友的机器人，是我创业最强的动力之一。”
+
+
+      9 月中旬，GPT-6 Astra 发布不到两周时，我们和杨硕聊了 4 个小时：为什么先做一台跟拍小机器人；智能机器人这十年的技术脉络；以及一家重视商业闭环的公司，怎样造出能真正与人连接的机器人。
+
+
+      采访本身让我有点儿意外的是，从头至尾有一个贯穿的角色，不是机器人，而是杨硕的儿子。其实不少创始人不太主动聊这个话题，更不会聊为了家庭在工作上的取舍（聊到也是反过来）。
+
+
+      但看完整个采访，你大概也能感受到那种一致性，以及杨硕对机器人事业，对“人和机器人关系”的一种浪漫情怀：
+
+
+      “做一个能和他儿子当朋友的机器人——它肯定不会是 Optimus”，这本身就是杨硕创业的动力之一。
+
+
+      本期节目已发布图文版，对话妙动杨硕：离开 Optimus 后，先做一台今天就有人买的机器人
+
+
+      本期嘉宾：
+
+
+      杨硕，妙动科技联合创始人&CTO
+
+
+      本期主播：
+
+
+      程曼祺，《晚点 LatePost》科技报道负责人
+
+
+      本期剪辑：吴宇量
+
+
+      时间线跳转：
+
+
+      -创业的开始：为什么先做 Beni，而不是人形
+
+
+      03:06 为什么不直接做人形？
+
+
+      08:27 种子：2009 年的波士顿动力视频、港科战队、李泽湘实验室
+
+
+      14:19 为什么是 2025？技术和个人准备都到了新阶段
+
+
+      17:56 想做能给儿子当朋友的机器人，Optimus 不是
+
+
+      20:07 创业第一天就定两条线：「产品没成，故事我不信」
+
+
+      31:09 大疆给一批创始人的印记：做热爱且相信的事
+
+
+      -Beni：一款今天就有人买单的跟拍机器人
+
+
+      42:38 从上百个产品想法，收敛到一台有“生物感”室外跟拍机器人
+
+
+      50:29 Beni 是一个新物种，得有自己的语言系统
+
+
+      56:16 怎么才算把「跟」和「拍」做好？
+
+
+      01:00:57 「能跳上台阶的最小机器人」，「麻雀虽小、五脏俱全」的智能驾驶产品
+
+
+      01:08:00 如果大疆也来做？
+
+
+      01:17:21 上市后最看重的用户指标
+
+
+      -Astra 来了，更要拼全栈
+
+
+      01:18:55 Astra 的空间理解能力有了质变
+
+
+      01:21:21 基模会进来，创业公司更要做全栈
+
+
+      01:27:46 Astra 就是个很好的空间语言基础模型
+
+
+      -Robotics 这十年：那些工作、那些人
+
+
+      01:34:16 Manipulation：从端到端机械臂到 RT-2 与 VLA
+
+
+      01:37:26 Locomotion：Laikago、H1、G1 和强化学习四足
+
+
+      01:44:07 Mobile ALOHA、BeyondMimic、SONIC：操作和运控的合流
+
+
+      02:04:48 在 Optimus 转向强化学习，跑通那一刻「悲喜交加」
+
+
+      02:14:14 MPC 的老功底的用处
+
+
+      02:18:20 今天不需再重写《机器人工程师学习计划》
+
+
+      -“Of course I still love u”，热爱、组织与反个人英雄主义
+
+
+      02:22:26 有一次开会时，马斯克突然跳出来问：你们谁读过 Culture？
+
+
+      02:40:58 自己创业后，才理解当年汪滔和马斯克的一些决策
+
+
+      02:48:19 最大的工作变化是 AI 编程，「一个人就是一支军队」
+
+
+      02:55:27 技术偏好：简洁、分层
+
+
+      02:59:14 小脑怎么「看见」环境，还没有答案
+
+
+      03:05:23 妙动和基模公司的关系，「有点儿像大众和宝马」
+
+
+      03:12:57 一年后的妙动人形产品能做什么、不能做什么
+
+
+      -“一百年后的一场机器人战争 ”
+
+
+      03:14:49 阿童木、R2-D2 与 C-3PO：人最喜欢像自己的机器人
+
+
+      03:17:47 最担心的不是 AI 太强，而是科技进步得还不够快
+
+
+      03:29:37 「死亡对人是生来就要接受的事，对机器人却是一个选择」
+
+
+      03:35:23 Beni 的记忆能否擦除，可能关联到一百年后是否有场关于「死亡」的机器人战争
+
+
+      -03:43:17 上手 Beni（实拍展示）
+
+
+      相关链接：
+
+
+      187 期：对话 LiberAI 刘松铭：Astra 来袭，00 后物理 AI 创始人看到的胜率
+
+
+      184 期：与陈哲的「具身季报 26Q3」：Astra 冲击后，通用模型会吃掉 Robotics 吗？
+
+
+      170 期：与陈哲的「具身季报 26Q2」：世界模型大风不停，和不想被贴标签的人
+
+
+      157 期：与陈哲的「具身季报 26Q1」：宇树招股书、人形再思考、英伟达世界模型、高自由度灵巧手
+
+
+      对话王若宸：OpenAI 的 20 个月后，我更相信创业公司才能做成物理 AI
+
+
+      2016-2026：我亲历的机器人黄金十年丨妙动杨硕
+
+
+      杨硕（知乎账号「YY 硕」）：机器人工程师学习计划
+
+
+      附录：节目中出现的技术术语、技术成果、机构与人物
+
+
+      技术成果
+
+        BFM（Behavior Foundation Model，行为基座模型）：相当于机器人的“通用小脑”，用单一神经网络跟随各类人类全身动作；妙动的 Perceptive BFM 进一步把视觉感知引入小脑，让机器人在上楼梯、跨越复杂地形时也能做全身动作；同一技术矩阵中的 MotionWAM 则是其世界动作模型（WAM）方向的成果。
+        空间基础模型（Spatial Foundation Model）：杨硕提出的概念，指对三维空间关系有强感知与理解能力的基础模型，叠加语言能力后即空间语言基础模型；他认为 GPT-6 Astra 已经具备这一特征。
+        MPC（Model Predictive Control，模型预测控制）：先预测机器人接下来的运动、再求解控制量的传统路线。杨硕在 Optimus 主导 MPC 一年后转向强化学习，但他认为二者数学上同源，未来大概率会分层结合。
+        Open X-Embodiment：Google 等机构 2023 年联合推出的跨本体开源数据集与研究计划，推动了 RT-2 之后通用机器人模型的发展。
+        Mobile ALOHA：斯坦福大学赵子豪、符梓鹏等人 2024 年发布的低成本移动双臂系统，用整机遥操作采集示范数据，让业界看到移动和操作如何在同一次示范中结合。
+        BeyondMimic / SONIC：2025 年两个标志性的人形全身模仿学习工作（分别出自伯克利廖洽源等与 NVIDIA GEAR 罗正宜等），如今几乎成为人形机器人公司全身运控的标准技术栈。
+        RT-1 / RT-2：Google DeepMind 先后推出的机器人模型：RT-1 验证了端到端神经网络可直接控制机械臂，RT-2 进一步把互联网大模型的知识迁移到机器人动作，是 VLA 路线的代表作。
+        Isaac Gym / Isaac Lab：NVIDIA 推出的 GPU 并行机器人仿真与训练平台，是近年强化学习机器人研究的主流工具；杨硕在英伟达实习时曾参与 Isaac Gym 的传感器相关开发，妙动早期也自建了对标它的仿真系统。
+        BigDog：波士顿动力 2000 年代推出的四足机器狗，2009 年“被踹一脚仍能站稳”的视频，是杨硕决定入行机器人的早期触动。
+
+      比赛与会议
+
+        CoRL（Conference on Robot Learning）：机器人学习领域的顶级学术会议之一，妙动 Perceptive BFM 的相关论文已被 CoRL 接收。
+        Robocon：亚太大学生机器人大赛。李泽湘早年在港科大带队参赛，是大疆系机器人人才的早期摇篮，王兴兴、杨硕都受其影响。
+
+      机构
+
+        NVIDIA GEAR Lab：英伟达通用具身智能研究实验室（Generalist Embodied Agent Research），孵化了 DreamZero、GR00T、SONIC 等一系列机器人基础模型与控制工作。
+        CMU 机器人研究所：卡内基梅隆大学（Carnegie Mellon University）机器人研究所，美国历史最悠久、最顶尖的机器人教研机构之一，杨硕的博士母校。
+        ETH Zurich：苏黎世联邦理工学院，瑞士理工名校，其机器人系统实验室（RSL）是强化学习四足机器人的发源地之一。
+
+      人物
+
+        Anand Swaminathan：特斯拉 Optimus 早期的 Staff Controls Engineer，负责状态估计与控制，是杨硕在 Optimus 的直属上司。
+        Ashish Kumar：UC Berkeley 博士（师从 Jitendra Malik），四足自适应控制经典工作 RMA 的第一作者；2023–2025 年领导特斯拉 Optimus AI 团队，推动其控制栈从传统方法全面转向强化学习，离开后创办机器人公司。
+        Chelsea Finn：斯坦福大学计算机助理教授、机器人公司 Physical Intelligence 联合创始人，元学习与机器人模仿学习的代表学者，Mobile ALOHA 团队的指导老师。
+        Joel Jang：韩裔机器人研究者，英伟达前 GEAR Lab 高级研究科学家、Project GR00T 世界模型（WAM）团队负责人，主导 DreamZero（世界动作模型）与 LAPA 等工作；2026 年联合创办机器人基础模型公司 Dream Labs 并任 CEO。
+        John Schulman：OpenAI 联合创始人，深度强化学习经典算法 TRPO、PPO 的主要作者，领导了支撑 ChatGPT 的基于人类反馈的强化学习（RLHF）工作；UC Berkeley 计算机博士（2016，师从 Pieter Abbeel），读博期间研究机器人学习；2024 年加入 Anthropic，现任 Thinking Machines Lab 联合创始人兼首席科学家。
+        Julian Ibarz：特斯拉 Optimus AI 高级经理（Senior Manager），2022 年从 Google 加入特斯拉；此前在 Google Brain 从事机器人学习与深度强化学习研究近 14 年；曾与 Sergey Levine、Chelsea Finn 等合著机器人深度强化学习综述（IJRR，2021）。
+        Marco Hutter：ETH Zurich 机器人系统实验室教授，2019 年带队做出首个完整的强化学习控制四足机器人工作（ANYmal），影响了此后整个行业的技术路线。
+        Russ Tedrake：机器人控制与规划领域学者，MIT 丰田冠名教授（横跨电子工程与计算机、航空航天、机械工程三个系）、CSAIL 机器人中心主任，丰田研究院（Toyota Research Institute）机器人研究副总裁；欠驱动机器人学（Underactuated Robotics）经典课程与开源规划控制框架 Drake 的作者，也是陈博远在 MIT 读博时的导师。
+        Sangbae Kim：MIT 机械工程系教授、仿生机器人实验室（Biomimetic Robotics Lab）主任，MIT Cheetah 猎豹四足机器人系列的负责人，在高扭矩密度执行器、本体感知力控与动态奔跑控制上影响了此后的四足机器人行业；早期参与的仿生壁虎黏附机器人 Stickybot 曾入选《时代》2006 年最佳发明。
+        Sergey Levine：UC Berkeley 教授，机器人端到端学习与强化学习领域的代表学者；早年与 Chelsea Finn 合作发表用神经网络直接控制机械臂的关键论文，是赵子豪本科时的导师。
+        Xue Bin “Jason” Peng：西蒙弗雷泽大学（Simon Fraser University）助理教授、NVIDIA Research 研究科学家，UC Berkeley 博士；主攻深度强化学习与动作模仿，DeepMimic、AMP 等经典工作的作者。
+        曹超（Chao Cao）：CMU 机器人研究所博士，TARE 自主探索工作获 RSS 2021 最佳论文与最佳系统论文；2024 年加入 Boston Dynamics AI Institute，现任 Sancho Robotics 联合创始人兼 CEO。
+        陈博远（Boyuan Chen）：OpenAI 研究科学家，MIT 博士（师从 Russ Tedrake），Diffusion Forcing、SpatialVLM 等世界模型工作的作者，RoboMaster 背景出身。
+        程旭欣（Xuxin Cheng）：加州大学圣地亚哥分校（UCSD）博士生（师从王小龙），CMU 机器人硕士期间师从 Deepak Pathak，四足机器人端到端极限跑酷工作 Extreme Parkour 第一作者，研究方向为足式机器人强化学习与全身控制。
+        迟宬（Cheng Chi）：斯坦福大学与哥伦比亚大学双博士（师从宋舒然），扩散策略 Diffusion Policy、通用操作接口 UMI 的第一作者，也是 Open X-Embodiment、Droid 等具身数据集的贡献者；现任家庭机器人公司 Sunday Robotics 联合创始人兼 CEO。
+        符梓鹏（Zipeng Fu）：Mobile ALOHA 共同第一作者，斯坦福博士（师从 Chelsea Finn），现任机器人公司 Reward AI 联合创始人兼 CEO，长期使用宇树本体做人形全身操作研究。
+        何泰然（Tairan He）：CMU 机器人学博士、现任 OpenAI 研究员，OmniH2O、ASAP 等人形全身控制工作的共同作者，研究横跨强化学习、视觉与操作；晚点曾单独采访过他。
+        廖洽源（Qiayuan Liao）：UC Berkeley 博士生（师从 Koushil Sreenath、Pieter Abbeel），BeyondMimic 第一作者、SuperMimic 第一作者（CoRL 2026 最佳论文），RoboMaster 出身。
+        罗正宜（Zhengyi “Zen” Luo）：NVIDIA GEAR Lab 高级研究科学家，OmniH2O、ASAP、SONIC 等人形全身控制工作的核心作者，杨硕在英伟达实习时的合作者。
+        赵子豪（Tony Z. Zhao）：ALOHA / Mobile ALOHA 的共同创作者，斯坦福博士辍学创业，现任家庭机器人公司 Sunday Robotics 联合创始人兼 CEO。
+
+      其他
+
+        Culture（《文明》系列小说）：伊恩·班克斯的科幻系列，描绘 AI 与人共存的未来文明，是马斯克反复提及、深刻影响其人形机器人愿景的作品。
+
+      小红书@曼祺_火柴Q即刻@曼祺_火柴Q
+
+
+      ☆《晚点聊 LateTalk》建立「 播客听友群」啦！☆
+
+
+      欢迎关注科技、商业大公司动态和创业创新的小伙伴进群交流，第一时间收听新节目。
+
+
+      这里有更多互动，更多话题讨论。欢迎贡献选题 & 推荐嘉宾。
+
+
+      请先添加「晚点」小助手的微信号，备注：“晚点聊”，我们邀请您入群。
+
+
+      关注公众号《晚点 LatePost》和《晚点对话》，阅读更多商业、科技文章：
+    status: generated
+    priority: 1
+    transcript_provider: mimo
+    transcript_submitted_at: 2026-12-18T18:08:20.628Z
+    transcript_job_id: ba3d90d6-5ebe-40e6-9202-dd2cccc75d5f_2rzgw7g7o3lgq1m8zk_634047f6674643daa3193a6ebcabd54d,2e5c03e6-1cb3-444b-a447-a0aeae7e0bec_2twfkjg7o3pyp8kwzk_b7050cf5fde84b129e85d5c241beac44,9f7c18d0-805c-4ebb-92e6-69f0f92a6827_2rzgdsg7o3swbcl0xs_052d31610abc46d28c323a73f980a11f,eeb0d866-709e-44bc-a0df-a1195834e42b_2twfkjg7o3y798lvr4_8aac8ade41bb48af9eaa3b0c49b59df6,ac32fe4c-b88e-48de-a2d9-c3f29f49e8b6_2twdp7g7o41u82c0lc_39029a406ba94fa29dfbefe92a40a781,15a7cf9a-73b4-4294-8326-d9f7e8819dbf_2twknmg7o44o379gqo_7ac7eba7585b42839fc8172b3967b504,615f2c50-08ce-4638-b77a-ca82abfb9150_2u52azg7o498ovoum8_9f17be64754641c9a653ee1e5642dcc3,e46ba877-e5e7-4431-886e-a1aaaa4664d0_2twgepg7o4c2pw6neo_1ab2a31bf60e47708759573414b1a048,a2b76088-ca11-434c-8b5e-7a94e35a43e1_2twbnag7o4gfh2wg74_7bbd7771c442435d8421167accd59f79,59462109-1680-4f12-ad7c-904a13a42317_2tvoazg7o4jfrc99fk_1f8816b49c834f1db9f5c62178181eca,412d44e3-b9c1-44d9-98d6-a759ae5d75e3_2twn60g7o4oyqodfk0_cb35362307634711b15208b307a3283c,d70c7c56-3793-4a3d-8e2a-ff22decf98e7_2twpa3g7o4storqjgg_fd1894bd9483487a9e86998245e30d02,561c7d7a-1939-4fda-af68-f25e92425dda_2sn1yig7o4yw4h3rpc_dff6ce1ace8f4d7e993a29e1fd7c9ef6,6ec8585f-d207-4407-a462-789c4bcba1e5_2twrdng7o540y8v94w_45c20b3b19524978a3e39b91f9951be2,3e0f3a49-3bd1-41cf-ac2b-44bc86378db5_2u54yng7o58v4amuww_9cf693ba37b14c7c972a95247e718c6e,3d9da2d4-ceb8-44fd-83bf-518726fcc965_2twmszg7o5cbnefe9s_390427406c3e49c48d54b88b686165b3
+    transcript_completed_at: 2026-12-18T18:29:30.176Z
   - id: afa991a9-cbf3-4e71-865a-294632eac334
     guid: afa991a9-cbf3-4e71-865a-294632eac334
     title: "192: 直击AI数学冲击：瘫坐、投怀、反击，人类还剩什么？"

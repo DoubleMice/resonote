@@ -1,11 +1,11 @@
 source: risky-business
-refreshed_at: 2026-12-18T03:02:55.652Z
+refreshed_at: 2026-12-18T18:08:19.332Z
 min_duration: 900
 min_date: "20260101"
 total_candidates: 5
-done: 4
+done: 5
 pending: 0
-needs_transcript: 1
+needs_transcript: 0
 transcribing: 0
 transcribe_failed: 0
 downloaded: 0
@@ -33,8 +33,15 @@ episodes:
 
 
       This episode is also available on YouTube.
-    status: needs_transcript
+
+
+      You can also read more about Sublime’s approach to securing agents here.
+    status: generated
     priority: 1
+    transcript_provider: mimo
+    transcript_submitted_at: 2026-12-18T18:39:02.310Z
+    transcript_job_id: ff769cc3-d348-4f08-abb3-d31cc033ce82_2tvup9g7o69wnr0ef4_1de70158cb2e40b38e1629e4179b607b,d24e871e-340f-4f5d-8319-b60c1e2a17ba_2sn21eg7o6eah0d8g0_4843b91d06f94ba780d52ab3b36cdbda,b9ee26dc-7806-49f8-800f-ad61ecdc8b49_2u54yng7o6hk80ensw_291cf3aab9bc4d21895bee9090a0cda7
+    transcript_completed_at: 2026-12-18T18:41:37.053Z
   - id: SOAPBOX113
     guid: https://risky.biz/SOAPBOX113/
     title: "Soap Box: Do AI agents need their own identities?"

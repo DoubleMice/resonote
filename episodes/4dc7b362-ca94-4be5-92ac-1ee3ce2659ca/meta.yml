@@ -1,0 +1,34 @@
+title: "193: 对话妙动杨硕：机器人工程师也可以很浪漫"
+guest: 杨硕
+guest_role: 妙动联合创始人
+tags:
+  - robotics
+  - startup
+  - design
+  - interview
+  - founder
+  - engineer
+  - deep-dive
+  - technical
+summary: |
+  妙动联合创始人杨硕回顾自己从机器人比赛、大疆到特斯拉 Optimus 的经历，解释公司为何先推出户外跟拍机器人斑尼，再探索人形机器人。他还讨论强化学习与全身控制、产品量产的取舍，以及机器人记忆和陪伴带来的问题。
+core_ideas:
+  - 斑尼以户外自主跟拍为首要用途，团队希望借产品积累强化学习、硬件交付和售后经验，同时接受人形本体研发可能放慢的代价。
+  - 小体积、越障能力和拍摄稳定性互相制约；生物感外观也增加了散热与防水方面的工程难度。
+  - 杨硕在 Optimus 从模型预测控制转向强化学习，同时认为传统控制方法仍可能帮助解决高精度操作问题。
+  - 人形机器人的全身控制需要协调移动与操作；世界动作模型、语言信息和环境感知如何组合仍在探索。
+  - 电机等部件是否自研取决于产品定义与目标产量，妙动目前也缺少大规模训练基础模型所需的资源。
+  - 机器人是否应当遗忘涉及用户体验和产品选择；主持人也对模型重建能否延续人的主观体验提出异议。
+id: 4dc7b362-ca94-4be5-92ac-1ee3ce2659ca
+source: latepost
+source_title: "193: 对话妙动杨硕：机器人工程师也可以很浪漫"
+published: 2026-12
+published_sort: "20261218"
+duration: 3h50m
+url: https://podcast.latepost.com/193
+status: generated
+article_path: episodes/4dc7b362-ca94-4be5-92ac-1ee3ce2659ca/article.html
+base: /episodes/4dc7b362-ca94-4be5-92ac-1ee3ce2659ca/
+visual_notes: false
+thumbnail: https://cdn.fireside.fm/file/fireside-images-2024/podcasts/images/1/19a49f52-28ee-4e25-b8e9-4f0ee70917e0/episodes/4/4dc7b362-ca94-4be5-92ac-1ee3ce2659ca/cover.jpg?v=1
+generated_at: 2026-12-18T18:47:16.198Z

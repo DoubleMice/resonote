@@ -1,0 +1,28 @@
+title: 不安的货币：AI 正如何改变比特币密码学的安全预期
+guest: Taylor Monahan、Austin Griffith
+guest_role: 安全专家、以太坊基金会开发者支持人员
+tags:
+  - panel
+  - technical
+summary: >
+  Kane Warwick 与 Taylor Monahan、Austin Griffith 讨论 AI 辅助密码学研究对比特币长期安全预期的影响，并区分理论进展与眼前的实际威胁。几人还分析 Ledger
+  钱包实现缺陷、旧系统安全、项目遭攻击后的恢复，以及语音智能体的使用体验和就业预测。
+core_ideas:
+  - 嘉宾认为椭圆曲线研究尚未构成眼前的比特币破解，但对未来安全风险的评估不能停留在旧假设上。
+  - Ledger 的 Taproot 实现缺陷涉及签名信息泄露与地址重复使用，风险依赖多项具体条件。
+  - 随机性和签名缺陷需要有针对性的测试，高频发布又增加了安全审查的难度。
+  - 语音控制电脑可能方便双手不便的用户，但公共场所的噪声和隐私仍是障碍。
+  - Warwick 对 AI 替代工作持激进预测，节目没有提供验证具体替代比例的实证数据。
+id: e7b0a1f4-faab-11f1-a9e3-7b3062a1a8e7
+source: unchained
+source_title: "Uneasy Money: How the Ground Is 'Shifting' Under Bitcoin's Cryptography"
+published: 2026-12
+published_sort: "20261218"
+duration: 1h21m
+url: https://pdrl.fm/98e0b1/traffic.megaphone.fm/LSHML6665403698.mp3
+status: generated
+article_path: episodes/e7b0a1f4-faab-11f1-a9e3-7b3062a1a8e7/article.html
+base: /episodes/e7b0a1f4-faab-11f1-a9e3-7b3062a1a8e7/
+visual_notes: false
+thumbnail: https://megaphone-images.spotifycdn.com/podcasts/e7b0a1f4-faab-11f1-a9e3-7b3062a1a8e7/image/28e0a007c283bf324fc06b69c4ab5d82.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress
+generated_at: 2026-12-18T18:44:34.998Z

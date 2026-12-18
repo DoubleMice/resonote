@@ -1,15 +1,137 @@
 source: unchained
-refreshed_at: 2026-12-18T03:02:55.639Z
+refreshed_at: 2026-12-18T18:08:19.324Z
 min_duration: 3300
 min_date: "20261127"
-total_candidates: 6
-done: 6
+total_candidates: 7
+done: 7
 pending: 0
 needs_transcript: 0
 transcribing: 0
 transcribe_failed: 0
 downloaded: 0
 episodes:
+  - id: e7b0a1f4-faab-11f1-a9e3-7b3062a1a8e7
+    guid: e7b0a1f4-faab-11f1-a9e3-7b3062a1a8e7
+    title: "Uneasy Money: How the Ground Is 'Shifting' Under Bitcoin's Cryptography"
+    duration: 4862
+    published: Fri, 18 Dec 2026 14:30:00 -0000
+    published_sort: "20261218"
+    first_seen_at: 2026-12-18T18:08:19.318Z
+    url: https://pdrl.fm/98e0b1/traffic.megaphone.fm/LSHML6665403698.mp3
+    audio_url: https://pdrl.fm/98e0b1/traffic.megaphone.fm/LSHML6665403698.mp3
+    image: https://megaphone-images.spotifycdn.com/podcasts/e7b0a1f4-faab-11f1-a9e3-7b3062a1a8e7/image/28e0a007c283bf324fc06b69c4ab5d82.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress
+    summary: >-
+      Adam Back calls a new elliptic curve result "giga galactic." Kain Warwick says 80 years of stalled progress just
+      ended, and that changes the message.
+
+
+      ========================================================
+
+
+      Thank you to our sponsors!
+
+
+      Your personal information may be more exposed than you think. Cape is a privacy-first mobile carrier built to help
+      protect your data and reduce unwanted tracking. Get 33% off your first 6 months with code UNCHAINED.
+
+        Already Have a Crypto-Backed Loan? Get a Better Rate with Arch Lending.
+
+      Arch Lending can beat your current crypto-backed loan interest rate by up to 2%, subject to eligibility. Plus,
+      refinance an eligible third-party loan by December 31 and pay no Arch origination fee. Use code SwitchToArch to
+      explore refinancing. Terms and eligibility apply.
+
+
+      Explore Refinancing
+
+
+      ========================================================
+
+
+      Adam Back calls the latest elliptic curve paper "giga galactic" and of zero practical concern for Bitcoin. Kain
+      Warwick takes issue: after 80 years of little progress on cryptography's hard problems, AI-assisted researchers
+      are now producing results, and he thinks that alone should change the message.
+
+
+      Kain, Taylor Monahan, and Austin Griffith weigh that against a Ledger bug that let attackers work backward from
+      leaky Taproot signatures on reused addresses to private keys, the NemesIIS exploit hitting governments that still
+      run Microsoft IIS, and the wind-down of Velocity, formerly Drift, after its $285 million hack. They also react to
+      GPT-6.3 Astra and OpenAI's Skydive, and Kain argues the labs are already past the line on recursive
+      self-improvement.
+
+
+      Taylor's framing for all of it: the ground is shifting under everyone's feet, and the right response is neither
+      panic nor a false sense of security.
+
+
+      Hosts:
+
+        Kain Warwick - Host of Uneasy Money and Founder of Infinex and Synthetix
+
+        Taylor Monahan - Co-host of Uneasy Money and Security Expert
+
+        Austin Griffith - Co-host of Uneasy Money and Builder Enablement at the Ethereum Foundation
+
+      Timestamps
+
+
+      Timestamps may shift slightly because of ads.
+
+
+      🎬 00:00 Intro
+
+
+      🤖 01:31 Why Kain says GPT-6.3 Astra is smart enough to overcome its personality
+
+
+      🧬 04:38 How Kain set AI agents loose on a condition that affects 1% of people
+
+
+      🖥️ 07:19 OpenAI's Skydive: why Austin thinks it's ready for normies
+
+
+      🔁 18:44 Why Kain says AI agents will recursively self-improve on their own
+
+
+      🔐 25:03 The elliptic curve paper: from heat death of the universe to half of it
+
+
+      🌍 29:12 Why Kain pushes back on Adam Back's 'zero practical concern' for Bitcoin
+
+
+      💳 35:23 Arch Lending: Beat your current crypto-backed loan rate by up to 2% with code SwitchToArch at
+      https://unchainedcrypto.com/go/arch-podcast-sn
+
+
+      📱 36:12 Cape: Get 33% off 6 months with code UNCHAINED at https://unchainedcrypto.com/go/cape-sn
+
+
+      🏛️ 37:09 NemesIIS: how governments still running Microsoft IIS got hit
+
+
+      🔑 42:53 How Ledger's Taproot bug leaked private keys from reused addresses
+
+
+      🧪 49:40 Would an end-to-end test have caught the Ledger bug, as Peter Todd says?
+
+
+      💀 57:45 Velocity, formerly Drift, winds down after its $285M hack
+
+
+      🔌 01:03:15 How Kain's 2-year-old knocked his validator offline for 3 months
+
+
+      🎲 01:08:38 Kain's lost ETH bet with Samani and Arthur's 'double-digit shitcoin'
+
+
+      🕺 01:11:59 Why a looksmaxxing streamer's take on Satoshi cryptography went viral
+
+      Learn more about your ad choices. Visit megaphone.fm/adchoices
+    status: generated
+    priority: 1
+    transcript_provider: mimo
+    transcript_submitted_at: 2026-12-18T18:29:30.726Z
+    transcript_job_id: 74232546-d560-4418-a7e1-1d5716da7d5a_2u54yng7o5fvpmzuo0_e0dcfc74e3324fb29dadbf75adc83a2e,edc40992-f04a-4f10-8a5c-566ca5e31dd1_2tvli5g7o5lzmldjb4_d094a1b9f73c42d094866477820f625f,73518b81-ce53-415c-907f-140d0d4a6e52_2twbnag7o5s5gybksg_aa2c854d2d2b443ea8c9626f9d8bdb47,7985d477-0c24-43cf-bad6-ecb17e0dc38a_2u54yng7o5xhfy3vgg_4c603b36f4594a02942b9e8522bcdb33,d2f668a3-27a8-4a6c-9192-220a3b183184_2u54t6g7o62gkhob9c_2702354d52684c6d8802ee5b0ebb0031,6ce3f904-dacb-4a8e-8e5c-6b987c57c1a3_2u526zg7o66lcz7cw0_94280c0f529d4017b08aad02d8364810
+    transcript_completed_at: 2026-12-18T18:39:01.783Z
   - id: f96af1d8-f970-11f1-9fc2-4fb8ffc65720
     guid: f96af1d8-f970-11f1-9fc2-4fb8ffc65720
     title: Tornado Cash Is Now Insecure. What Do AI Advances in Math Mean for Privacy Chains?
