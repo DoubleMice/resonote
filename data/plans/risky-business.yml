@@ -1,15 +1,40 @@
 source: risky-business
-refreshed_at: 2026-12-17T18:07:01.166Z
+refreshed_at: 2026-12-18T03:02:55.652Z
 min_duration: 900
 min_date: "20260101"
-total_candidates: 4
+total_candidates: 5
 done: 4
 pending: 0
-needs_transcript: 0
+needs_transcript: 1
 transcribing: 0
 transcribe_failed: 0
 downloaded: 0
 episodes:
+  - id: SOAPBOX114
+    guid: https://risky.biz/SOAPBOX114/
+    title: "Soap Box: AI assistants are being attacked via email"
+    duration: 1801
+    published: Fri, 18 Dec 2026 11:39:00 +1100
+    published_sort: "20261218"
+    first_seen_at: 2026-12-18T03:02:55.652Z
+    url: https://risky.biz/SOAPBOX114/
+    audio_url: https://dts.podtrac.com/redirect.mp3/media3.risky.biz/SOAPBOX114.mp3
+    image: https://risky.biz/static/img/rb-feed-main.png
+    summary: >-
+      In this sponsored Soap Box edition of the Risky Business podcast Patrick Gray chats with Sublime Security CEO and
+      co-founder Josh Kamdjou about the latest email attack techniques targeting AI assistants.
+
+
+      So far, attacks against these AI assistants have been few and far between, but that’s starting to change. Josh
+      talks through some of the attacks the Sublime team have observed, before looking at where this is all going.
+
+
+      This is a fascinating chat about new attack classes that are just kicking off now. Don’t miss it!
+
+
+      This episode is also available on YouTube.
+    status: needs_transcript
+    priority: 1
   - id: SOAPBOX113
     guid: https://risky.biz/SOAPBOX113/
     title: "Soap Box: Do AI agents need their own identities?"
