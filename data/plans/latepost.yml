@@ -1,5 +1,5 @@
 source: latepost
-refreshed_at: 2026-12-18T18:08:19.371Z
+refreshed_at: 2026-12-19T03:02:49.989Z
 min_duration: 1800
 min_date: "20260101"
 total_candidates: 12
@@ -293,8 +293,8 @@ episodes:
     status: generated
     priority: 1
     transcript_provider: mimo
-    transcript_submitted_at: 2026-12-18T18:08:20.628Z
     transcript_job_id: ba3d90d6-5ebe-40e6-9202-dd2cccc75d5f_2rzgw7g7o3lgq1m8zk_634047f6674643daa3193a6ebcabd54d,2e5c03e6-1cb3-444b-a447-a0aeae7e0bec_2twfkjg7o3pyp8kwzk_b7050cf5fde84b129e85d5c241beac44,9f7c18d0-805c-4ebb-92e6-69f0f92a6827_2rzgdsg7o3swbcl0xs_052d31610abc46d28c323a73f980a11f,eeb0d866-709e-44bc-a0df-a1195834e42b_2twfkjg7o3y798lvr4_8aac8ade41bb48af9eaa3b0c49b59df6,ac32fe4c-b88e-48de-a2d9-c3f29f49e8b6_2twdp7g7o41u82c0lc_39029a406ba94fa29dfbefe92a40a781,15a7cf9a-73b4-4294-8326-d9f7e8819dbf_2twknmg7o44o379gqo_7ac7eba7585b42839fc8172b3967b504,615f2c50-08ce-4638-b77a-ca82abfb9150_2u52azg7o498ovoum8_9f17be64754641c9a653ee1e5642dcc3,e46ba877-e5e7-4431-886e-a1aaaa4664d0_2twgepg7o4c2pw6neo_1ab2a31bf60e47708759573414b1a048,a2b76088-ca11-434c-8b5e-7a94e35a43e1_2twbnag7o4gfh2wg74_7bbd7771c442435d8421167accd59f79,59462109-1680-4f12-ad7c-904a13a42317_2tvoazg7o4jfrc99fk_1f8816b49c834f1db9f5c62178181eca,412d44e3-b9c1-44d9-98d6-a759ae5d75e3_2twn60g7o4oyqodfk0_cb35362307634711b15208b307a3283c,d70c7c56-3793-4a3d-8e2a-ff22decf98e7_2twpa3g7o4storqjgg_fd1894bd9483487a9e86998245e30d02,561c7d7a-1939-4fda-af68-f25e92425dda_2sn1yig7o4yw4h3rpc_dff6ce1ace8f4d7e993a29e1fd7c9ef6,6ec8585f-d207-4407-a462-789c4bcba1e5_2twrdng7o540y8v94w_45c20b3b19524978a3e39b91f9951be2,3e0f3a49-3bd1-41cf-ac2b-44bc86378db5_2u54yng7o58v4amuww_9cf693ba37b14c7c972a95247e718c6e,3d9da2d4-ceb8-44fd-83bf-518726fcc965_2twmszg7o5cbnefe9s_390427406c3e49c48d54b88b686165b3
+    transcript_submitted_at: 2026-12-18T18:08:20.628Z
     transcript_completed_at: 2026-12-18T18:29:30.176Z
   - id: afa991a9-cbf3-4e71-865a-294632eac334
     guid: afa991a9-cbf3-4e71-865a-294632eac334
