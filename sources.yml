@@ -99,6 +99,7 @@ sources:
   - id: xiaojun
     name: 张小珺 Xiaojun Podcast
     rss_url: https://feed.xyzfm.space/dk4yh3pkpjp3
+    xiaoyuzhou_id: "626b46ea9cbbf0451cf5a962"
     filter_keywords: [AI, 大模型, Agent, LLM, Claude, Anthropic, scaling]
     min_duration: 3600
     min_date: "20260101"
@@ -129,6 +130,7 @@ sources:
   - id: tulong-zhishu
     name: 屠龙之术
     rss_url: https://feed.xyzfm.space/834hyx3v9k74
+    xiaoyuzhou_id: "6507bc165c88d2412626b401"
     filter_keywords: [科技, AI, 人工智能, 互联网, 风险投资, 创业, 商业]
     min_duration: 1800
     min_date: "20260101"
@@ -139,6 +141,7 @@ sources:
   - id: taixian-zhihuo
     name: 苔藓之火
     rss_url: https://feed.xyzfm.space/c6t98368jtpv
+    xiaoyuzhou_id: "67f40c212ac4d88190caa56a"
     filter_keywords: [科技, AI, 人工智能, 大模型, 投资, 创业, 金融, 加密]
     min_duration: 1800
     min_date: "20260101"

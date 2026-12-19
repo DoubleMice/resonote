@@ -7,12 +7,12 @@
 //   pnpm run cache:refresh -- --id=tbpn           # single source
 
 import { resolve, join } from 'node:path'
-import { existsSync, mkdirSync, writeFileSync } from 'node:fs'
+import { appendFileSync, mkdirSync, rmSync, writeFileSync } from 'node:fs'
 import { readYaml } from './lib/yaml-io.ts'
 import { log } from './lib/log.ts'
 import { mapConcurrent } from './lib/map-concurrent.ts'
-import { fetchText, parseRssFeed } from './lib/rss.ts'
-import type { SourcesFile } from './lib/types.ts'
+import { fetchSourceEpisodes } from './lib/rss.ts'
+import type { Source, SourcesFile } from './lib/types.ts'
 
 const ROOT = process.cwd()
 const SOURCES_PATH = resolve(ROOT, 'sources.yml')
@@ -22,25 +22,24 @@ const onlyId = process.argv.find(a => a.startsWith('--id='))?.split('=')[1]
 const limitArg = process.argv.find(a => a.startsWith('--limit='))?.split('=')[1]
 const defaultLimit = Number(limitArg ?? 350)
 
-async function fetchOne(source: { id: string; rss_url?: string }, limit: number): Promise<void> {
+async function fetchOne(source: Source, limit: number): Promise<void> {
   const outPath = join(CACHE_DIR, `${source.id}.jsonl`)
   if (!source.rss_url) {
     log.warn(`${source.id}: missing rss_url, skipping`)
-    writeFileSync(outPath, '', 'utf-8')
     return
   }
 
   log.info(`${source.id} → ${outPath} (limit ${limit})`)
 
-  const xml = await fetchText(source.rss_url)
-  const episodes = parseRssFeed(xml, source.id).slice(0, limit)
-  if (episodes.length === 0 && existsSync(outPath)) {
-    log.warn(`  ${source.id}: RSS parsed 0 entries, keeping existing cache`)
-    return
+  const episodes = (await fetchSourceEpisodes(source)).slice(0, limit)
+  if (!episodes.length) throw new Error('No episodes to cache')
+  if (new Set(episodes.map(ep => ep.id)).size !== episodes.length) {
+    throw new Error('Duplicate episode IDs in feed')
   }
   const entries = episodes.map(ep => JSON.stringify(ep))
 
-  writeFileSync(outPath, entries.join('\n') + (entries.length ? '\n' : ''), 'utf-8')
+  writeFileSync(outPath, entries.join('\n') + '\n', 'utf-8')
+  rmSync(`${outPath}.failed`, { force: true })
   log.ok(`  ${source.id}: ${entries.length} entries (${episodes.filter(e => e.transcripts.length > 0).length} with transcripts)`)
 }
 
@@ -62,14 +61,26 @@ async function main() {
   const concurrency = Number(process.env.RESONOTE_RSS_CONCURRENCY || 3)
   log.info(`refreshing ${targets.length} source(s), concurrency=${concurrency}`)
 
+  const failed: string[] = []
   await mapConcurrent(targets, concurrency, async s => {
-    const limit = limitArg ? defaultLimit : ((s as any).cache_limit ?? defaultLimit)
+    const limit = limitArg ? defaultLimit : (s.cache_limit ?? defaultLimit)
     await fetchOne(s, limit).catch(err => {
+      failed.push(s.id)
+      // A stale local cache must not overwrite a newer plan after a failed refresh.
+      writeFileSync(join(CACHE_DIR, `${s.id}.jsonl.failed`), '')
       log.err(`${s.id} failed: ${err.message}`)
+      if (process.env.GITHUB_ACTIONS) console.warn(`::warning::${s.id} refresh failed. Keeping previous plan.`)
     })
   })
 
-  log.ok('\nCache refresh complete')
+  if (failed.length) {
+    const message = `Failed sources (plans retained): ${failed.join(', ')}`
+    log.warn(message)
+    if (process.env.GITHUB_STEP_SUMMARY) appendFileSync(process.env.GITHUB_STEP_SUMMARY, `- ${message}\n`)
+    if (failed.length === targets.filter(s => s.rss_url).length) process.exitCode = 1
+  } else {
+    log.ok('Cache refresh complete')
+  }
 }
 
 main().catch(e => {

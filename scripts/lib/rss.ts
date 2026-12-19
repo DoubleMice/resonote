@@ -1,4 +1,6 @@
-import { Buffer } from 'node:buffer'
+import { createHash } from 'node:crypto'
+import type { Source } from './types.ts'
+import { log } from './log.ts'
 
 export interface RssTranscript {
   url: string
@@ -87,7 +89,8 @@ function stableEpisodeId(sourceId: string, item: string): string {
   const raw = seed.split('/').filter(Boolean).pop() || seed
   const safe = raw.replace(/[^A-Za-z0-9_-]/g, '-').replace(/-+/g, '-').replace(/^-|-$/g, '')
   if (safe.length >= 6 && safe.length <= 80) return safe
-  return `${sourceId}-${Buffer.from(seed).toString('base64url').slice(0, 16)}`
+  if (safe && safe.length < 6 && safe === raw) return `${sourceId}-${safe}`
+  return `${sourceId}-${createHash('sha256').update(seed).digest('hex').slice(0, 20)}`
 }
 
 export function parseRssFeed(xml: string, sourceId: string): RssEpisodeEntry[] {
@@ -129,6 +132,51 @@ export function parseRssFeed(xml: string, sourceId: string): RssEpisodeEntry[] {
       transcripts,
     }
   })
+}
+
+// The public podcast page lists recent episodes even when its RSS endpoint is unavailable.
+function parseXiaoyuzhouPage(html: string, pid: string): RssEpisodeEntry[] {
+  const data = html.match(/<script\b[^>]*\bid=["']__NEXT_DATA__["'][^>]*>([\s\S]*?)<\/script>/i)?.[1]
+  const podcast = data && JSON.parse(data)?.props?.pageProps?.podcast
+  if (podcast?.pid !== pid || !Array.isArray(podcast.episodes)) throw new Error('Invalid Xiaoyuzhou podcast page')
+  const entries: RssEpisodeEntry[] = []
+  for (const ep of podcast.episodes) {
+    if (ep.pid !== pid && !ep.coPodcasts?.some((show: { pid: string }) => show.pid === pid)) continue
+    if (ep.status !== 'NORMAL' || ep.payType !== 'FREE' ||
+        ep.isPrivateMedia !== false || ep.media?.source?.mode !== 'PUBLIC') continue
+    const audio = ep.media.source.url
+    const date = toDateKey(ep.pubDate)
+    if (!/^[a-f0-9]{24}$/.test(ep.eid) || !ep.title || !date || !Number.isFinite(ep.duration) ||
+        ep.duration <= 0 || !audio?.startsWith('https://')) continue
+    entries.push({
+      id: ep.eid, guid: ep.eid, title: ep.title, duration: ep.duration,
+      published: ep.pubDate, published_sort: date,
+      url: `https://www.xiaoyuzhoufm.com/episode/${ep.eid}`,
+      audio_url: audio, audio_type: ep.media.mimeType, audio_length: ep.media.size ?? 0,
+      image: ep.image?.picUrl || podcast.image?.picUrl,
+      summary: ep.description, transcripts: [],
+    })
+  }
+  if (!entries.length) throw new Error('No public audio episodes on Xiaoyuzhou page')
+  return entries
+}
+
+export async function fetchSourceEpisodes(source: Source): Promise<RssEpisodeEntry[]> {
+  if (!source.rss_url) throw new Error('Missing RSS URL')
+  try {
+    const xml = await fetchText(source.rss_url)
+    if (!/<rss\b/i.test(xml) || /<html\b/i.test(xml.slice(0, 256))) throw new Error('Expected RSS XML')
+    const entries = parseRssFeed(xml, source.id)
+    if (!entries.some(ep => ep.duration > 0 && (ep.audio_url || ep.transcripts.length))) {
+      throw new Error('RSS contains no usable podcast episodes')
+    }
+    return entries
+  } catch (error) {
+    if (!source.xiaoyuzhou_id) throw error
+    log.warn(`${source.id}: ${error}, trying public Xiaoyuzhou page`)
+    const html = await fetchText(`https://www.xiaoyuzhoufm.com/podcast/${source.xiaoyuzhou_id}`)
+    return parseXiaoyuzhouPage(html, source.xiaoyuzhou_id)
+  }
 }
 
 export function preferredTranscript(transcripts: RssTranscript[]): RssTranscript | undefined {

@@ -2,6 +2,7 @@ export interface Source {
   id: string
   name: string
   rss_url?: string
+  xiaoyuzhou_id?: string
   filter_keywords?: string[]
   include_title_patterns?: string[]
   exclude_title_patterns?: string[]

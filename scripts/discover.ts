@@ -5,7 +5,7 @@
 
 import { resolve } from 'node:path'
 import { readYaml, writeYaml } from './lib/yaml-io.ts'
-import { fetchText, parseRssFeed } from './lib/rss.ts'
+import { fetchSourceEpisodes } from './lib/rss.ts'
 import { log } from './lib/log.ts'
 import { matchesSourceTitle } from './lib/source-filter.ts'
 import type { SourcesFile, EpisodesFile, QueueFile, QueueEntry } from './lib/types.ts'
@@ -34,7 +34,7 @@ async function main() {
     }
     let episodes
     try {
-      episodes = parseRssFeed(await fetchText(source.rss_url), source.id).slice(0, LIMIT)
+      episodes = (await fetchSourceEpisodes(source)).slice(0, LIMIT)
     } catch (e: any) {
       log.err(`  failed to fetch ${source.rss_url}: ${e.message}`)
       continue

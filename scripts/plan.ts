@@ -43,38 +43,26 @@ function loadCache(sourceId: string): any[] {
   }).filter(Boolean)
 }
 
-function emptyPlan(source: Source): PlanFile {
-  return {
-    source: source.id,
-    refreshed_at: new Date().toISOString(),
-    min_duration: Number(overrideDuration ?? (source as any).min_duration ?? 3600),
-    min_date: effectiveMinDate(source, overrideDate),
-    total_candidates: 0,
-    done: 0,
-    pending: 0,
-    needs_transcript: 0,
-    transcribing: 0,
-    transcribe_failed: 0,
-    downloaded: 0,
-    episodes: [],
-  }
-}
-
-function getExistingEpisodeIds(): Set<string> {
+function getExistingEpisodes() {
   const ids = new Set<string>()
-  if (!existsSync(EPISODES_DIR)) return ids
+  const legacyUrls = new Set<string>()
+  if (!existsSync(EPISODES_DIR)) return { ids, legacyUrls }
   for (const entry of readdirSync(EPISODES_DIR)) {
     if (entry.startsWith('_')) continue
     const dir = join(EPISODES_DIR, entry)
     const metaPath = join(dir, 'meta.yml')
-    const slidesPath = join(dir, 'slides.md')
-    if (!existsSync(metaPath) || !existsSync(slidesPath)) continue
+    if (!existsSync(metaPath)) continue
     try {
       const meta = readYaml<EpisodeMeta>(metaPath)
-      if (meta.status === 'generated') ids.add(meta.id || entry)
+      if (meta.status !== 'generated' || !existsSync(join(dir, meta.visual_notes === false ? 'article.html' : 'slides.md'))) continue
+      ids.add(meta.id || entry)
+      // Old short GUIDs shared a truncated URL prefix. Only the published URL is a match.
+      if (meta.url && meta.id === `${meta.source}-${Buffer.from(meta.url).toString('base64url').slice(0, 16)}`) {
+        legacyUrls.add(`${meta.source}:${meta.url}`)
+      }
     } catch {}
   }
-  return ids
+  return { ids, legacyUrls }
 }
 
 function keywordMatch(title: string, keywords: string[] | undefined): boolean {
@@ -102,7 +90,7 @@ function episodeFingerprint(entry: any): string {
   // Duration: can differ by a few seconds across platforms due to encoding/trim differences.
   // Title + date is the most stable cross-source identity signal.
   const title = (entry.title || '').toLowerCase()
-    .replace(/[^\w\s]/g, '')   // strip punctuation
+    .replace(/[^\p{L}\p{N}_\s]/gu, '')   // keep non-Latin titles distinct
     .replace(/\s+/g, ' ')
     .trim()
     .slice(0, 60)              // first 60 chars of normalized title (handles minor wording differences)
@@ -110,16 +98,20 @@ function episodeFingerprint(entry: any): string {
   return `${title}|${date}`
 }
 
-function planOneSource(source: Source, existingGenerated: Set<string>, seenFingerprints: Set<string>): PlanFile | null {
+function planOneSource(source: Source, generated: ReturnType<typeof getExistingEpisodes>, seenFingerprints: Set<string>): PlanFile | null {
+  if (!source.rss_url || existsSync(join(CACHE_DIR, `${source.id}.jsonl.failed`))) {
+    log.warn(`${source.id}: source unavailable, keeping existing plan`)
+    return null
+  }
   const cache = loadCache(source.id)
   if (cache.length === 0) {
-    log.warn(`${source.id}: empty cache, writing empty plan`)
-    return emptyPlan(source)
+    log.warn(`${source.id}: empty cache, keeping existing plan`)
+    return null
   }
 
-  const minDuration = Number(overrideDuration ?? (source as any).min_duration ?? 3600)
+  const minDuration = Number(overrideDuration ?? source.min_duration ?? 3600)
   const minDate = effectiveMinDate(source, overrideDate)
-  const useKeywords = (source as any).use_keywords_in_plan ?? false
+  const useKeywords = source.use_keywords_in_plan ?? false
 
   const existingPlan = loadExistingPlan(source.id)
   const existingEntries = new Map<string, PlanEntry>()
@@ -136,8 +128,10 @@ function planOneSource(source: Source, existingGenerated: Set<string>, seenFinge
     if (!matchesSourceTitle(source, v.title || '')) continue
     const dateKey = String(v.published_sort || v.upload_date || '')
     if (dateKey && dateKey < minDate) continue
-    // Skip if already generated
-    if (existingGenerated.has(v.id)) continue
+    // Retain completed plan entries without re-queuing previously published articles.
+    const existing = existingEntries.get(v.id)
+    if (generated.ids.has(v.id) && existing?.status !== 'generated') continue
+    if (generated.legacyUrls.has(`${source.id}:${v.url}`)) continue
     // Cross-source dedup by composite fingerprint (title + duration + date)
     // GUID is per-RSS-feed and unreliable for cross-source matching
     const fp = episodeFingerprint(v)
@@ -154,7 +148,6 @@ function planOneSource(source: Source, existingGenerated: Set<string>, seenFinge
       (v.transcripts || [])[0]
     const hasLocalTranscript = existsSync(join(TRANSCRIPTS_DIR, `${v.id}.txt`))
 
-    const existing = existingEntries.get(v.id)
     const hasTranscript = Boolean(transcript?.url || hasLocalTranscript)
     let nextStatus: PlanEntry['status']
     if (existing?.status === 'generated' || existing?.status === 'failed') nextStatus = existing.status
@@ -188,6 +181,18 @@ function planOneSource(source: Source, existingGenerated: Set<string>, seenFinge
     candidates.push(next)
   }
 
+  // Public pages expose a shorter window than RSS. Keep older unfinished work.
+  if (source.xiaoyuzhou_id) {
+    const oldest = cache.map(ep => ep.published_sort).sort()[0]
+    for (const ep of existingEntries.values()) {
+      if (ep.status !== 'generated' && ep.published_sort && ep.published_sort < oldest &&
+          ep.published_sort >= minDate && ep.duration >= minDuration && !generated.ids.has(ep.id) &&
+          matchesSourceTitle(source, ep.title) && (!useKeywords || keywordMatch(ep.title, source.filter_keywords))) {
+        candidates.push(ep)
+      }
+    }
+  }
+
   // Sort: newest first
   candidates.sort((a, b) => (b.published_sort ?? '').localeCompare(a.published_sort ?? ''))
 
@@ -218,8 +223,8 @@ async function main() {
   log.step('Plan — generating/updating plan files')
 
   const sourcesFile = readYaml<SourcesFile>(SOURCES_PATH)
-  const existingGenerated = getExistingEpisodeIds()
-  log.info(`${existingGenerated.size} episodes already generated`)
+  const existingGenerated = getExistingEpisodes()
+  log.info(`${existingGenerated.ids.size} episodes already generated`)
 
   const seenFingerprints = new Set<string>()
 
