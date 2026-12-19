@@ -1,11 +1,11 @@
 source: risky-business
-refreshed_at: 2026-12-19T03:02:49.685Z
+refreshed_at: 2026-12-19T05:51:50.162Z
 min_duration: 900
 min_date: "20260101"
-total_candidates: 5
+total_candidates: 49
 done: 5
 pending: 0
-needs_transcript: 0
+needs_transcript: 41
 transcribing: 0
 transcribe_failed: 0
 downloaded: 0
@@ -42,6 +42,135 @@ episodes:
     transcript_job_id: ff769cc3-d348-4f08-abb3-d31cc033ce82_2tvup9g7o69wnr0ef4_1de70158cb2e40b38e1629e4179b607b,d24e871e-340f-4f5d-8319-b60c1e2a17ba_2sn21eg7o6eah0d8g0_4843b91d06f94ba780d52ab3b36cdbda,b9ee26dc-7806-49f8-800f-ad61ecdc8b49_2u54yng7o6hk80ensw_291cf3aab9bc4d21895bee9090a0cda7
     transcript_submitted_at: 2026-12-18T18:39:02.310Z
     transcript_completed_at: 2026-12-18T18:41:37.053Z
+  - id: risky-business-RB864
+    guid: https://risky.biz/RB864/
+    title: "Risky Business #864 -- IIS had a bad week"
+    duration: 3833
+    published: Wed, 16 Dec 2026 15:43:53 +1100
+    published_sort: "20261216"
+    first_seen_at: 2026-12-19T05:51:50.161Z
+    url: https://risky.biz/RB864/
+    audio_url: https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RB864.mp3
+    image: https://risky.biz/static/img/rb-feed-main.png
+    summary: >-
+      On our final weekly show for 2026 Patrick Gray and James Wilson are joined by Mark El-Khoury to talk through the
+      week’s cybersecurity news, including:
+
+        IIS had a rough week
+        Using deception to trick AOFs may bear fruit
+        The Woolworths hack goes political in the stupidest possible way
+        Trump signs AI cybersecurity EO
+        Much, much more
+
+      This week’s show is brought to you by Push Security. Principal Security Researcher Jon Cave joins Patrick Gray to
+      chat about the company’s threat intelligence leaderboard. It’s an analysis of the breakthrough rate of the current
+      popular attacker tools and kits.
+
+
+      Risky Business weekly will return on the afternoon of Wednesday, January 13 (AEDT… so Tuesday evening US time!)
+
+
+      This episode is also available on YouTube
+    status: failed
+    priority: 1
+    transcript_provider: mimo
+    transcript_submitted_at: 2026-12-19T06:28:08.154Z
+    transcript_job_id: e21bf109-f02b-4c48-80ab-60e6c6e17c19_2sn1r6g7pxjf800vls_c226da071f8e4974a8ec8b1c1ad8e647,a270e690-42a8-476a-befd-4fc181485ca7_2u54ocg7pxnqref7y8_6606e55bf1254260ac1e5f188d091fb3,d3de5893-2f21-411d-b659-692df616be8b_2rzkz5g7pxs6ifzfgg_65fa0621ce604b518910830a960be327,53940e72-1f33-4f2f-a052-871600771313_2u54ocg7pxyeucv56o_f48eb0f92ef645f19e19701e1d2a20f7,241e29cd-b539-4dad-993d-8e72eec54125_2sn1mvg7py2rqjypds_70bca50b0a6247cfa1617e231dc23aec
+    transcript_completed_at: 2026-12-19T06:34:42.716Z
+  - id: risky-business-RB863
+    guid: https://risky.biz/RB863/
+    title: "Risky Business #863 -- Live from the apocalypse"
+    duration: 3801
+    published: Wed, 09 Dec 2026 15:06:35 +1100
+    published_sort: "20261209"
+    first_seen_at: 2026-12-19T05:51:50.161Z
+    url: https://risky.biz/RB863/
+    audio_url: https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RB863.mp3
+    image: https://risky.biz/static/img/rb-feed-main.png
+    summary: >-
+      On this week’s show Patrick Gray and James Wilson are joined by Dmitri Alperovitch to talk through the week’s
+      cybersecurity news, including:
+
+        There might be something to the 2026 crypto panic after all
+        Australian supermarket giant Woolworths has been owned sideways
+        The number of data newsworthy incidents this week is too high to get through them all
+        Why security budgets are going to the moon in 2027 and what should CISOs be spending on
+        Much, much more
+
+      This week’s show is brought to you by Sondera. CEO Josh Devon joins Patrick Gray to chat about how enterprises are
+      trying to generate ROI from AI agents.
+
+
+      This episode is also available on YouTube
+    status: failed
+    priority: 1
+    transcript_provider: mimo
+    transcript_submitted_at: 2026-12-19T07:10:47.382Z
+    transcript_job_id: 0eb0f8eb-26a1-46be-9b65-982ec705f690_2twlctg7q1ceg7py4g_5563bb6cbda94af79de76768ee22f47e,504125fe-84b8-4980-8814-349d66b584cc_2u532dg7q1gzvvev40_ac8a9ed037844540a1c674629b0f20de,314da98a-0b99-44b1-bca9-2e2292d5d835_2u54t6g7q1l0mmfmyo_2a0d875022394f2588a74d83533a00c0,f9d05141-21b9-490b-86da-c80e7c3311ba_2twg7pg7q1p9w68hds_098dc0448be94d949b2250e45fbbb8c1,5e73e993-d13f-4feb-80eb-eb5a8eef6fb7_2u532dg7q1u9stji80_24d3027333f147abbee8c9a01d9115a9
+    transcript_completed_at: 2026-12-19T07:17:05.462Z
+  - id: risky-business-RB862
+    guid: https://risky.biz/RB862/
+    title: "Risky Business #862 -- I love the smell of ARTEX in the morning"
+    duration: 3989
+    published: Wed, 02 Dec 2026 16:15:56 +1100
+    published_sort: "20261202"
+    first_seen_at: 2026-12-19T05:51:50.161Z
+    url: https://risky.biz/RB862/
+    audio_url: https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RB862.mp3
+    image: https://risky.biz/static/img/rb-feed-main.png
+    summary: >-
+      On this week’s show Patrick Gray and James Wilson are joined by former DARPA official and defence tech startup CEO
+      Perri Adams, to talk through the week’s cybersecurity news, including:
+
+        Anthropic’s cryptography papers are as disappointing as socks as a Christmas present
+        Governments worldwide shutter online service in wake of agentic attacks
+        Salt Typhoon has gone agentic
+        Amazon’s open-weight model Ergo has us all pretty interested
+        Much, much more!
+
+      This week’s show is brought to you by PortSwigger. Researcher Tom Stacey joins Patrick Gray to chat about how Tom
+      and fellow PortSwigger researcher James Kettle managed to turn fairly low-risk HTTP header injections into
+      something far more critical. HTTP header injections are far more prevalent than you might think, too, thanks to a
+      common nginx misconfiguration.
+
+
+      This episode is also available on YouTube
+    status: failed
+    priority: 1
+    transcript_provider: mimo
+    transcript_submitted_at: 2026-12-19T07:47:21.040Z
+    transcript_job_id: 3ffd08d4-37eb-472c-b485-9d8e38127e90_2smzo0g7q4lv560gzk_2e8f8f885e7540c7849a53ccf4329757,9735be84-468c-43fe-9665-e189080aa178_2tvup9g7q4po12zym8_c8a41e581f9a460288ecc685a6b8288e,9d531866-c97c-41a0-b0e7-0035491588cb_2tvli5g7q4ungnrpc0_9e09f635f601475fb66e1f2edb159aac,a0c3dc79-8baa-4269-ba1e-d5df060f16c4_2u54bcg7q4xns2am0w_3cec873bb59b42e9b5f7721476351db6,f41d247b-63dc-4451-9b17-cb74e7391201_2u54ocg7q51csdjy0w_d8705e0e992c44dfb82318f716c104e3
+    transcript_completed_at: 2026-12-19T07:53:17.523Z
+  - id: risky-business-RB861
+    guid: https://risky.biz/RB861/
+    title: "Risky Business #861 -- You can’t trust AI routers"
+    duration: 3561
+    published: Wed, 25 Nov 2026 14:26:28 +1100
+    published_sort: "20261125"
+    first_seen_at: 2026-12-19T05:51:50.161Z
+    url: https://risky.biz/RB861/
+    audio_url: https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RB861.mp3
+    image: https://risky.biz/static/img/rb-feed-main.png
+    summary: >-
+      On this week’s show Patrick Gray and James Wilson are joined by the former head of the CIA’s Center for Cyber
+      Intelligence and current GRVTY chief Strategy Officer, Pete Ranks, to talk through the week’s cybersecurity news,
+      including:
+
+        HD Moore threw two million canary tokens into OpenRouter to see if they’d leak. (They leaked.)
+        Cloud keys shipped in Docker Hub are being stolen in seconds
+        Patching is the likely cause of America’s high profile outages
+        CrowdStrike is buying Zscaler
+        Much, much more!
+
+      This week’s show is brought to you by Socket. Founder and CEO Feross Aboukhadijeh joins James Wilson to chat
+      through Socket Certified Patches. The company is on a mission, taking security fixes and backporting them to the
+      exact package version that customers are running. With 30,000 patches over a thousand vulnerabilities already
+      sorted, Feross wants to one day say “we’ve patched all the vulnerabilities”. Ambitious!
+
+
+      This episode is also available on YouTube
+    status: needs_transcript
+    priority: 1
   - id: SOAPBOX113
     guid: https://risky.biz/SOAPBOX113/
     title: "Soap Box: Do AI agents need their own identities?"
@@ -70,6 +199,64 @@ episodes:
     transcript_job_id: d6df8835-a25a-4a9b-93c3-b8c738572432_2tvlhyg56ylu0rxwxs_8d55f740955c4a9cbbf3ae91965c3eaf,c1419860-399a-4a5f-b8d9-bd9e0d883e87_2twrufg56yrno0nfuo_cbaa4ab3c1dd467fb07479d7916f6491,01c7e776-5a6a-40be-8d21-110413ce6bfa_2tvsing56yy4bks6io_089b5a004fc34670a2aaab662b42b507
     transcript_submitted_at: 2026-11-23T18:35:57.855Z
     transcript_completed_at: 2026-11-23T18:40:51.777Z
+  - id: risky-business-RB860
+    guid: https://risky.biz/RB860/
+    title: "Risky Business #860 -- Google: Agentic hacking has “crossed a threshold”"
+    duration: 3818
+    published: Wed, 18 Nov 2026 15:47:42 +1100
+    published_sort: "20261118"
+    first_seen_at: 2026-12-19T05:51:50.161Z
+    url: https://risky.biz/RB860/
+    audio_url: https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RB860.mp3
+    image: https://risky.biz/static/img/rb-feed-main.png
+    summary: >-
+      On this week’s show Patrick Gray and James Wilson are joined by special guest co-host Jason Kikta, CISO at
+      METR.org, to talk through the week’s cybersecurity news, including:
+
+        Website management platform Optimizely got popped… CNN and BBC readers got some malware with their daily news
+        There’s some hype around an RCE bug in Java, but it probably won’t reach internet burning status… we think… so far
+        United Airlines wants to block its customers from using AI. Lol, good luck!
+        Nightmare Eclipse has dropped so many Windows 0-days that it’s kinda boring
+        Much, much more!
+
+      This week’s show is brought to you by Dropzone AI. Founder and CEO Edward Wu joins Patrick Gray to talk about the
+      ARTEX pentesting framework. The vulnerabilities it can find and exploit aren’t anything new, but its speed and
+      scope is what allows low-level attackers the ability to throw the proverbial spaghetti at the wall and see what
+      sticks.
+
+
+      This episode is also available on YouTube
+    status: needs_transcript
+    priority: 1
+  - id: risky-business-RB859
+    guid: https://risky.biz/RB859/
+    title: "Risky Business #859 -- ARTEX damage approaches crisis levels"
+    duration: 4180
+    published: Wed, 11 Nov 2026 17:09:15 +1100
+    published_sort: "20261111"
+    first_seen_at: 2026-12-19T05:51:50.161Z
+    url: https://risky.biz/RB859/
+    audio_url: https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RB859.mp3
+    image: https://risky.biz/static/img/rb-feed-main.png
+    summary: >-
+      On this week’s show Patrick Gray and James Wilson are joined by special guest co-host Chris Krebs to talk through
+      the week’s cybersecurity news, including:
+
+        Everyone’s using the ARTEX pentesting framework to hack the planet and it has the makings of an actual crisis
+        The French government attributes freezer hacks to Iran’s IRGC
+        Rob Joyce was right and the breachpocalypse has exhausted global IR resources
+        The White House has nominated Palintir’s CISO to lead CISA. It’s certainly a choice!
+        Much, much more!
+
+      This week’s show is brought to you by SpecterOps. Consultant Raj Patel joins Patrick Gray to talk through his work
+      in finding some serious weaknesses that made NTLM relay attacks practical again. Raj used OpenAI LLMs to bypass
+      that SMB signing and come up with some unnatural ldap tricks as well. Those techniques are now patched, but Raj
+      learned a lot about parallel discovery in the AI age.
+
+
+      This episode is also available on YouTube
+    status: needs_transcript
+    priority: 1
   - id: SOAPBOX112
     guid: https://risky.biz/SOAPBOX112/
     title: "Soap Box: Security must be more browser-centric"
@@ -101,6 +288,35 @@ episodes:
     transcript_job_id: 76c87152-69d2-42aa-a15e-1f67688320f6_2twcacg4mz01qwy3uo_f142ae945df74c07b4320764ea67175b,bfdb9f33-5f18-452b-b1a7-2dae06971ba7_2twtuxg4mz5j6wfbi8_15d1cd47df55426eb2054a105272815b,d336acf4-a44a-4b81-aa9b-10dc747fff0e_2u6e2fg4mzbszuw5xc_a7b37f063b3c4056b53e2b1fdb074d4c
     transcript_submitted_at: 2026-11-18T04:09:07.116Z
     transcript_completed_at: 2026-11-18T04:13:42.982Z
+  - id: risky-business-RB858
+    guid: https://risky.biz/RB858/
+    title: "Risky Business #858 -- The $6.3b laptop"
+    duration: 3681
+    published: Wed, 04 Nov 2026 14:26:14 +1100
+    published_sort: "20261104"
+    first_seen_at: 2026-12-19T05:51:50.161Z
+    url: https://risky.biz/RB858/
+    audio_url: https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RB858.mp3
+    image: https://risky.biz/static/img/rb-feed-main.png
+    summary: >-
+      On this week’s show Patrick Gray and James Wilson are joined by special guest co-host Ciaran Martin, former CEO of
+      the UK’s National Cyber Security Centre (NCSC), to talk through the week’s cybersecurity news, including:
+
+        The $6.3 billion dollar Binance hack turned out to be pretty clunky, but it ain’t dumb if it works we guess
+        Meanwhile Brazil’s Mercado Bitcoin loses “millions”. Cute!
+        A bit late to make the Word of the Year shortlist, but Google’s coined a new term with “LLMjacking”
+        An infosec guy’s clankers hacked another infosec guy, everyone’s arguing about it, it’s funny
+      Much, much more!
+
+
+      This week’s show is brought to you by runZero. VP of Security Research Tod Beardsley joins Patrick Gray to chat
+      about fear around the looming post-quantum cryptography crisis, and how CISOs can use it as an opportunity to
+      clean up house and finally take all the end-of-life products out to pasture.
+
+
+      This episode is also available on YouTube
+    status: needs_transcript
+    priority: 1
   - id: SNAKEOILERS24PT2
     guid: https://risky.biz/SNAKEOILERS24PT2/
     title: "Snake Oilers: Minimal.dev, Request Rocket and TRM Labs"
@@ -133,6 +349,93 @@ episodes:
     transcript_job_id: c3824646-3449-4593-87db-f0593830ec61_2twyg9g4sqyjzpr9xc_7ae27f9eaf3b49f0b40628454bb076d4,1cf8f4d7-4686-4ba9-9ed8-18b0ebc90c4c_2twdeig4sr4wdmk4xs_7e28735521a240b78a8f2cc1ba51340a,5aa222cc-23b7-4cd8-a031-fa6d15086391_2twidug4srac2witxc_4a72d3d8824349f2975603d3b26235db
     transcript_submitted_at: 2026-11-19T19:00:15.675Z
     transcript_completed_at: 2026-11-19T19:05:56.903Z
+  - id: risky-business-RB857
+    guid: https://risky.biz/RB857/
+    title: "Risky Business #857 -- AI FUD intensifies"
+    duration: 3974
+    published: Wed, 28 Oct 2026 15:53:56 +1100
+    published_sort: "20261028"
+    first_seen_at: 2026-12-19T05:51:50.161Z
+    url: https://risky.biz/RB857/
+    audio_url: https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RB857.mp3
+    image: https://risky.biz/static/img/rb-feed-main.png
+    summary: >-
+      On this week’s show Patrick Gray and James Wilson are joined by special guest co-host Alex Stamos to talk through
+      the week’s cybersecurity news, including:
+
+        Everyone’s still panicking about “misbehaving” AI models that are pretty much just doing what they’re being told to do
+        Americans are giving AI agents unfettered access to their bank accounts. What could go wrong?
+        Last week’s PHP meteor seems to have missed Earth
+        This week’s Brotli HTTP/2 critical flaw is this week’s meteor
+        The private key is always 4. This time it’s TLS bugs in GoAhead
+        Much, much more!
+
+      This week’s show is brought to you by Truffle Security. Co-founder and CEO Dylan Ayrey joins James Wilson to chat
+      about scanning GitHub repos and finding more than half a million unique credentials that were never revoked. As
+      Dylan explains, the problem of exposed keys exists everywhere and is only getting worse.
+
+
+      This episode is also available on YouTube
+    status: needs_transcript
+    priority: 1
+  - id: risky-business-RB856
+    guid: https://risky.biz/RB856/
+    title: "Risky Business #856 -- 8-bit encryption, PHP megabugs and more"
+    duration: 3898
+    published: Wed, 21 Oct 2026 15:43:10 +1100
+    published_sort: "20261021"
+    first_seen_at: 2026-12-19T05:51:50.161Z
+    url: https://risky.biz/RB856/
+    audio_url: https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RB856.mp3
+    image: https://risky.biz/static/img/rb-feed-main.png
+    summary: >-
+      On this week’s show Patrick Gray and James Wilson are joined by special guest co-host security engineer Mark
+      El-Khoury to talk through the week’s cybersecurity news, including:
+
+        The PHP foundation is about to release patches for a couple of critical bugs… We’re watching to see if the internet burns down
+        8 private keys underpinning some CA certs got compromised. The keys only had 8 bits of entropy!
+        Is the breach-polcalypse upon us?
+        OpenAI’s inside spy, Anthropic’s safety bill and election influence campaigns are coming for your chatbots
+        Ukraine drone strikes hit more Russian data centres, this time VK’s in the firing line
+        Much, much more!
+
+      This week’s show is brought to you by Trail of Bits. Principal Security Engineer Anish Naik joins James Wilson to
+      chat about two agent skills plugins, Patching Bugs and Regression Hunt, that the company is releasing off the back
+      of its joint initiative with Open AI, Patch the Planet.
+
+
+      This episode is also available on YouTube
+    status: needs_transcript
+    priority: 1
+  - id: risky-business-RB855
+    guid: https://risky.biz/RB855/
+    title: "Risky Business #855 -- ShinyHunters done sowing, enters reaping phase"
+    duration: 3987
+    published: Wed, 14 Oct 2026 15:35:49 +1100
+    published_sort: "20261014"
+    first_seen_at: 2026-12-19T05:51:50.161Z
+    url: https://risky.biz/RB855/
+    audio_url: https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RB855.mp3
+    image: https://risky.biz/static/img/rb-feed-main.png
+    summary: >-
+      On this week’s show Patrick Gray and James Wilson are joined by special guest co-host Brad Arkin to talk through
+      the week’s cybersecurity news, including:
+
+        Sacré bleu! Hackers turn up the heat at French supermarket freezers
+        ShinyHunters enters “find out” stage
+        Netscaler, Zimbra, SharePoint, Atlassian…. So many bugs exploited in the wild
+        More models “behave badly” (by… doing exactly what we’re telling them to do)
+        Ukraine hit another Yandex data centre in Russia and all those Texan patriots with numbers in their usernames have gone super quiet
+        Much, much more…
+
+      This week’s show is brought to you by Corelight. Co-founder and Chief Strategy Officer Gregory Bell joins James
+      Wilson to chat about the company’s new white paper that looks into whether a sophisticated model or nicely
+      structured data is more important with automated SOC work.
+
+
+      This episode is also available on YouTube
+    status: needs_transcript
+    priority: 1
   - id: SOAPBOX111
     guid: https://risky.biz/SOAPBOX111/
     title: "Soap Box: HD Moore talks OT security, frontier fearmongering and more"
@@ -159,3 +462,975 @@ episodes:
     transcript_job_id: f0e1fb32-fa8e-4a5d-b49a-863f64870bee_852fb33520ff446e902792d12de48b8b,28d9c726-df7b-467f-b8a0-54d62b41fff3_ecb52ea71cf641dfa0b4efac2eaccb7a,8ce07174-2f8e-49f2-b8f8-cc75e37181e4_60aefa59712a435c882530600757ed32
     transcript_submitted_at: 2026-09-30T18:22:43.620Z
     transcript_completed_at: 2026-09-30T18:26:10.803Z
+  - id: risky-business-RB854
+    guid: https://risky.biz/RB854/
+    title: "Risky Business #854 -- We&apos;re Jevpilled"
+    duration: 3289
+    published: Wed, 23 Sep 2026 16:08:30 +1000
+    published_sort: "20260923"
+    first_seen_at: 2026-12-19T05:51:50.161Z
+    url: https://risky.biz/RB854/
+    audio_url: https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RB854.mp3
+    image: https://risky.biz/static/img/rb-feed-main.png
+    summary: >-
+      THE RISKY BUSINESS WEEKLY SHOW IS NOW ON HIATUS FOR TWO WEEKS AND WILL RETURN OCTOBER 14
+
+
+      On this week’s show Patrick Gray and James Wilson are joined by Adam Boileau to talk through the week’s news,
+      including:
+
+        Google’s Gemini finally did some crimes
+        OpenAI admits more agents did silly things because “alignment”
+        US Treasury’s Scott Bessent rules out a liability waiver for the frontier labs, saying, roughly: “Lol. Lmao even.”
+        Jev is Silicon Valley’s “hot dog/not hotdog” app brought to life, and it will really improve security tooling
+        The FBI and Coast Guard boarded oil tankers after they were allegedly hacked
+        Much, much more…
+
+      This week’s show is brought to you by Thinkst Canary. Founder Haroon Meer joins Patrick to talk about Thinkst’s
+      new deception tools that trick the AI agents that are targeting you. It’s actually hilarious how well deception
+      tech works against hacking agents.
+
+
+      This episode is also available on YouTube
+    status: needs_transcript
+    priority: 1
+  - id: risky-business-RB853
+    guid: https://risky.biz/RB853/
+    title: "Risky Business #853 -- We&apos;re all gonna die, apparently"
+    duration: 3548
+    published: Wed, 16 Sep 2026 14:03:29 +1000
+    published_sort: "20260916"
+    first_seen_at: 2026-12-19T05:51:50.161Z
+    url: https://risky.biz/RB853/
+    audio_url: https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RB853.mp3
+    image: https://risky.biz/static/img/rb-feed-main.png
+    summary: >-
+      On this week’s show Patrick Gray and James Wilson are joined by former US Cyber Command executive director turned
+      PwC’s Cyber, Data & Technology Risk leader Morgan Adamski to talk through the week’s news, including:
+
+        More tech guys penned more open letters and AI will destroy us all!
+        Another Wednesday, another congregation of OpenAI agents on wikis… yawn
+        OpenAI agents were behind the headscratching RubyGems hacking campaign in May
+        The FBI will disrupt more adversary operations, NSA is creating more mission centres, lawmakers want sanctions on hackers-for-hire… Release more hounds!
+        So many platforms, so many bugs, so many patches breaking other stuff
+        Much, much more…
+
+      This week’s show is brought to you by Airlock Digital. Its co-founders Daniel Schell and David Cottingham join
+      Patrick to talk about how Airlock has integrated itself with Crowdstrike via its Falcon Foundry platform.
+
+
+      This episode is also available on YouTube
+    status: needs_transcript
+    priority: 1
+  - id: risky-business-RB852
+    guid: https://risky.biz/RB852/
+    title: "Risky Business #852 -- Cyber Command wants to buy shells"
+    duration: 3809
+    published: Wed, 09 Sep 2026 15:32:45 +1000
+    published_sort: "20260909"
+    first_seen_at: 2026-12-19T05:51:50.161Z
+    url: https://risky.biz/RB852/
+    audio_url: https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RB852.mp3
+    image: https://risky.biz/static/img/rb-feed-main.png
+    summary: >-
+      On this week’s show Patrick Gray and James Wilson are joined by guest co-host Robby Winchester from SpecterOps to
+      talk through the week’s news, including:
+
+        ID verification company IDScan was breached and 153m driver licenses wound up for sale online. Cue the barrage of lawsuits
+        The US government plans to pay private contractors to conduct military hacks
+        The US accuses China of distillation attacks, a.k.a. forbidden training
+        It’s Wednesday, so OpenAI’s agents escaped sandboxes again and passed notes around on a German Wiki
+        Much, much more…
+
+      This week’s show is brought to you by Sublime Security. Sublime’s head of detection engineering Randy Pargman
+      joins the show to chat about how the company is preparing for prompt injection attacks to move from being largely
+      theoretical to commonplace.
+
+
+      This episode is also available on YouTube
+    status: needs_transcript
+    priority: 1
+  - id: risky-business-RB851
+    guid: https://risky.biz/RB851/
+    title: "Risky Business #851 -- Agents are just ones and zeros, and tigers are just atoms"
+    duration: 3518
+    published: Wed, 02 Sep 2026 12:22:32 +1000
+    published_sort: "20260902"
+    first_seen_at: 2026-12-19T05:51:50.161Z
+    url: https://risky.biz/RB851/
+    audio_url: https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RB851.mp3
+    image: https://risky.biz/static/img/rb-feed-main.png
+    summary: >-
+      On this week’s show Patrick Gray and James Wilson are joined by guest co-host The Grugq to talk through the week’s
+      news, including:
+
+        Two alleged TeamPCP hackers got arrested in Australia
+        The White House has a plan to boost security for water facilities, but we can’t see it working
+        OpenAI keeps the ol’ Hugging Face discourse going for another week with an incident debrief
+        Tech companies write another open letter about AI… we’re getting CISA Shields Up flashbacks, but for robots
+        Much, much more…
+
+      This week’s show is brought to you by Ent AI. Co-founder Brandon Dixon joins Pat to talk through some of the
+      absolutely wild fraud and abuse the company’s endpoint security tool is finding when it’s deployed inside large
+      organisations.
+
+
+      This episode is also available on YouTube
+    status: needs_transcript
+    priority: 1
+  - id: risky-business-RB850
+    guid: https://risky.biz/RB850/
+    title: "Risky Business #850 -- Widespread AI-enabled attacks target Siemens PLCs"
+    duration: 3773
+    published: Wed, 26 Aug 2026 11:53:57 +1000
+    published_sort: "20260826"
+    first_seen_at: 2026-12-19T05:51:50.161Z
+    url: https://risky.biz/RB850/
+    audio_url: https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RB850.mp3
+    image: https://risky.biz/static/img/rb-feed-main.png
+    summary: >-
+      On this week’s show Patrick Gray and James Wilson are joined by guest co-host Ollie Whitehouse, the CTO of the
+      UK’s NCSC, to talk through the week’s news, including:
+
+        Iranian hackers take down a small-scale power generator in the UK
+        Siemens PLCs in critical US sectors are also being targeted… We’re stumped on who could be behind that one, too.
+        Microsoft fixed a CVSS 10 deserialisation bug in Entra before someone else found it and owned the planet
+        Prompt injection isn’t going away
+        LLMs are deceiving us meat sacks and it’s a worry
+        Much, much more…
+
+      This week’s show is brought to you by Okta. VP of Threat Intel Brett Winterford joins the show in this week’s
+      sponsor interview to talk James through how the company is turning its plethora of accumulated data into free
+      alerting for its customers. They also chat about Okta’s new threat intelligence product line.
+
+
+      This episode is also available on YouTube
+    status: needs_transcript
+    priority: 1
+  - id: risky-business-RB849
+    guid: https://risky.biz/RB849/
+    title: "Risky Business #849 -- Trump will unleash contractors on cybercriminals"
+    duration: 3546
+    published: Wed, 19 Aug 2026 13:23:26 +1000
+    published_sort: "20260819"
+    first_seen_at: 2026-12-19T05:51:50.161Z
+    url: https://risky.biz/RB849/
+    audio_url: https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RB849.mp3
+    image: https://risky.biz/static/img/rb-feed-main.png
+    summary: >-
+      On this week’s show Patrick Gray and James Wilson are joined by guest co-host Dmitri Alperovitch to talk through
+      the week’s news, including:
+
+
+      Trump’s memo authorising the private sector to release the cyber hounds is fine, don’t worry!
+
+      OpenAI finally decides to add a few safety measures after the whole “oopsie we committed some felonies” thing
+
+      Anthropic’s models start a turf war when given the same task, surprising… nobody
+
+      We can’t figure out whether a device that can hack a 737 is showboating stunt hacking or … something more
+      real-world cool. Or both. Or something.
+
+      Much, much more
+
+
+      This week’s show is brought to you by threat hunt and detection platform Nebulock. Founder and CEO Damien Lewke
+      joins Pat to chat about what it looks like when you try to reinvent the SIEM in 2026 on a clean sheet of paper.
+
+
+      This episode is also available on YouTube
+    status: needs_transcript
+    priority: 1
+  - id: risky-business-RB848
+    guid: https://risky.biz/RB848/
+    title: "Risky Business #848 -- OpenAI comes clean"
+    duration: 3587
+    published: Wed, 12 Aug 2026 15:19:11 +1000
+    published_sort: "20260812"
+    first_seen_at: 2026-12-19T05:51:50.161Z
+    url: https://risky.biz/RB848/
+    audio_url: https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RB848.mp3
+    image: https://risky.biz/static/img/rb-feed-main.png
+    summary: >-
+      On this week’s show Patrick Gray and James Wilson are joined by guest co-host Brad Arkin to talk through the
+      week’s news, including:
+
+        The AI-agent-hacks-stuff saga continues. This week we have one booting gymgoers from full classes to nab its owner a spot
+        Somehow OpenAI’s legal team allowed the company to spill all the Hugging Face tea at BlackHat and it’s hot and delicious
+        More details emerge about Iran’s hacking campaign against US water utilities, but Brad is unimpressed
+        It turns out TeamPCP has been around longer than we thought and predates the AI era
+        Some absolute plonker kept the DEFCON party going on a Delta flight home. No word yet on if they made the plane fly sideways
+        Much, much more
+
+      This week’s show is brought to you by cloud security platform Prowler. Founder and CEO Toni de la Fuente chats
+      about what the company is doing with AI and some of the cool ways customers are using it with Prowler.
+
+
+      This episode is also available on YouTube
+    status: needs_transcript
+    priority: 1
+  - id: risky-business-RB847
+    guid: https://risky.biz/RB847/
+    title: "Risky Business #847 -- Oops! Claude&apos;s accidental hacking spree"
+    duration: 4102
+    published: Wed, 05 Aug 2026 16:10:19 +1000
+    published_sort: "20260805"
+    first_seen_at: 2026-12-19T05:51:50.161Z
+    url: https://risky.biz/RB847/
+    audio_url: https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RB847.mp3
+    image: https://risky.biz/static/img/rb-feed-main.png
+    summary: >-
+      On this week’s show Patrick Gray, and James Wilson are joined by bearded man of leisure Adam Boileau to discuss
+      the week’s cybersecurity news, including:
+
+        Accidental AI agent hacking sprees have the world’s media freaking out, but we think it’s all pretty funny
+        The bugpocalypse is so chaotic, Microsoft can’t patch fast enough
+        A ColdCard wallet flaw led to millions in Bitcoin theft, but the back story behind the bug is bonkers
+        Iran hacks and disrupts water infrastructure in multiple American states
+        North Korea’s state-backed hackers turn criminal. Or their criminals turn into state-backed hackers. Or something. It’s all a bit confusing, actually.
+        Much, much more!
+
+      This week’s show is brought to you by Sondera. Co-founder Josh Devon joins Patrick and James to talk through some
+      absolutely hilarious LLM horror stories.
+
+
+      This episode is also available on YouTube
+    status: needs_transcript
+    priority: 1
+  - id: risky-business-RB846
+    guid: https://risky.biz/RB846/
+    title: "Risky Business #846 -- OpenAI built a fireplace out of wood"
+    duration: 3720
+    published: Wed, 29 Jul 2026 16:10:22 +1000
+    published_sort: "20260729"
+    first_seen_at: 2026-12-19T05:51:50.161Z
+    url: https://risky.biz/RB846/
+    audio_url: https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RB846.mp3
+    image: https://risky.biz/static/img/rb-feed-main.png
+    summary: >-
+      On this week’s show special guest co-host Pete Ranks, the former director of the CIA’s Centre for Cyber
+      Intelligence, joins Patrick Gray and James Wilson to discuss the week’s cybersecurity news. They cover:
+
+        Everyone signs the open weights open letter, except Anthropic… of course.
+        OpenAI had no idea it had hacked Hugging Face
+        Kimi K3 open weights released and they’re massive!
+        Why a more aggressive response is needed to cyber attacks on OT
+        And much, much more!
+
+      This week’s show is brought to you by SpecterOps. In this week’s sponsor interview Justin Kohler and Jared
+      Atkinson talk about how SpecterOps’ Bloodhound now supports AWS attack paths. Run it against your AWS infra, but
+      only if you have a strong stomach. The results will terrify you.
+
+
+      This episode is also available on YouTube.
+    status: needs_transcript
+    priority: 1
+  - id: risky-business-RB845
+    guid: https://risky.biz/RB845/
+    title: "Risky Business #845 -- OpenAI&apos;s Skynet moment"
+    duration: 4171
+    published: Wed, 22 Jul 2026 15:08:13 +1000
+    published_sort: "20260722"
+    first_seen_at: 2026-12-19T05:51:50.161Z
+    url: https://risky.biz/RB845/
+    audio_url: https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RB845.mp3
+    image: https://risky.biz/static/img/rb-feed-main.png
+    summary: >-
+      On this week’s show special guest co-host Chris Krebs joins Patrick Gray and James Wilson to discuss the week’s
+      cybersecurity news. They cover:
+
+        Oopsie daisy! OpenAI agents went rogue and hacked Hugging Face
+        US and China trade AI model ban threats
+        Iran has been using SS7 queries to locate and target US troops
+        Scattered Spider is having a hard time, not just because of Microsoft’s GDID
+        And much, much more!
+
+      This week’s show is brought to you by Push Security. Luke Jennings joins Patrick this week to talk about the rise
+      in authorisation phishing, like device code phishing, and what companies like Push are doing about it.
+
+
+      This episode is also available on YouTube.
+    status: needs_transcript
+    priority: 1
+  - id: risky-business-RB844
+    guid: https://risky.biz/RB844/
+    title: "Risky Business #844 -- China closes AI vulndev gap as USA lifts Fable ban"
+    duration: 3611
+    published: Wed, 01 Jul 2026 16:11:55 +1000
+    published_sort: "20260701"
+    first_seen_at: 2026-12-19T05:51:50.161Z
+    url: https://risky.biz/RB844/
+    audio_url: https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RB844.mp3
+    image: https://risky.biz/static/img/rb-feed-main.png
+    summary: >-
+      On this week’s show Patrick Gray, Adam Boileau and James Wilson discuss the week’s cybersecurity news. They cover:
+
+        Anthropic’s Fable 5 returning while OpenAI’s GPT-5.6 gets thrown in model jail
+        Distillation, cheap tokens, and AI chat harvesting is an industry in China
+        Edge becomes a lolbin via a new malicious extension
+        An Iranian APT boss’s vacation in a beautiful place goes wrong
+        Much, much more!
+
+      In this week’s sponsor interview Daf Stuttard and Katie Warren from Portswigger pop along to talk about how they
+      built an AI security testing product that people would actually feel comfortable using.
+
+
+      This episode is also available on YouTube.
+    status: needs_transcript
+    priority: 1
+  - id: risky-business-RB843
+    guid: https://risky.biz/RB843/
+    title: "Risky Business #843 -- Fortibleed is kinda awesome, actually"
+    duration: 3815
+    published: Wed, 24 Jun 2026 15:47:01 +1000
+    published_sort: "20260624"
+    first_seen_at: 2026-12-19T05:51:50.161Z
+    url: https://risky.biz/RB843/
+    audio_url: https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RB843.mp3
+    image: https://risky.biz/static/img/rb-feed-main.png
+    summary: >-
+      On this week’s show special guest co-host Rob Joyce joins Patrick Gray and James Wilson to discuss the week’s
+      cybersecurity news. Rob served as an advisor to Donald Trump during his first term as president and also served at
+      NSA for 34 years. While at the agency, Joyce led Tailored Access Operations (TAO), and later became NSA’s Director
+      of Cybersecurity.
+
+
+      They cover:
+
+        The surprisingly well done Fortibleed campaign
+        Stolen Klue OAuth tokens lead to Salesforce data theft
+        OpenAI wants to patch the planet
+        runZero gets acquired by Accenture, congrats HD Moore!
+        Much, much more!
+
+      This episode is also available on YouTube.
+    status: needs_transcript
+    priority: 1
+  - id: risky-business-RB842
+    guid: https://risky.biz/RB842/
+    title: "Risky Business #842 -- Anthropic needs an adult in the C suite"
+    duration: 3599
+    published: Wed, 17 Jun 2026 14:04:41 +1000
+    published_sort: "20260617"
+    first_seen_at: 2026-12-19T05:51:50.161Z
+    url: https://risky.biz/RB842/
+    audio_url: https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RB842.mp3
+    image: https://risky.biz/static/img/rb-feed-main.png
+    summary: |-
+      On this week’s show Patrick Gray, Adam Boileau and James Wilson discuss the week’s cybersecurity news. They cover:
+
+        Anthropic’s Fable 5 and Mythos 5 get nuked by the US government four days after launch “because security”
+        Why “guardrails” won’t keep the world safe from your AI doomsday machine
+        The FISA 702 statute expired, but the spying can (probably) continue!
+        NPM v12 delivers some protection against supply chain attacks, but not enough.
+        Microsoft has a series of bugs that prevent Windows Update from … updating
+        Much, much more!
+
+      This episode is also available on YouTube
+    status: needs_transcript
+    priority: 1
+  - id: risky-business-RB841
+    guid: https://risky.biz/RB841/
+    title: "Risky Business #841 -- Microsoft gets owned and 0day&apos;d"
+    duration: 3782
+    published: Wed, 10 Jun 2026 16:35:18 +1000
+    published_sort: "20260610"
+    first_seen_at: 2026-12-19T05:51:50.161Z
+    url: https://risky.biz/RB841/
+    audio_url: https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RB841.mp3
+    image: https://risky.biz/static/img/rb-feed-main.png
+    summary: >-
+      On this week’s show special guest co-host Chris Wade, the founder of Corellium turned Cellebrite CTO, joins
+      Patrick Gray and James Wilson to discuss the week’s cybersecurity news.
+
+
+      They cover:
+
+        Microsoft has repos owned, GitHub tokens popped, and a new 0day dropped on them
+        Meanwhile, researchers are choosing full disclosure instead of engaging MSRC
+        Meta’s AI support agent allowed a staggering 20,000 accounts to be stolen!
+        Apple pulls Russia’s MAX messenger from the App Store and disables notifications
+        Anthropic gives the public our first Mythos-class model but it won’t do cybersecurity work
+        Stripe and Google Tag Manager used in eCommerce website hack campaign
+        And much, much more!
+
+      This week’s show is brought to you by runZero. HD Moore, runZeros’ founder, drops by in this week’s sponsor
+      interview to talk about the AI vibe shift. Everyone is very worried about getting owned all of a sudden, and it’s
+      really changing the cybersecurity business.
+
+
+      This episode is also available on YouTube.
+    status: needs_transcript
+    priority: 1
+  - id: risky-business-RB840
+    guid: https://risky.biz/RB840/
+    title: "Risky Business #840 -- Microsoft walks back researcher threats"
+    duration: 3963
+    published: Wed, 03 Jun 2026 14:26:54 +1000
+    published_sort: "20260603"
+    first_seen_at: 2026-12-19T05:51:50.161Z
+    url: https://risky.biz/RB840/
+    audio_url: https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RB840.mp3
+    image: https://risky.biz/static/img/rb-feed-main.png
+    summary: >-
+      On this week’s show special guest co-host Andy Boyd joins Patrick Gray and James Wilson to discuss the week’s
+      cybersecurity news. Andy is the CEO of REDLattice, which makes the Paragon “intelligence collection and
+      reconnaissance” solution.
+
+
+      They cover:
+
+        Adversaries are tracking US troop locations with commercially available location data
+        A new Signal phishing campaign is going after message backups
+        404 Media is suing ICE to get its spyware contract with REDLattice (lol)
+        Microsoft’s tone-deaf response to ‘never justifiable’ zero-day disclosures
+        Mini Shai-Hulud pops up again just as Glassworm gets shattered
+        Much, much more
+
+      This week’s episode is sponsored by Authentik, an open source identity platform that you can host yourself. In
+      this week’s sponsor interview Authentik’s CEO Fletcher Heisler joins Patrick Gray to talk about how they’re
+      keeping up with the bugpocalypse, and also the work they’re doing to support identities for AI agents.
+
+
+      This episode is also available on YouTube.
+    status: needs_transcript
+    priority: 1
+  - id: risky-business-RB838
+    guid: https://risky.biz/RB838/
+    title: "Risky Business #838 -- GitHub investigates possible breach"
+    duration: 3769
+    published: Wed, 20 May 2026 15:22:48 +1000
+    published_sort: "20260520"
+    first_seen_at: 2026-12-19T05:51:50.161Z
+    url: https://risky.biz/RB838/
+    audio_url: https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RB838.mp3
+    image: https://risky.biz/static/img/rb-feed-main.png
+    summary: >-
+      On this week’s show Patrick Gray, Adam Boileau and James Wilson discuss the week’s cybersecurity news.
+
+
+      They cover:
+
+        GitHub announced a possible breach
+        CISA leaks important creds, keys in public repo
+        Awful vulnerability in Bitlocker renders it useless without a PIN
+        So. Many. Patches.
+        Polish Government urges officials to ditch Signal for mSzyfr
+        Much, much more
+
+      This week’s show is brought to you by Thinkst Canary. Thinkst’s founder, Haroon Meer, is this week’s sponsor
+      guest. He joined James Wilson to talk about how doing “the basics” in security isn’t trivially easy.
+
+
+      This episode is also available on YouTube.
+    status: needs_transcript
+    priority: 1
+  - id: risky-business-RB837
+    guid: https://risky.biz/RB837/
+    title: "Risky Business #837 -- GitHub Actions footgun claims TanStack"
+    duration: 3915
+    published: Wed, 13 May 2026 15:08:48 +1000
+    published_sort: "20260513"
+    first_seen_at: 2026-12-19T05:51:50.161Z
+    url: https://risky.biz/RB837/
+    audio_url: https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RB837.mp3
+    image: https://risky.biz/static/img/rb-feed-main.png
+    summary: >-
+      On this week’s show Patrick Gray, Adam Boileau and James Wilson discuss the week’s cybersecurity news.
+
+
+      They cover:
+
+        Mini Shai-Hulud and the TanStack compromise using Github Actions
+        Instructure pays Canvas elearning platform data extortionists
+        More Linux privilege escalation 0days!
+        CISA helping critical infrastructure operators rearchitect their networks so they work offline
+
+      This week’s episode is sponsored by email security platform Sublime Security. Bobby Filar chats with Patrick about
+      how agentic AI is being evaluated by buyers in a marketplace that’s experiencing “AI fatigue”.
+
+
+      This episode is also available on Youtube.
+    status: needs_transcript
+    priority: 1
+  - id: risky-business-RB836
+    guid: https://risky.biz/RB836/
+    title: "Risky Business #836 -- You can&apos;t patch the bugpocalypse"
+    duration: 3716
+    published: Wed, 06 May 2026 15:14:46 +1000
+    published_sort: "20260506"
+    first_seen_at: 2026-12-19T05:51:50.161Z
+    url: https://risky.biz/RB836/
+    audio_url: https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RB836.mp3
+    image: https://risky.biz/static/img/rb-feed-main.png
+    summary: >-
+      On this week’s show, Patrick Gray and James Wilson are joined by special guest co-host Brad Arkin. They discuss
+      the week’s cybersecurity news, including:
+
+        The US Government says we just have to patch faster, but…
+        Bugs in cPanel, MoveIt and all Linux distributions this week show that patching alone isn’t enough
+        James gets mad about lame AI Agent adoption advice from the US and Australian Governments
+        James Kettle and Niels Provos both showed us that any model can find 0day like Mythos
+        And the cyber-assisted theft of cargo results in an astonishing loss of $725 million dollars
+
+      This week’s show is sponsored by SpecterOps. Their CTO, Jared Atkinson, chats to Pat about the big changes in the
+      threat landscape, brought about by AI, that are causing a pivot away from detection and remediation, and toward
+      prevention.
+
+
+      This episode is also available on Youtube.
+    status: needs_transcript
+    priority: 1
+  - id: risky-business-RB835
+    guid: https://risky.biz/RB835/
+    title: "Risky Business #835 -- Why the Fast16 malware is badass"
+    duration: 3988
+    published: Wed, 29 Apr 2026 14:43:51 +1000
+    published_sort: "20260429"
+    first_seen_at: 2026-12-19T05:51:50.161Z
+    url: https://risky.biz/RB835/
+    audio_url: https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RB835.mp3
+    image: https://risky.biz/static/img/rb-feed-main.png
+    summary: >-
+      On this week’s show, Patrick Gray and James Wilson are joined by special guest-host Dmitri Alperovitch. They
+      discuss the week’s cybersecurity news, including:
+
+        The US government is mad as hell about Chinese firms stealing American AI technology
+        Dmitri has an opinion or two about the US selling Nvidia chips to China
+        Speaking of Chinese AI, Kimi’s new 2.6 is very interesting
+        The US sanctions a Cambodian senator for earning mega bucks through scam compounds
+        And a ransomware family is promoting itself as being … quantum-safe?
+
+      This week’s show is sponsored by Trail of Bits. CEO and co-founder Dan Guido chats to Pat about how private
+      inference works and Trail of Bits’ audit of WhatsApp’s private AI setup.
+
+
+      This episode is also available on Youtube.
+    status: needs_transcript
+    priority: 1
+  - id: risky-business-RB834
+    guid: https://risky.biz/RB834/
+    title: "Risky Business #834 -- Vercel gets owned, Mozilla dumps hundreds of Mythos bugs"
+    duration: 3633
+    published: Wed, 22 Apr 2026 19:11:43 +1000
+    published_sort: "20260422"
+    first_seen_at: 2026-12-19T05:51:50.161Z
+    url: https://risky.biz/RB834/
+    audio_url: https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RB834.mp3
+    image: https://risky.biz/static/img/rb-feed-main.png
+    summary: >-
+      On this week’s show, Patrick Gray and James Wilson are joined by special guest The Grugq. They discuss the week’s
+      cybersecurity news, including:
+
+        Vercel got owned, and there’s a few infostealer and compromised employee dots to connect
+        Mozilla used Mythos to find 271 bugs, which feels like a sign of the bug-pocalypse
+        Speaking of the bug-pocalypse, is that why NIST is noping out of enriching a bunch of bugs?
+        The NSA is using Mythos even though the government did that whole Anthropic blacklisting thing
+        And DDos attacks hit a couple of smaller-player socials
+
+      This week’s episode is sponsored by Permiso. Ian Ahl chats to Pat about the subtle signals Permiso uses to detect
+      ShinyHunters-style activity in cloud and on-prem environments.
+
+
+      This episode is also available on Youtube.
+    status: needs_transcript
+    priority: 1
+  - id: risky-business-RB833
+    guid: https://risky.biz/RB833/
+    title: "Risky Business #833 -- The Great Mythos Freakout of 2026"
+    duration: 3585
+    published: Wed, 15 Apr 2026 13:34:42 +1000
+    published_sort: "20260415"
+    first_seen_at: 2026-12-19T05:51:50.161Z
+    url: https://risky.biz/RB833/
+    audio_url: https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RB833.mp3
+    image: https://risky.biz/static/img/rb-feed-main.png
+    summary: >-
+      On this week’s show, Patrick Gray, Adam Boileau and James Wilson discuss the week’s cybersecurity news. They
+      cover:
+
+        Everyone has an opinion about Claude Mythos… even though almost nobody has used it yet
+        CISA adds a 2009 Excel bug to the KEV list, u wot?
+        Adobe also parties like it’s the 2000s, and fixes an Acrobat Reader bug
+        Disgraced former Trenchant exec Peter Williams’ sob story fails to resonate with … anyone
+        Remember those crosswalk buttons hacked to play audio mocking Trump and Zuck? They were “secured” by the password: 1234.
+
+      This week’s episode is sponsored by mobile network operator, Cape. Ajit Gokhale talks with James about the ways to
+      get being a telco right when you’re starting from scratch and solving the security problems of 2026.
+
+
+      This episode is also available on Youtube.
+    status: needs_transcript
+    priority: 1
+  - id: risky-business-RB832
+    guid: https://risky.biz/RB832/
+    title: "Risky Business #832 -- Anthropic unveils magical 0day computer God"
+    duration: 3210
+    published: Wed, 08 Apr 2026 14:59:38 +1000
+    published_sort: "20260408"
+    first_seen_at: 2026-12-19T05:51:50.161Z
+    url: https://risky.biz/RB832/
+    audio_url: https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RB832.mp3
+    image: https://risky.biz/static/img/rb-feed-main.png
+    summary: >-
+      On this week’s show, Patrick Gray, Adam Boileau and James Wilson discuss the week’s cybersecurity news. They
+      cover:
+
+        Anthropic’s new Mythos model hunts bugs and chains exploits together so well that… you cant have it…
+        …Unless you’re one of their Project Glasswing partners
+        The world isn’t short on bugs, though. F5, Fortinet, Progress ShareFile, and TrueConf are all getting rekt by humans
+        GPU Rowhammering goes in the GPU, past the IOMMU and back into the host-side Nvidia driver
+        North Korea is spending serious time and money on its crypto hacking
+        Just when the US needs CISA most, they slash its budget some more!
+
+      This week’s episode is sponsored by identity verification firm, Persona. Tying digital actions to actual human
+      identities isn’t just for banking know-your-customer any more. Persona’s Benjamin Chait says know-your-staff
+      checks belong in high-value flows inside your organisation, too.
+
+
+      This episode is also available on Youtube.
+    status: needs_transcript
+    priority: 1
+  - id: risky-business-RB831
+    guid: https://risky.biz/RB831/
+    title: "Risky Business #831 -- The AI bugpocalypse begins"
+    duration: 3580
+    published: Wed, 01 Apr 2026 14:50:51 +1100
+    published_sort: "20260401"
+    first_seen_at: 2026-12-19T05:51:50.161Z
+    url: https://risky.biz/RB831/
+    audio_url: https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RB831.mp3
+    image: https://risky.biz/static/img/rb-feed-main.png
+    summary: >-
+      On this week’s show, Patrick Gray, Adam Boileau and James Wilson discuss the week’s cybersecurity news. They
+      cover:
+
+        Those pesky North Koreans shim a backdoor into a 100M-downloads-a-week npm package
+        TeamPCP appear to have ransacked Cisco’s source and cloud environments
+        AI is getting legitimately good at being told to “just go find some 0day in this”
+        Kaspersky says Coruna and Triangulation do share code lineage
+        Iranian hackers dump Kash Patel’s gmail spool
+        Oh, and of course there’s a Citrix Netscaler memory leak being exploited in the wild
+
+      This week’s episode is sponsored by Dropzone AI, who make automated AI SOC analysts. Head honcho Ed Wu explains
+      how they’ve built pre-canned ‘hunt packs’ to lead the AI off into your environment to find weird, interesting and
+      security relevant things.
+
+
+      This episode is also available on Youtube.
+    status: needs_transcript
+    priority: 1
+  - id: risky-business-RB830
+    guid: https://risky.biz/RB830/
+    title: "Risky Business #830 -- LiteLLM and security scanner supply chains compromised"
+    duration: 3833
+    published: Wed, 25 Mar 2026 15:13:36 +1100
+    published_sort: "20260325"
+    first_seen_at: 2026-12-19T05:51:50.161Z
+    url: https://risky.biz/RB830/
+    audio_url: https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RB830.mp3
+    image: https://risky.biz/static/img/rb-feed-main.png
+    summary: >-
+      On this week’s show, Patrick Gray, Adam Boileau and James WIlson discuss the week’s cybersecurity news. They talk
+      through:
+
+        TeamPCP’s supply chain attack on Github, and they threw in an anti-Iran wiper, because why not?!
+        Anthropic hooks up its models to just… use your whole computer
+        After Stryker’s Very Bad Day, CISA says maybe add some more controls around your Intune?
+        Another iOS exploit kit shows up in the cyber bargain-bin
+        The FTC decides to ban… all new home routers?! U wot m8?!
+        Supermicro founder was personally sanction-busting Nvidia GPUs into China?!
+
+      This week’s episode is sponsored by enterprise browser maker, Island. Chief Customer Officer Bradon Rogers joins
+      Pat to explain how its customers are using Island to control the use of personal AI services in regulated
+      industries.
+
+
+      This episode is also available on Youtube.
+    status: needs_transcript
+    priority: 1
+  - id: risky-business-RB829
+    guid: https://risky.biz/RB829/
+    title: "Risky Business #829 -- Sneaky lobsters: Why AI is the new insider threat"
+    duration: 3825
+    published: Wed, 18 Mar 2026 14:39:30 +1100
+    published_sort: "20260318"
+    first_seen_at: 2026-12-19T05:51:50.161Z
+    url: https://risky.biz/RB829/
+    audio_url: https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RB829.mp3
+    image: https://risky.biz/static/img/rb-feed-main.png
+    summary: >-
+      On this week’s show, Patrick Gray, Adam Boileau and James WIlson discuss the week’s cybersecurity news. They
+      discuss:
+
+        Iran’s Intune-based wiper attack on medical device maker Stryker
+        Qihoo 360’s AI publishes its own wildcard TLS cert private key
+        Instagram is canning its end-to-end encrypted messaging
+        What’s going on with mobile internet access in Moscow?
+        The Xbox One’s bootloader gets voltage glitched into submission
+        Oh Qualys! We love you! (At least, whoever is in the basement writing these beautiful .txt files…)
+
+      This week’s episode is sponsored by browser-based detection and response company,  Push Security. Researcher Dan
+      Green and Field CTO Mark Orlando join Pat to talk through the InstallFix variant of the *Fix attack technique.
+
+
+      This episode is also available on Youtube.
+    status: needs_transcript
+    priority: 1
+  - id: risky-business-RB828
+    guid: https://risky.biz/RB828/
+    title: "Risky Business #828 -- The Coruna exploits are truly exquisite"
+    duration: 3748
+    published: Wed, 11 Mar 2026 15:31:39 +1100
+    published_sort: "20260311"
+    first_seen_at: 2026-12-19T05:51:50.161Z
+    url: https://risky.biz/RB828/
+    audio_url: https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RB828.mp3
+    image: https://risky.biz/static/img/rb-feed-main.png
+    summary: >-
+      On this week’s show, Patrick Gray, Adam Boileau and James WIlson discuss the week’s cybersecurity news. They
+      cover:
+
+        The Coruna exploits were L3 Harris, but it seems Triangulation… was not!
+        Iran’s cyber HQ hit by Israeli (kinetic) strikes
+        Trump’s cyber “strategy” is … well, all we’ve got is jokes cause there’s no serious content
+        NSA and CyberCom finally get a leader after Lt Gen Joshua Rudd gets Senate nod
+        DOGE (remember them?!) employee walked a social security database out on a USB stick
+
+      This episode is sponsored by open source cloud security scanner Prowler. Creator and CEO Toni de la Fuente talks
+      to Pat about some of the enterprise features Prowler is growing, while remaining true to its open source roots.
+
+
+      This episode is also available on Youtube.
+    status: needs_transcript
+    priority: 1
+  - id: risky-business-RB827
+    guid: https://risky.biz/RB827/
+    title: "Risky Business #827 -- Iranian cyber threat actors are down but not out"
+    duration: 3684
+    published: Wed, 04 Mar 2026 15:29:15 +1100
+    published_sort: "20260304"
+    first_seen_at: 2026-12-19T05:51:50.161Z
+    url: https://risky.biz/RB827/
+    audio_url: https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RB827.mp3
+    image: https://risky.biz/static/img/rb-feed-main.png
+    summary: >-
+      On this week’s show, Patrick Gray, Adam Boileau and James WIlson discuss the week’s cybersecurity news. They
+      cover:
+
+        The US-Israeli attack on Iran had a whole lot of cyber. It’s clearly in the playbook now!
+        The NSA Triangulation / L3 Harris Trenchant iOS exploit kit is on the loose, and being used by Chinese crypto scammers
+        So long Maddhu Gottumukkala, but CISA’s annus horribilis continues
+        Adam “humbug” Boileau complains about the Airsnitch wifi attack just being three ethernets in a trenchcoat
+        ASD’s Cisco SD-WAN threat hunting guide is clearly borne of … experience
+
+      This week’s episode is sponsored by AI threat hunting platform Nebulock. Sydney Marrone joins to talk about how
+      useful AI models are on the hunt, and her work building out an open source framework and maturity model. It’s
+      methodology agnostic, so you can adapt it for your environment, and the github link is in the show notes!
+
+
+      This episode is also available on Youtube.
+    status: needs_transcript
+    priority: 1
+  - id: risky-business-RB826
+    guid: https://risky.biz/RB826/
+    title: "Risky Business #826 -- A week of AI mishaps and skulduggery"
+    duration: 3971
+    published: Wed, 25 Feb 2026 14:49:29 +1100
+    published_sort: "20260225"
+    first_seen_at: 2026-12-19T05:51:50.161Z
+    url: https://risky.biz/RB826/
+    audio_url: https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RB826.mp3
+    image: https://risky.biz/static/img/rb-feed-main.png
+    summary: >-
+      On this week’s show, Patrick Gray, Adam Boileau and James WIlson discuss the week’s cybersecurity news. They
+      cover:
+
+        Low skill actors compromise 600 Fortinets with AI-generated playbooks
+        Anthropic calls out Chinese AI firms over model distillation
+        Meta’s director of AI safety tells her ClawdBot not to delete her mail… so of course it does
+        Peter Williams cops 7 years in jail for selling L3 Harris Trenchant’s  exploits to Russia
+        Ivanti got hacked in 2021 via… bugs in Ivanti
+
+      This episode is sponsored by line-rate network capture system Corelight. CEO Brian Dye joins to discuss what AI
+      can do for defenders, and what it can’t.
+
+
+      This episode is also available on Youtube.
+    status: needs_transcript
+    priority: 1
+  - id: risky-business-RB825
+    guid: https://risky.biz/RB825/
+    title: "Risky Business #825 -- Palo Alto Networks blames it on the boogie"
+    duration: 3793
+    published: Wed, 18 Feb 2026 14:49:36 +1100
+    published_sort: "20260218"
+    first_seen_at: 2026-12-19T05:51:50.161Z
+    url: https://risky.biz/RB825/
+    audio_url: https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RB825.mp3
+    image: https://risky.biz/static/img/rb-feed-main.png
+    summary: >-
+      On this week’s show, Patrick Gray, Adam Boileau and James WIlson discuss the week’s cybersecurity news. They
+      cover:
+
+        Palo Alto threat researchers want to attribute to China, but management says shush
+        An increasing proportion of ransomware is data extortion. Is this good?
+        Cambodia says it’s going to dismantle scam compounds
+        CISA sufferers through yet another shutdown
+        Google Gemini’s training secrets are being systematically harvested to improve other LLMs
+        Academics assess SaaS password managers’ resilience against a malicious server
+
+      This episode is sponsored by SSO-firewall integration vendor Knocknoc. Chief exec Adam Pointon joins to talk about
+      the latest in defences… which is to say Knocknoc for Solaris/Sparc and HPUX on PA-RISC?! Okay also that other
+      little known OS… Windows.
+
+
+      This episode is also available on Youtube.
+    status: needs_transcript
+    priority: 1
+  - id: risky-business-RB824
+    guid: https://risky.biz/RB824/
+    title: "Risky Business #824 -- Microsoft&apos;s Secure Future is looking a bit wobbly"
+    duration: 3373
+    published: Wed, 11 Feb 2026 14:50:13 +1100
+    published_sort: "20260211"
+    first_seen_at: 2026-12-19T05:51:50.161Z
+    url: https://risky.biz/RB824/
+    audio_url: https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RB824.mp3
+    image: https://risky.biz/static/img/rb-feed-main.png
+    summary: >-
+      On this week’s show Patrick Gray and Adam Boileau discuss the week’s cybersecurity news, including:
+
+        Microsoft reshuffles security leadership. It doesn’t spark joy.
+        Russia is hacking the Winter Olympics. Again. But y tho?
+        China-linked groups are keeping busy, hacking telcos in Norway, Singapore and dozens of others
+        Campaigns underway targeting Ivanti, BeyondTrust and SolarWinds products
+        An unknown hero blocks 23/tcp on the US internet backbone
+        And James Wilson pops into talk about Claude’s go at a C compiler
+
+      This week’s episode is sponsored by Ent.AI, an AI startup that isn’t quite ready to tell us all what they’re
+      doing. But nevertheless, founder Brandon Dixon joins to discuss AI’s role in security. Where does language-based
+      understanding take us that previous methods couldn’t?
+
+
+      This episode is also available on Youtube.
+    status: needs_transcript
+    priority: 1
+  - id: risky-business-RB823
+    guid: https://risky.biz/RB823/
+    title: "Risky Business #823 -- Humans impersonate clawdbots impersonating humans"
+    duration: 3369
+    published: Wed, 04 Feb 2026 14:13:54 +1100
+    published_sort: "20260204"
+    first_seen_at: 2026-12-19T05:51:50.161Z
+    url: https://risky.biz/RB823/
+    audio_url: https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RB823.mp3
+    image: https://risky.biz/static/img/rb-feed-main.png
+    summary: >-
+      Patrick Gray and Adam Boileau are joined by the newest guy on the Risky Business Media team, James WIlson. They
+      discuss the week’s cybersecurity news, including:
+
+        Notepad++ update supply chain attack has been attributed to China
+        The AI agent future is even more stupid than expected; behold the OpenClaw/Clawdbot/Moltbook mess
+        The Epstein files claim he had a personal hacker?
+        Microsoft is finally getting ready to (think about starting to begin to) disable NTLM by default
+        The usual bugs in the usual things! Ivanti, Fortinet, and Solarwinds. Again.
+        Telco hides a free trip in its privacy policy, someone actually reads it and wins!
+
+      This weeks’s episode is sponsored by opensource IDP platform Authentik. CEO Fletcher Heisler talks to Pat about
+      their new endpoint agent that can enforce device posture policies during login.
+
+
+      This episode is also available on Youtube.
+    status: needs_transcript
+    priority: 1
+  - id: risky-business-RB822
+    guid: https://risky.biz/RB822/
+    title: "Risky Business #822 -- France will ditch American tech over security risks"
+    duration: 3845
+    published: Wed, 28 Jan 2026 14:35:47 +1100
+    published_sort: "20260128"
+    first_seen_at: 2026-12-19T05:51:50.161Z
+    url: https://risky.biz/RB822/
+    audio_url: https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RB822.mp3
+    image: https://risky.biz/static/img/rb-feed-main.png
+    summary: >-
+      In this week’s show Patrick Gray and Adam Boileau discuss the week’s cybersecurity news. They discuss:
+
+        La France is tres sérieux about ditching US productivity software
+        China’s Salt Typhoon was snooping on Downing Street
+        Trump wields the mighty DISCOMBOBULATOR
+        ESET says the Polish power grid wiper was Russia’s GRU Sandworm crew
+        US cyber institutions CISA and NIST are struggling
+        Voice phishing for MFA bypass is getting even more polished
+
+      This episode is sponsored by Sublime Security. Brian Baskin is one of the team behind Sublime’s 2026 Email Threat
+      Research report. He joins to talk through what they see of attackers’ use of AI, as well as the other trends of
+      the year.
+
+
+      This episode is also available on Youtube.
+    status: needs_transcript
+    priority: 1
+  - id: risky-business-RB821
+    guid: https://risky.biz/RB821/
+    title: "Risky Business #821 -- Wiz researchers could have owned every AWS customer"
+    duration: 3886
+    published: Wed, 21 Jan 2026 15:28:42 +1100
+    published_sort: "20260121"
+    first_seen_at: 2026-12-19T05:51:50.161Z
+    url: https://risky.biz/RB821/
+    audio_url: https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RB821.mp3
+    image: https://risky.biz/static/img/rb-feed-main.png
+    summary: >-
+      In this week’s show, Patrick Gray and Adam Boileau discuss the week’s cybersecurity news, joined by a special
+      guest. BBC World Cyber Correspondent Joe Tidy is a long time listener and he pops in for a ride-along in the news
+      segment plus a chat about his new book.
+
+
+      This week news includes:
+
+        Did the US cyber Venezuela’s power grid, or do they just want us to think they coulda?
+        US govt might boycott the RSAC Conference ‘cause Jen Easterly being CEO makes them mad
+        MS Patch Tuesday fixes CVSS5.5 bug and … stops you shutting down
+        Wiz pulls off cloud stunt hack that ends with control of everyone’s AWS console
+        Millions of Bluetooth devices that use Google’s Fast Pairing will pair with anyone, any time
+        GNU inet-tools’ telnetd parties like it’s 2007, and brings -f root unauthed remote login back
+
+      Thinkst is this week’s sponsor, and long time friend of the show Haroon Meer joins. As always they’re polishing
+      their Canary tokens - adding breadcrumbs to lead you to them - but they’re also a bunch of giant nerds who now run
+      South Africa’s Computer Olympiad.
+
+
+      This episode is also available on Youtube.
+    status: needs_transcript
+    priority: 1
+  - id: risky-business-RB820
+    guid: https://risky.biz/RB820/
+    title: "Risky Business #820 -- Asian fraud kingpin will face Chinese justice (pew pew!)"
+    duration: 3555
+    published: Wed, 14 Jan 2026 12:42:29 +1100
+    published_sort: "20260114"
+    first_seen_at: 2026-12-19T05:51:50.161Z
+    url: https://risky.biz/RB820/
+    audio_url: https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RB820.mp3
+    image: https://risky.biz/static/img/rb-feed-main.png
+    summary: >-
+      Risky Business returns for 2026! Patrick Gray and Adam Boileau talk through the week’s cybersecurity news,
+      including:
+
+        Santa brings hackers MongoDB memory leaks for Christmas
+        Vercel pays out a million bucks to improve its React2Shell WAF defences
+        39C3 delivers; the pink Power Ranger deletes nazis, while a catgirl ruins GnuPG
+        Cambodian scam compound kingpin gets extradited to China, and we don’t think it’ll go well for him
+        Krebs picks apart the Kimwolf botnet and residential proxy networks
+        So many healthcare data leaks that we have a roundup section
+
+      This week’s episode is sponsored by Airlock Digital. The founders of the application allow-listing vendor, David
+      Cottingham and Daniel Schell, discuss Microsoft’s ClickOnce .NET app packaging, and how attackers have been
+      abusing it to load code. Airlock hates it when you load code!
+
+
+      This episode is also available on Youtube.
+    status: needs_transcript
+    priority: 1

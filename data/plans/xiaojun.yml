@@ -1,12 +1,241 @@
 source: xiaojun
-refreshed_at: 2026-12-19T03:02:49.897Z
+refreshed_at: 2026-12-19T05:51:50.183Z
 min_duration: 3600
 min_date: "20260101"
-total_candidates: 0
+total_candidates: 3
 done: 0
 pending: 0
 needs_transcript: 0
 transcribing: 0
 transcribe_failed: 0
 downloaded: 0
-episodes: []
+episodes:
+  - id: 6b1ac8891cf81347ed8c0e05
+    guid: 6b1ac8891cf81347ed8c0e05
+    title: 160. 齐俊元第二次创业的4小时访谈：洁癖、赛车、最乖的和最叛逆的、Personal Agent爆发脉络和新的网络
+    duration: 16307
+    published: 2026-12-11T00:00:00.000Z
+    published_sort: "20261211"
+    first_seen_at: 2026-12-19T05:51:50.182Z
+    url: https://www.xiaoyuzhoufm.com/episode/6b1ac8891cf81347ed8c0e05
+    audio_url: https://media.xyzcdn.net/626b46ea9cbbf0451cf5a962/nk4QA7GOnJ2ZEksJrC4Yd0F5Jy_L.m4a
+    image: https://image.xyzcdn.net/FnVxHqWBx0msc39FvX5-QGHd5gqT.png
+    summary: |-
+      今天的嘉宾是连续创业者齐俊元。
+      15年前，齐俊元是当年的“小天才”、90后明星CEO。过去15年间，他先后经历了第一家创业公司Teambition的创建与收购，在阿里巴巴和字节跳动两家公司工作过6年。就在2025年底，齐俊元从字节跳动离职，创建了人生的第二家公司Today。
+      在从字节离开，低调了大半年之后，这是齐俊元首度出来聊聊他全新的创业旅途。令人意外的是，他要参与的是这个时代最宏大的创业命题，也就是个人助手Personal Agent。他将如何从应用侧向模型侧渗透？
+      齐俊元身上有两种气质：一种细腻，讲究秩序，有近乎强迫的洁癖；另一种敢于冒险，甚至有些激进——除了创业，他业余也是一名赛车手。
+      这集播客是我对齐俊元的两次访谈。
+      第一次访谈发生在2026年8月，彼时Personal AI还未形成共识；就在聊完后，Meta很快发布Muse，一时间带来Personal Agent赛道在全球极高的关注度，于是2026年10月，我们又坐下来聊了一次。两次相隔不过两个月，再见面时，齐俊元看上去疲惫了非常多。
+      访谈中，我们聊了聊他性格的两面性，创业、收购和再创业，Personal Agent的爆发脉络、他脑海中的新网络与新连接，以及新世界的网络推演。
+      此外，我们也聊了聊外界对他本人和他所做产品一直以来的刻板印象——譬如这个：为什么一个创业者能把公司卖了，还能在大厂待那么久？再譬如这个：为什么你做的产品仿佛有比较强的个人主观预设？——他都做了回应。
+      接下来，是我和齐俊元的两次访谈。
+      OUTLINE:
+      00:02:44 洁癖、赛车和强迫症
+      00:13:31 最调皮的、最乖巧的我都干
+      00:32:10 “我觉得巨头是无所不能的”
+      01:29:11 再次创业，想把Agentic和操作系统做结合
+      02:13:52 新世界的系统推演
+      03:12:48 Personal Agent爆发的脉络
+      03:40:03 新网络与新连接
+      LINKS：
+      我们的播客在小宇宙、Apple Podcast、Spotify等全音频平台播出；
+      我们的视频播客在小宇宙、Bilibili、小红书、视频号、抖音等全视频平台播出；
+      语言即世界工作室公众号：语言即世界language is world。
+      DISCLAIMER: 本内容不作为投资建议。
+      CONTACT: xiaojunzhang@lisw.ai
+      Jump into the new world-and explore with us!😉
+    status: failed
+    priority: 1
+    transcript_provider: mimo
+    transcript_submitted_at: 2026-12-19T06:03:12.406Z
+    transcript_job_id: 36f8d54e-bb33-4c64-a406-c56b6b150f98_2u54bcg7pvdxeq6qyo_a032e7d5d7c646dd98c413cd583cf6f1,0b0cfdf2-e1e5-4c38-a9d9-74f28015e6df_2twpa3g7pvjrbedq80_73e406f48f6e4b519206a224d56547aa,de6b4cb7-1248-43df-a8b7-57d48b18779b_2twegrg7pvorph2ozk_ae608de2146144a6b3402e0bff8988b8,3ba6a950-13a6-4f4b-8980-37e3fb826097_2twospg7pvtt76cw74_e712fef39e8a4f29b5a6c7c45b5de3fe,e356dcfd-dcba-4d68-a64a-daed66a197fe_2twgepg7pvytartx4w_c6c10cbe7dc245e8af321b67d3870478,9f4622ce-4a36-4946-bfa8-4a4db52219f1_2sn1tgg7pw3zs04h6o_2870274d53e74f02b3b17d138a8396e4,263b19ed-a3ed-43c2-998f-a923e79146eb_2u54bcg7pw8leo4av4_0f2e4d847b4f453b9d68f01b8bc574ce,10c9c843-d3d2-4d54-b75a-08f42bf3945b_2twqnqg7pwcofzim80_deae6fedaefd4b53a5daa89d7d4e6d96,3f1d6879-18c3-4823-b725-165ab97f58f7_2u539cg7pwfpg1wkcg_1cb3814ff9eb4e49ac06cf24732404b8,cce715fa-cd39-47a6-bf60-f4aefab7e53b_2rzh2yg7pwiyuwlgqo_956f59def00a45e48d166c499f8fddf1,bfabe35f-3504-4863-a022-3b7569f9bfec_2twospg7pwnpnglm9s_2c42e285492f46a18167d8b0d02639d8,2e6eba80-e4f8-4294-921c-59557954667d_2sn1mvg7pwt1l9wetc_98317c25f0464c00adc9abbcee9e95a2,56d3de1e-c0dd-4482-bae7-df5439e87be8_2twat5g7pwy5p66cqo_5017d2992f5640ebb542b0f132dba2b5,115ce767-8e5b-4b47-a73d-7cccdffea9ee_2twlctg7px1gjctji8_5bcbabe28c6d48a48f7fb1326e914e84,6c0bba51-6ffd-4402-8884-ef55f947638f_2smzo0g7px567w5zpc_278dc22a04ff4e8893cf0bcf4569e438,6400d348-7c9c-4d25-8711-793fc5a51d45_2twt9wg7px8tfm8f0g_f596e55ec4d54b46a98a735a0b8efd5e,243af884-3921-409a-9232-700a29431325_2twbnag7pxdywnywhs_fbdbb55aaab44ea4a6b438b49d8ec569,0993a398-aef6-446c-8d88-010cccd95d5c_2u54ocg7pxha8s6lts_78a29d2245e048b1bcad53b49ba4943e,b036df42-50e8-471f-ab67-d43266d16eb6_2twegrg7pxi24cj2m8_e1e99de8160b4e769eeac245e1230f86
+    transcript_completed_at: 2026-12-19T06:28:07.500Z
+  - id: 6b0b07524f8498e1dc57b4d1
+    guid: 6b0b07524f8498e1dc57b4d1
+    title: 159. 对数学家邓煜的3小时访谈：你会是最后的“纯人类”菲尔兹奖得主吗？我想恐怕是的
+    duration: 11848
+    published: 2026-11-30T00:00:00.000Z
+    published_sort: "20261130"
+    first_seen_at: 2026-12-19T05:51:50.182Z
+    url: https://www.xiaoyuzhoufm.com/episode/6b0b07524f8498e1dc57b4d1
+    audio_url: https://media.xyzcdn.net/626b46ea9cbbf0451cf5a962/loLs66hqxRunGe7-o3BJiZn_5eVh.m4a
+    image: https://image.xyzcdn.net/FsvaQLquC8NJA0UzMuFAYKFUXfPe.png
+    summary: |-
+      今天这集节目，我在美国芝加哥，访谈了刚刚在2026年获得菲尔兹奖的邓煜。
+      2026年7月23日，他和王虹等人在美国费城接受菲尔兹奖的颁奖。这是数学界的最高荣誉之一。
+      但颇具历史意味的是，就在这一年，数学研究本身正在经历一场前所未有的变化：来自硅谷的人工智能公司，开始接连展示AI解决研究级数学难题的能力，甚至触及了过去被认为只有顶尖数学家才能抵达的领域——人们开始问，他们会是最后一届“纯人类”菲尔兹得主吗？
+      最近半年，人工智能一直搅动着数学界的命运。邓煜说，很多人误解了他，他从来没有反对过AI，他是积极拥抱AI进行数学研究的；他反对的只是个别公司的某些行为。
+      在他看来，人工智能的巨浪面前，整个数学界关于问题定义、评判标准，乃至教育，都会发生深远变革。但有些东西应该是不变的——数学研究仍然应该“以人为中心”，数学要解决的是人类关切的数学问题。“我们出于人的好奇心提出问题，那当然是我们出于我们自己的好奇心。AI可以帮你证明问题，但它不能帮你决定，你好奇的是什么。”邓煜说。
+      我们的访谈结束后不久，Anthropic数学家Levent Alpöge表示，他相信自己与Claude合作找到了黎曼猜想的证明。黎曼猜想是克雷数学研究所公布的七道千禧年大奖难题之一。很多人问邓煜的观点，他都表示：“在出来人类可读版本前，我不会发表任何评论。”
+      我们的聊天涵盖了一名顶尖的人类数学家的长成，他的迁徙与孤独，灵感抓住他的瞬间，现实世界与抽象世界，数学界的改革，以及他对当下人工智能技术的思考与担忧。当然，还有他喜爱的二次元和百合文学：
+      收到菲尔兹奖邮件的时候，你正在看的小说是哪本？
+      那段时间我在看的，是科幻系的《里世界郊游》。
+      获奖视频里你桌上的二次元水杯，是你故意摆的吗？
+      我知道要拍视频，我就觉得，我想展示一下。大家知道的，可能会会心一笑。
+      大家在猜，你桌面那几张白纸下面，是不是藏了什么神秘的鼠标垫？
+      没有没有，那就是一张纸。
+      你的微信名为什么叫Sayaka？
+      这个是我喜欢的一个漫画《终将成为你》的角色，她在原作里属于恋爱上比较失败，但后来在这番外，她也是成功谈到女朋友。可能看的时候有一点共情了吧。
+      如果你给自己设计一个二次元形象，会是什么样的？
+      怎么说？…偏黑长直大姐姐。^.^
+      为什么你说“愿龙怜结婚”？
+      就是希望他们结婚啊，你难道不希望你CP结婚吗？
+      对于AI，邓煜比从前有了更强的紧迫感。他对Math of AI的研究很感兴趣，想要揭开AI底层原理——用他的话说：“努力让AI在解决人类的很多重大问题之前，不要先把我们搞死。”
+      OUTLINE:
+      00:02:01 也许是最后的“纯人类”菲尔兹奖
+      00:55:36 在孤独中迁徙的数学家，对水有莫名的亲近感
+      01:49:16 在炸鸡店被灵感砸中
+      02:26:52 我接下来会研究Math of AI
+      02:50:10 Sayaka、最萌的CP与黑长直大姐姐
+      LINKS：
+      我们的播客在小宇宙、Apple Podcast、Spotify等全音频平台播出；
+      我们的视频播客在小宇宙、Bilibili、小红书、视频号、抖音等全视频平台播出；
+      语言即世界工作室公众号：语言即世界language is world。
+      DISCLAIMER: 本内容不作为投资建议。
+      CONTACT: xiaojunzhang@lisw.ai
+      Jump into the new world-and explore with us!😉
+    status: failed
+    priority: 1
+    transcript_provider: mimo
+    transcript_submitted_at: 2026-12-19T06:51:30.595Z
+    transcript_job_id: 9c3ff649-fb99-41ce-98d9-4e5370f05f41_2sn1yig7pzo9o75r7k_284abbd14f56401fa8cdbccbc8ca4f1a,ab7ba279-d777-42e6-9027-acc71a65a1d9_2rzkz5g7pztndkjmdc_0511eea68bc3462c8a85c3cda06f6d14,2c558e58-3cbe-4502-8904-ab409a21171c_2twc9ig7pzxp7lua68_92091b098ae0448b9d1c451301f13535,0e3539e2-f985-444a-bdbc-7a4e9b0393a2_2twfkjg7q01e7h8g00_07be7eb74a2840f1a7454b480ff257c3,cc0a0953-67ce-4f9f-95e0-c8e716ea55f4_2sn1yig7q06ay80pa8_511672cf6dee4a678e62c4784e043452,a468b367-2d70-4f47-b9f9-1a4f27af49c1_2twhx5g7q0bz7aark0_781de4e782464db8b37f4002e56bcb8e,c9416c62-c39f-4ef5-8592-e9e716978819_2u54yng7q0gaux7ocg_efc48cdf836140709c392eab379b1945,3c758a72-8c4d-496d-9dec-03bf96f8de65_2twfkjg7q0ksbxm51c_8ec035f5d2dd4485a324a7a655fb58e8,e0849532-072b-409b-be00-f30e9cba4ffd_2twlctg7q0paks2e4g_9a178b64c49940cdb07480af5fcb87ab,7f702ef5-dca8-44b5-971a-157f1ddc04cb_2tvup9g7q0tm3xqm80_13aacd74021544f2890988d9d37e7fb3,eda19062-9f71-430e-ba78-cdc1c9152978_2twmszg7q0xvrnk000_138d517696764987bc01523c77d45b3e,279a3538-e6e2-4b86-9fd4-cc20c6d532d2_2sn20jg7q11wa6sw74_7416e8467bd9408ba24de3995a9eefaa,40b23972-7233-4845-9740-a9bdda494859_2twgepg7q16e5uc0lc_68a028c6656a49dbaf629ffc841f744a,aef730d9-ecfc-40c9-ac9c-414ff965d4de_2u54ocg7q1ay8w68e8_8f016c0e11bf4f00865e7b1df8f2aa42
+    transcript_completed_at: 2026-12-19T07:10:46.858Z
+  - id: 6b05746801b0ab432eddab62
+    guid: 6b05746801b0ab432eddab62
+    title: 158.【2026年复盘】和沈驿康聊，黄仁勋、xAI内幕、RSI、持续学习、去中心化、预训练白盒、硅谷创业地图
+    duration: 12156
+    published: 2026-11-24T23:30:00.000Z
+    published_sort: "20261124"
+    first_seen_at: 2026-12-19T05:51:50.182Z
+    url: https://www.xiaoyuzhoufm.com/episode/6b05746801b0ab432eddab62
+    audio_url: https://media.xyzcdn.net/626b46ea9cbbf0451cf5a962/lo59f0zXlNXrDkwHxIAtSKKZ8KF0.m4a
+    image: https://image.xyzcdn.net/FurWrf4ZieQvH2g1luFh4PcFMzLR.png
+    summary: >-
+      我们要提前开始2026年的年度复盘啦！
+
+      这次，嘉宾是前xAI预训练团队成员、硅谷创业公司Learning Machine创始人兼CEO沈驿康。
+
+      这集节目非常干。本集节目录制于黄仁勋辞职后的一周，就在昨天英伟达宣布老黄重新复职。我们想了想，还是保留了这部分内容，大家可以感受一下震荡中的硅谷真实的情绪。
+
+      我们的聊天回顾了今年一直在新闻头条的xAI的内部情况（包括最近lay off多模态团队），复盘了2026年大模型的多个跳变时刻，讨论了大家都很关注的RSI、Continual Learning和Personal
+      Agent，涉及硅谷的创业地图和一手的创业者体感。
+
+      由于驿康过去10年的研究方向都围绕模型架构，之前在xAI和IBM都是参与到预训练，他也分享了很多预训练的关键路径。
+
+      接下来，就是我对沈驿康的访谈。
+
+      OUTLINE:
+
+      00:02:00 震荡：黄仁勋剧变后的局中挣扎，最近两周硅谷的氛围挺悲观的（现在，黄仁勋重返英伟达）
+
+      沈驿康之前在xAI和IBM都是参与到预训练，研究工作集中在模型架构
+
+      我预感这种动荡可能在今年底到明年出现，会持续一年甚至两年的时间
+
+      AI技术进步依旧很大，它对于更大范围的实际价值，现在是loading的符号
+
+      到年底不是一个硅谷融资市场很好的时候，甚至最近出现了一些奇怪的现象，飞机停飞、邮箱停服，都带来了影响
+
+      00:20:24 xAI：为什么xAI资源非常雄厚、人才密度也非常高，但模型至今没有跻身T0？
+
+      xAI提供了一个案例：如果战略不清晰，哪怕资源足够雄厚、人才密度足够高，也很难赢
+
+      大模型的"用户反馈"、"数据飞轮"被低估了，它很重要，只是链路比过去长很多
+
+      我们过去说马斯克是硅谷最好的产品经理，但xAI内部缺少一个有效的产品机制
+
+      解读最近xAI解散多模态团队：多模态生成不重要，多模态理解补全智能
+
+      对比解读最近OpenAI解散robotics团队
+
+      00:50:45 2026，全球大模型有哪些跳跃式进展？
+
+      OpenAI Astra操控机器人的起因、泛化与连锁反应
+
+      大模型解决数学和解决机器人问题，不是一种方式，更多是暴力使用智力资源
+
+      语言与多模态：语言提供智能，多模态提供一种交互方式和语言无法描述的对世界的理解
+
+      硅谷模型过去一年：谁在进步？谁在原地？谁在落后？——OpenAI、Anthropic都有主战场，Meta现在有了主战场，Google还没有主战场
+
+      我们低估了模型的成本、模型的真实应用场景，可能高估了frontier lab对未来世界的主导性
+
+      01:22:03 RSI、持续学习与Personal Agent
+
+      RSI（递归自我改进）的定义：让这一代模型参与训练下一代
+
+      实现RSI的标志：既能在既定方向上线性提升，又能提出过去没有的新能力、新问题或新的实现方法
+
+      Infra最易起步，吞吐、精度和延迟相对容易衡量；预训练可以先在小模型做快速实验，再验证能否外推；后训练同时面对多个目标、评价集和副作用，更难用单一指标驱动
+
+      Frontier lab做的RSI vs 创业公司做的RSI
+
+      如果有一家公司100%率先实现RSI，会发生什么？
+
+      Continual Learning（持续学习）、Personal Agent与部署方式
+
+      我期待的未来是去中心化的：以大型机与个人电脑、门户网站与分布式服务作类比
+
+      以任务为中心的Agent vs 以人为中心的Agent
+
+      02:15:03 模型竞争更像芯片竞争，模型研发像芯片生产厂商不断迭代制成的过程
+
+      上一代帮助积累资金、用户反馈、数据与工程经验，支撑下一代；某一代落后会削弱继续投资和迭代的能力，RSI会进一步缩短间隔
+
+      张仲谋说，生产芯片像跑步机上的比赛，一旦跌下来就再也上不去了，而且跑步机还在不断加速
+
+      RSI会是淘汰更多人的关口
+
+      芯片的"良品率"对应真实任务里的成功率、稳定性、延迟和成本
+
+      02:21:53 预训练是有critical path（关键路径）的
+
+      数据为什么难？好数据有时无法描述——人眼看来质量不高的web
+      data对模型知识贡献无法取代，纯拿Wikipedia式高质量数据当蓝本，模型会在benchmark看不到的领域"偏科"；数据配比更无现成文献，有的5%就饱和、有的要持续加量，这些知识只存在于一代代模型迭代的经验里
+
+      协作的乘积关系：预训练效果是各部分质量的乘积，不是加和——预训练出recipe、inference定稿、post-training提要求，模型的最终设计是自助餐式的多方博弈
+
+      数值稳定是暗礁：RL时rollout与训练的kernel不一致，同样的输入算出不同结果，模型越大误差连乘放大越严重；infrastructure做量化以不引入系统性误差为底线，效率收益换来收敛变慢等于白做
+
+      Scaling团队的使命只有一次机会：资源只够三个月训一版最大的模型，要用大量小实验预测超参、性能和架构取舍
+
+      白盒化了吗？对"每个神经元在干嘛"进展有限，但对"训练过程内部动态"的掌控已强很多——以前看到loss spike只能说"一般是数据问题"，现在有数学工具把数据瑕疵控制在可控范围
+
+      新团队配方：几千张卡保底＋一年不要求产出＋十个人左右核心团队；scaling一两个人就够（极稀缺），架构保守反而更容易成功——传统Transformer配好数据就能接近frontier，新架构收益有限，且不能跳代积累
+
+      02:53:29 蒸馏的短期收益与长期投入
+
+      短时间内快速提升的办法（没资源训大模型、反过来用大模型产出高质量数据喂小模型）
+
+      代价是失去迭代底层技术的动力——更好的post-training、更好的RL、稳定大规模训练的底层stack都不再需要自己研发，长期只能follow，前沿团队收紧蒸馏时距离就会被拉开
+
+      "先蒸馏再回头补底层原理"，补原理的路不会变短，没有储备就永远没有储备
+
+      02:55:46 AI原生组织和硅谷创业地图
+
+      硅谷创业生态这一年：没有去年热闹，资源向头部集中，agent创业变少，新主题减少
+
+      收敛到 RSI、AI for Science等几个大主题上，垂直模型公司（金融、医疗）最近少了很多
+
+      "中国的模型公司养活了很多北美公司"
+
+      LINKS：
+
+      我们的播客在小宇宙、Apple Podcast、Spotify等全音频平台播出；
+
+      我们的视频播客在小宇宙、Bilibili、小红书、视频号、抖音等全视频平台播出；
+
+      语言即世界工作室公众号：语言即世界language is world。
+
+      DISCLAIMER: 本内容不作为投资建议。
+
+      CONTACT: xiaojunzhang@lisw.ai
+
+      Jump into the new world-and explore with us!😉
+    status: failed
+    priority: 1
+    transcript_provider: mimo
+    transcript_submitted_at: 2026-12-19T07:32:44.427Z
+    transcript_job_id: d8b0b29a-5469-4ec7-8ffc-75509e04d7ec_2rzh2yg7q3cnk1y8e8_6956a23670024f76a26538f436b802ce,c671ef1f-5c87-4a26-8fa9-cb72f7388f27_2twb90g7q3g3ppqcqo_dabc838c39234cd0886ea2ea6a810553,3c064afc-02e8-4f2d-9f94-1a9d575d28aa_2twat5g7q3jrzvhxq8_4ceb2ca7c9124953882032c9e582f15c,d02324e8-446e-454a-9b6c-bcf73e3222c8_2twqnqg7q3mscvp79c_8fc9b324b74647078b8bae35fd49cc2b,38808c4f-0415-4825-96a7-c93ecfe245ea_2rzgw7g7q3qqxsg5j4_73c7b505034e4abb9f2194519f5d8a85,79e282ca-c3f1-45b3-a309-2fd50318e793_2twt9wg7q3va5oj2m8_40c93364d2c849aa85f97e69c9b77cf4,1453e865-7c93-487f-a718-bd7e5228a0ac_2twc9ig7q3ytzxzx8g_aa193c084e3341f3a799dbe5a3808977,0f0c57e0-43e9-4b92-b5eb-7b9e9d4a90f1_2twbnag7q43of5cwe8_ca07545aacf44192951ac1a1599f4d7b,121da360-f0b8-4393-855c-9f2743689902_2u526zg7q46xlnk1kw_cd05a2a5abff459baeb82ca92e6379b8,11b89e0d-667a-4d9e-9526-6cb31b0423b0_2twgepg7q4an9vnlkw_4a99a964d16f4862bbcdb2fa441c20b7,7caf49ce-96c2-4792-a6cb-81ac4443391b_2rzk16g7q4ds0r2800_57791a66394f4f8d98aa8e2620e597e0,d57d4f0e-ee40-401a-911d-d0eca3de5b77_2rzh2yg7q4erulrkzk_0990cb3989f54b2c8d50e5325b651f10,84a93035-4f5a-4c73-b209-40f973821360_2sn0cjg7q4i2kygem8_4a2918aacac44d4b899365f04b597aff,a34d378e-7679-4602-b892-2ca34b42f341_2twqnqg7q4ip8zfp4w_eb843456bb494fadb7f27106b3822539
+    transcript_completed_at: 2026-12-19T07:47:20.457Z
