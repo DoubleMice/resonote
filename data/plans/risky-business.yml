@@ -1,11 +1,11 @@
 source: risky-business
-refreshed_at: 2026-12-19T05:51:50.162Z
+refreshed_at: 2026-12-19T18:06:47.104Z
 min_duration: 900
 min_date: "20260101"
 total_candidates: 49
 done: 5
-pending: 0
-needs_transcript: 41
+pending: 8
+needs_transcript: 33
 transcribing: 0
 transcribe_failed: 0
 downloaded: 0
@@ -74,8 +74,8 @@ episodes:
     status: failed
     priority: 1
     transcript_provider: mimo
-    transcript_submitted_at: 2026-12-19T06:28:08.154Z
     transcript_job_id: e21bf109-f02b-4c48-80ab-60e6c6e17c19_2sn1r6g7pxjf800vls_c226da071f8e4974a8ec8b1c1ad8e647,a270e690-42a8-476a-befd-4fc181485ca7_2u54ocg7pxnqref7y8_6606e55bf1254260ac1e5f188d091fb3,d3de5893-2f21-411d-b659-692df616be8b_2rzkz5g7pxs6ifzfgg_65fa0621ce604b518910830a960be327,53940e72-1f33-4f2f-a052-871600771313_2u54ocg7pxyeucv56o_f48eb0f92ef645f19e19701e1d2a20f7,241e29cd-b539-4dad-993d-8e72eec54125_2sn1mvg7py2rqjypds_70bca50b0a6247cfa1617e231dc23aec
+    transcript_submitted_at: 2026-12-19T06:28:08.154Z
     transcript_completed_at: 2026-12-19T06:34:42.716Z
   - id: risky-business-RB863
     guid: https://risky.biz/RB863/
@@ -105,8 +105,8 @@ episodes:
     status: failed
     priority: 1
     transcript_provider: mimo
-    transcript_submitted_at: 2026-12-19T07:10:47.382Z
     transcript_job_id: 0eb0f8eb-26a1-46be-9b65-982ec705f690_2twlctg7q1ceg7py4g_5563bb6cbda94af79de76768ee22f47e,504125fe-84b8-4980-8814-349d66b584cc_2u532dg7q1gzvvev40_ac8a9ed037844540a1c674629b0f20de,314da98a-0b99-44b1-bca9-2e2292d5d835_2u54t6g7q1l0mmfmyo_2a0d875022394f2588a74d83533a00c0,f9d05141-21b9-490b-86da-c80e7c3311ba_2twg7pg7q1p9w68hds_098dc0448be94d949b2250e45fbbb8c1,5e73e993-d13f-4feb-80eb-eb5a8eef6fb7_2u532dg7q1u9stji80_24d3027333f147abbee8c9a01d9115a9
+    transcript_submitted_at: 2026-12-19T07:10:47.382Z
     transcript_completed_at: 2026-12-19T07:17:05.462Z
   - id: risky-business-RB862
     guid: https://risky.biz/RB862/
@@ -138,8 +138,8 @@ episodes:
     status: failed
     priority: 1
     transcript_provider: mimo
-    transcript_submitted_at: 2026-12-19T07:47:21.040Z
     transcript_job_id: 3ffd08d4-37eb-472c-b485-9d8e38127e90_2smzo0g7q4lv560gzk_2e8f8f885e7540c7849a53ccf4329757,9735be84-468c-43fe-9665-e189080aa178_2tvup9g7q4po12zym8_c8a41e581f9a460288ecc685a6b8288e,9d531866-c97c-41a0-b0e7-0035491588cb_2tvli5g7q4ungnrpc0_9e09f635f601475fb66e1f2edb159aac,a0c3dc79-8baa-4269-ba1e-d5df060f16c4_2u54bcg7q4xns2am0w_3cec873bb59b42e9b5f7721476351db6,f41d247b-63dc-4451-9b17-cb74e7391201_2u54ocg7q51csdjy0w_d8705e0e992c44dfb82318f716c104e3
+    transcript_submitted_at: 2026-12-19T07:47:21.040Z
     transcript_completed_at: 2026-12-19T07:53:17.523Z
   - id: risky-business-RB861
     guid: https://risky.biz/RB861/
@@ -169,8 +169,12 @@ episodes:
 
 
       This episode is also available on YouTube
-    status: needs_transcript
+    status: pending
     priority: 1
+    transcript_provider: mimo
+    transcript_submitted_at: 2026-12-19T18:25:18.570Z
+    transcript_job_id: e139cd56-b6fd-4c41-adc0-69bbb8727986_2twhx5g7rpie9gsc1s_94a87c353e264feeb3c8180740274507,84b151df-64aa-4d45-9aef-59ae986d50f4_2smzo0g7rpngrfgvsw_50edfc7c22c1482981067e7324714cc7,be62c621-218a-4f52-8ede-8fa8e72ecc42_2tvli5g7rprszi06ps_bbfed428f8f8425aaa0bbca22b57f918,21055810-c179-45be-bb43-8d5b267761fa_2rzh48g7rpvlexfxfk_5fda2177560c4f768576594986ae1727
+    transcript_completed_at: 2026-12-19T18:29:56.180Z
   - id: SOAPBOX113
     guid: https://risky.biz/SOAPBOX113/
     title: "Soap Box: Do AI agents need their own identities?"
@@ -226,8 +230,12 @@ episodes:
 
 
       This episode is also available on YouTube
-    status: needs_transcript
+    status: pending
     priority: 1
+    transcript_provider: mimo
+    transcript_submitted_at: 2026-12-19T18:36:22.299Z
+    transcript_job_id: d73f3354-280a-4ba1-86f3-76fdacab96b6_2twb90g7rqhyuznzsw_9d1c42efe06842dba16511f89a2c2827,a4afa363-cdc1-46a7-8510-34f4bd49d3ff_2sn1tgg7rqm8hkj3eo_ea6172e6a3e94a60af5830dd66951646,3a4baecd-58f8-4036-bc2f-e8bfcd0435fa_2u532dg7rqr92f9yww_21411ed530494b1bbc661eeb94f2693f,82d2615e-177d-40dc-b720-53f1331f5a4b_2twmszg7rqvm7qh69s_f0c36d63350649508e0985b872428183,c004eb71-63ba-431d-91b5-70d8bb9218e7_2sn1r6g7rr0tzra58g_99542189077d40308b3cfc4a0cb519b3
+    transcript_completed_at: 2026-12-19T18:42:43.311Z
   - id: risky-business-RB859
     guid: https://risky.biz/RB859/
     title: "Risky Business #859 -- ARTEX damage approaches crisis levels"
@@ -255,8 +263,12 @@ episodes:
 
 
       This episode is also available on YouTube
-    status: needs_transcript
+    status: pending
     priority: 1
+    transcript_provider: mimo
+    transcript_submitted_at: 2026-12-19T18:59:15.965Z
+    transcript_job_id: 7f35c570-d012-49cc-9e23-c611cafd0d40_2tvli5g7rsjjyzj5z4_7615caf270c840b18ad1f5f4f7a578eb,f33e72c7-0324-4ed2-95c9-7a22c4161503_2sn20jg7rso71d3uv4_fe32a81029414a97b339e33161a7e411,a22a0868-9925-4be6-b4d0-b49a2540ce07_2twfkjg7rspde6kdmo_54232cf2bb4b415d91a8c93a56341b42,7a48cf66-e389-4093-91e8-cfd35e64807d_2twhx5g7rsu76zc1z4_0655bbce3eb741039288feafaf526b84,27916137-cbeb-4bca-b871-67a2fa3a0a6c_2u54ocg7rsywyo8c8w_2b627fd429fd48d2ac678de2a5b13340
+    transcript_completed_at: 2026-12-19T19:05:13.907Z
   - id: SOAPBOX112
     guid: https://risky.biz/SOAPBOX112/
     title: "Soap Box: Security must be more browser-centric"
@@ -315,8 +327,12 @@ episodes:
 
 
       This episode is also available on YouTube
-    status: needs_transcript
+    status: pending
     priority: 1
+    transcript_provider: mimo
+    transcript_submitted_at: 2026-12-19T19:05:14.332Z
+    transcript_job_id: e7632302-928a-4af3-a709-58ce481b28c5_2u54bcg7rt2q7nhd6o_2986f88aba6943fea570e8c52c6f5429,70b0a5e7-cd01-46d0-b688-ca4449168257_2twospg7rt6xjaydq8_52912388e81b4f2ba1e88a3abd301a11,580e2b40-0194-4d63-ac8b-be92feb401e8_2u532dg7rtc7vk4kcg_064bff33d0044fe986d241c1da012abc,7fbf9155-bc2b-4fca-aba2-84964d2a9447_2twegrg7rtg21wu39c_97f07d8abfcf40acab47361581591b4d,9dd01c2b-9dfb-4f2c-ae7d-a695049c6b2d_2tvoazg7rtlvim50jk_90a7615795794b7da02fdaade1e669ba
+    transcript_completed_at: 2026-12-19T19:11:34.102Z
   - id: SNAKEOILERS24PT2
     guid: https://risky.biz/SNAKEOILERS24PT2/
     title: "Snake Oilers: Minimal.dev, Request Rocket and TRM Labs"
@@ -376,8 +392,12 @@ episodes:
 
 
       This episode is also available on YouTube
-    status: needs_transcript
+    status: pending
     priority: 1
+    transcript_provider: mimo
+    transcript_submitted_at: 2026-12-19T19:11:34.477Z
+    transcript_job_id: 2511d57c-fce2-4be7-953c-6b47ab533639_2twg7pg7rtn3046k8w_e5031b1a234b4c698a9f73c80fa3c543,709e2a1e-691b-4f7b-8e8e-c8e7dcd4ae9f_2twrdng7rtrmzxrrb4_6cd0e820981e438db948a13bfb79a299,2e29b000-4a3f-4734-ac5c-2d71448ee3f3_2smzo0g7rtw2h4l0xs_50e17e26e0394f6890fec9532cc362d7,0ff4eaae-408c-4b0f-b48b-d3e86c21a215_2tvoazg7ru2jyyy3gg_b0ecfba3a7b24f30929f358d5cb01264,fbc453cf-44d3-4f23-aef1-8167893f6077_2u52azg7ru6mf2euio_4ca5ba9780e04d92b2bccc0f5d6f4cec
+    transcript_completed_at: 2026-12-19T19:18:20.901Z
   - id: risky-business-RB856
     guid: https://risky.biz/RB856/
     title: "Risky Business #856 -- 8-bit encryption, PHP megabugs and more"
@@ -405,8 +425,12 @@ episodes:
 
 
       This episode is also available on YouTube
-    status: needs_transcript
+    status: pending
     priority: 1
+    transcript_provider: mimo
+    transcript_submitted_at: 2026-12-19T19:18:21.296Z
+    transcript_job_id: 5b086f7a-0608-4f0a-817e-ee72a3f315f8_2twlctg7ru8tnunaps_74b21d03d73c4f388c60b77c024550fa,6ded342b-4ef4-4aaf-bf81-7d851a146e2f_2rzk16g7rudldscq9s_7b6a1bd983604552b3a8d2c313cc2162,5c69e00f-76f7-485b-9435-aa56a1a6ef75_2u532dg7ruii490e0w_6f8c4e1c1bbe4a48b65c3f5c871969d4,229ae08b-eacc-4895-9c53-ed4cd757d3f9_2twat5g7runrn9bncw_09eddaeffbda40c780d2fac9baebb619,424eca96-6a3d-4bf3-982f-7855374da531_2twdp7g7rurcprzwu8_7a013a4f92474aab8b3d514a30354561
+    transcript_completed_at: 2026-12-19T19:24:45.191Z
   - id: risky-business-RB855
     guid: https://risky.biz/RB855/
     title: "Risky Business #855 -- ShinyHunters done sowing, enters reaping phase"
@@ -434,8 +458,12 @@ episodes:
 
 
       This episode is also available on YouTube
-    status: needs_transcript
+    status: pending
     priority: 1
+    transcript_provider: mimo
+    transcript_submitted_at: 2026-12-19T19:24:45.577Z
+    transcript_job_id: b932762d-5b36-4451-8de8-272cf17b94f7_2rzgw7g7rutf744h6o_5cb641fa376e4e9880c7b63c278738cc,fa4cbddf-f479-449c-acbf-f955454e35b8_2u54bcg7ruyoh2oa9s_92edb9edcea2437a8926d92de08c309e,e6a142d9-3423-4dfc-942f-d697d366eb21_2twdp7g7rv3moz7sow_d9774e2f5e26410cb806364778c83cc3,238f62f2-0fb3-4978-818d-11d64afcd178_2twhx5g7rv8rny988w_fa3289f3ca8c44f3a5bb37d98bcb63fb,28cfbb8b-34b5-4541-8fa3-d79a019eb775_2sn1r6g7rvdmjfo64g_31855b201c0844e0bc01adf850ff5752
+    transcript_completed_at: 2026-12-19T19:31:45.869Z
   - id: SOAPBOX111
     guid: https://risky.biz/SOAPBOX111/
     title: "Soap Box: HD Moore talks OT security, frontier fearmongering and more"
@@ -492,8 +520,12 @@ episodes:
 
 
       This episode is also available on YouTube
-    status: needs_transcript
+    status: pending
     priority: 1
+    transcript_provider: mimo
+    transcript_submitted_at: 2026-12-19T19:31:46.277Z
+    transcript_job_id: bed4b4ea-9762-4dc8-9b5a-43cadafa4a05_2sn1yig7rvfukp1slc_b096abc9a3574f61a190f66e21c00e51,1cee8abb-9954-47a5-8f99-d01503f93b31_2sn21eg7rvk7jpv1ts_0ae5ae0d4b06416eb1292b4c716cdafc,0a31fff5-b52e-4159-80ae-a3547bd7d8b6_2sn1r6g7rvpgyao1kw_31961f643d68401f9c9defc6b241b521,2b99169f-c72a-42af-b785-be4f01cbd9b7_2twruzg7rvus981log_59b396935c6e493c87f7fb4094422b33
+    transcript_completed_at: 2026-12-19T19:37:31.109Z
   - id: risky-business-RB853
     guid: https://risky.biz/RB853/
     title: "Risky Business #853 -- We&apos;re all gonna die, apparently"

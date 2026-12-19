@@ -1,11 +1,11 @@
 source: taixian-zhihuo
-refreshed_at: 2026-12-19T05:51:50.214Z
+refreshed_at: 2026-12-19T18:06:47.150Z
 min_duration: 1800
 min_date: "20260101"
 total_candidates: 6
 done: 0
-pending: 0
-needs_transcript: 3
+pending: 3
+needs_transcript: 0
 transcribing: 0
 transcribe_failed: 0
 downloaded: 0
@@ -102,8 +102,8 @@ episodes:
     status: failed
     priority: 1
     transcript_provider: mimo
-    transcript_submitted_at: 2026-12-19T05:51:51.509Z
     transcript_job_id: e92eef27-9522-44de-b81a-37bdc4336386_2twhx5g7pubelhoq9s_e5a5f6cba4464b018ce2a9909c840c8e,5d5ced52-fab4-4aef-9b52-d7b1aa2b3f4b_2twdp7g7pufu0lo7b4_e9ddbe6d16de40899bb2ad524f1681b0,74e55009-9b94-46e1-be5e-416e2fbab12c_2twat5g7pujqs94feo_c119a6ff041743da9d7c401162a0c006,38694e4a-6a43-494a-89ae-b429a5da0db8_2twb90g7pun8uct1c0_457a6ecd5d4b4721bcdd51b70937dde3,e8c1c2bd-66a9-4ef5-b346-2665a5125d45_2twqnqg7puro6ercw0_9d7517bbd8004862847421f7f99b2245,443cc52b-f9d1-4207-ba53-5cab6bf7c760_2rzkz5g7puwp672gow_5f46cae9daf44c1ab96e3ee9c31cf4fd,46502827-69a1-4574-a672-be12e7e13861_2u54bcg7pv0c25sglc_488ae1eaf28c4463a1d613a62a8172bf
+    transcript_submitted_at: 2026-12-19T05:51:51.509Z
     transcript_completed_at: 2026-12-19T06:00:17.044Z
   - id: 6b13c7948b841ef58e559989
     guid: 6b13c7948b841ef58e559989
@@ -192,8 +192,8 @@ episodes:
     status: failed
     priority: 1
     transcript_provider: mimo
-    transcript_submitted_at: 2026-12-19T06:34:43.270Z
     transcript_job_id: 3e500982-c741-40d0-b9cf-e0d837bec2b8_2twat5g7py4yt0yayo_73fb1a2390fd4e86b26898c6148934e0,73781e58-dbc6-4504-b6c6-926ae5c960f7_2sn1r6g7pya53mxiww_47fd587e751a4ed592a663642069389a,9d3b208e-ae07-4f80-b481-e91dedb72ee1_2sn0cjg7pye88tmo00_dc1ad811d39c43578c74e858ead9edf9,bdb9964f-18a1-46d0-865b-77472db0e30b_2rzk16g7pyiygmgnb4_af5ebd9bb97a4f83930f5b6da6d38d55,8dc8a2e6-b55a-4014-8ea5-26298a701c2c_2tvup9g7pypizz3fgg_0b0bdd9978ce4982aa56d26e390a4d6e,b163f144-95e2-46ad-96ff-2bd1685d63e5_2sn21eg7pyvb34voxs_5e9b482f4a3f4f1ebac4bc40ac0aa98f
+    transcript_submitted_at: 2026-12-19T06:34:43.270Z
     transcript_completed_at: 2026-12-19T06:45:07.766Z
   - id: 6afe7ee1a4a79edf137b90ca
     guid: 6afe7ee1a4a79edf137b90ca
@@ -275,8 +275,8 @@ episodes:
     status: failed
     priority: 1
     transcript_provider: mimo
-    transcript_submitted_at: 2026-12-19T07:17:06.122Z
     transcript_job_id: f42ad14d-05dd-4385-9ccc-72d27d4784ef_2twhx5g7q1wvdbjxmo_df371320944142289d7501a40178552f,19fa6f22-2794-4147-9885-14a52c109c9f_2tvup9g7q230u80cn4_b03e6fc230984ca3ab93fdbcd20492e8,e1b2aa18-de1f-4f78-a2bc-03dad0ae2910_2u54ocg7q26zyeuygw_316611ebae754c2bba55eea222ed09a4,bc879824-f8e6-4845-9cbe-494c558e4204_2sn20jg7q2adq8s3cw_63f1c722e0a14bc6aec1be153349ab1b,fbf306c2-d263-4390-be8b-8d75830cb4c3_2tvup9g7q2ei4a83y8_880ae4353de243e7a7184724f69de61e
+    transcript_submitted_at: 2026-12-19T07:17:06.122Z
     transcript_completed_at: 2026-12-19T07:23:46.294Z
   - id: 6ae73de5c96c8942ec1597ae
     guid: 6ae73de5c96c8942ec1597ae
@@ -342,8 +342,12 @@ episodes:
           美国缺工人、缺电、缺数据中心，资本开支需求旺盛；但每年上万亿美元开支对应未来折旧和几万亿美元收入，市场会担心“地球上哪来这么多钱”。
       12. 产业链上游信号可看芯片租赁价、内存现货价等，但二级市场领先指标基本是“最后最后”
           专业机构会用无人机拍星际之门工地、热感应看机器是否运转；普通人看 A100 租赁价、内存现货价更可执行。不要指望在二级市场找到真正的领先指标。
-    status: needs_transcript
+    status: pending
     priority: 1
+    transcript_provider: mimo
+    transcript_submitted_at: 2026-12-19T18:06:48.103Z
+    transcript_job_id: 8c1a2175-c803-4aac-b8f9-7bba93211584_2twg7pg7rnv4i19s74_fb6bfa0a9fe24849915f6227d42a741a,dbc019a0-8819-4491-84ff-ae671545bb5c_2twhx5g7ro04dxjq4g_0bfd44e791f24925a202865f5a1e517d,dd4bba46-86f1-496a-8dde-acac07e2c92c_2u526zg7ro3h6ey48w_a50163d5f8c2492e9a5b6aa0a09c6d98,2bc12d3a-4e9c-4c75-a1cd-8dc3f6163805_2u54ocg7ro70sbdmv4_a68b1bf02ba84960bfd338ccb63132c3,9fef8402-d99e-49ce-89f2-2b700987cc9f_2u54bcg7robadq7k74_ed296ae6147f4bd6bf76b0c74efb67d2,ce621478-ae68-4b74-975f-5c64595e3510_2u54bcg7rofpssx4ao_350a52a07af74bd892324cf06d15acb2
+    transcript_completed_at: 2026-12-19T18:13:39.546Z
   - id: 6ae4609d97726cd4675a362d
     guid: 6ae4609d97726cd4675a362d
     title: Anthropic冲刺IPO：2万亿美元估值贵不贵？拆解Claude的增长、成本与竞争｜S10E34
@@ -445,8 +449,12 @@ episodes:
       期待你给我们写邮件，邮箱地址是：ting@sheng.fm
       [科技早知道]
       欢迎扫码添加声小音，在节目之外和我们保持联系。
-    status: needs_transcript
+    status: pending
     priority: 1
+    transcript_provider: mimo
+    transcript_submitted_at: 2026-12-19T18:29:56.580Z
+    transcript_job_id: 6896d409-c640-4887-b091-7321e284aaec_2twhx5g7rpxacx9wxs_dfb13767cb99411383492c3e129df342,61b8d388-71c4-4f96-b258-7fe5fcffdecd_2sn21eg7rq1lx4h5vk_ff1e18f948c54f0398a2ab68ec9d0057,7663fdd3-befc-43ed-b1a9-9219210b212b_2twdkgg7rq5ore78cg_95edd4b037f64176ab1847cc11d59706,3b089f75-a8e7-43a9-b358-6ddc21fa962e_2twhx5g7rqbqskok5c_b644cc942920441489f35379612b75ba,b910b794-42dc-44d3-aef0-ab2f1df5e845_2rzk16g7rqgjm31yio_d26da7b1809a4b9294d3e6a4dd50d52e
+    transcript_completed_at: 2026-12-19T18:36:21.909Z
   - id: 6adf4c2697726cd46758024c
     guid: 6adf4c2697726cd46758024c
     title: 57. AI硬件是下一轮共识？从具身拳皇到万能赛博工牌 - FoloToy / 魂伴科技
@@ -492,5 +500,9 @@ episodes:
       52:48AI手机的矛盾：广告系统 vs 用户时间；京东最危险，淘宝是逛
       01:00:22Labubu不应该开口说话；陪伴越做越像内容/IP公司
       01:07:04UGC/AIGC社区、机器人海关案例与出海：CES、AI Passport进美国
-    status: needs_transcript
+    status: pending
     priority: 1
+    transcript_provider: mimo
+    transcript_submitted_at: 2026-12-19T18:42:43.678Z
+    transcript_job_id: 9f2bc59d-feb7-48e4-a34c-b7e3fbc261e6_2rzjptg7rr2po7zs3k_07652edb80074c71b8a21e9f6368f461,3da29408-ab29-4dff-b476-d6f7058933d8_2sn1r6g7rr7f8e3ym8_452216879f89436e8bc8c3529f5dc9a6,c802bbf7-9e32-4dcb-9b3a-ddf7d595c935_2twruzg7rrdelmrrwg_7f753bcf9c9a435492a2ab63b6e8ec20,1a5090dc-4417-4d3e-a148-2a25da6b70f3_2sn20jg7rrxq9ov9xc_b9e19d60fb5d440cb8100fd53421b523,6ed6a2fb-ba29-437e-a65e-b891d0359731_2twlctg7rs34i0ydc0_8114a241efc94c6c8b112bd264c16c51,53665adb-6a1c-422b-9df2-34393df52e95_2u539cg7rs9frvzo5c_fad56eb5d09f4e168dcdab62092fb113,75ca2e7b-2f63-43d7-af5e-0b751be7bcb6_2tvli5g7rsh3jpfif4_688c1914a4ec48bf8ad5fb1a11903e83
+    transcript_completed_at: 2026-12-19T18:59:15.555Z

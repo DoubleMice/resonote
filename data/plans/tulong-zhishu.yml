@@ -1,11 +1,11 @@
 source: tulong-zhishu
-refreshed_at: 2026-12-19T05:51:50.211Z
+refreshed_at: 2026-12-19T18:06:47.146Z
 min_duration: 1800
 min_date: "20260101"
 total_candidates: 4
 done: 0
-pending: 0
-needs_transcript: 1
+pending: 1
+needs_transcript: 0
 transcribing: 0
 transcribe_failed: 0
 downloaded: 0
@@ -134,8 +134,8 @@ episodes:
     status: failed
     priority: 1
     transcript_provider: mimo
-    transcript_submitted_at: 2026-12-19T06:00:17.534Z
     transcript_job_id: a38416c6-587d-4a41-a15b-5e676518deda_2twlctg7pv1qfresqo_cf18ef1a223d4db7a3353a7a0a94f69c,30d30a93-9eca-4c26-8aa8-9a2c2c2700f9_2u54t6g7pv6gyxh8u8_cf7978bf77ac4654accd06ac4c0f2a28,e06c59fb-d9e6-4757-87c0-25185b260583_2twfkjg7pv9t8cho1s_619960c9c0f24df29e5c79d2e0d7b75e
+    transcript_submitted_at: 2026-12-19T06:00:17.534Z
     transcript_completed_at: 2026-12-19T06:03:11.884Z
   - id: 6ae81dffc96c8942ec15ea3c
     guid: 6ae81dffc96c8942ec15ea3c
@@ -191,8 +191,8 @@ episodes:
     status: failed
     priority: 1
     transcript_provider: mimo
-    transcript_submitted_at: 2026-12-19T06:45:08.315Z
     transcript_job_id: 305bb980-1244-4b17-91b6-e04d1486f7b6_2twknmg7pz22w114w0_9c9bb9ab177543f2a69ef9a2d504e607,a5b519b1-795c-4f3d-a0ce-2dd66ecfeb78_2sn1tgg7pz6z48xekg_061d36e5cea1452684d08ee137645f65,b962fb7c-39e8-4f4b-a3fb-25c394bc1f9b_2u54j5g7pzd7lbmx34_a5c42a42047d4feeb2f51b63ac1a6307,daaac4d7-54c0-418b-b869-be0011259b4d_2smzo0g7pzi8iwuolc_988483c9b4834fe6b63f47b6c0c86f8f
+    transcript_submitted_at: 2026-12-19T06:45:08.315Z
     transcript_completed_at: 2026-12-19T06:51:30.052Z
   - id: 6aa76141492687f6aad974bc
     guid: 6aa76141492687f6aad974bc
@@ -261,8 +261,8 @@ episodes:
     status: failed
     priority: 1
     transcript_provider: mimo
-    transcript_submitted_at: 2026-12-19T07:23:46.854Z
     transcript_job_id: 27feea15-af6f-4914-8d80-5117b39da61d_2twat5g7q2ilzmic5c_7632185c46e24e7aa239b2bc0f51024e,e8ced5aa-ba77-4fed-b8ae-c68ac77acc2a_2twospg7q2n1cvx0jk_a85a942df8424bddbc2c45b4be955035,f87f137a-1d25-4f18-9c29-7b901ad5e1b2_2u52azg7q2rdrr93b4_0c08f371418e421da7d3dfb10739c228,a86ec5ec-7578-46f0-889c-2ca825b07dbc_2u54j5g7q2w20fqfi8_90588f88858440e0a7ce475cb13e4402,2fe8c18f-b62c-4170-99c0-cf6899f9048b_2twc9ig7q30i1e6b5s_573dea6928a64cd1803d9b0c6a0b5779,9f42ed57-4aa0-46e9-9a9c-274b3806cf26_2sn20jg7q362bnnoqo_1a35a63ebbc14e3187d706ea3407245e
+    transcript_submitted_at: 2026-12-19T07:23:46.854Z
     transcript_completed_at: 2026-12-19T07:32:43.876Z
   - id: 6a9f87e3a0210c197dcf4704
     guid: 6a9f87e3a0210c197dcf4704
@@ -353,5 +353,9 @@ episodes:
       【不投AI不创业的人该关注什么信号？】
 
       01:29:56｜克服恐惧，AI比以往所有新事物都更容易接受
-    status: needs_transcript
+    status: pending
     priority: 1
+    transcript_provider: mimo
+    transcript_submitted_at: 2026-12-19T18:13:39.918Z
+    transcript_job_id: cfadc9e0-be08-42a3-8772-f679242b4fc7_2sn1yig7rohb2dibk0_47d830b0fea040aabb16bc85b044eea9,c6ebbd42-b9a8-493f-b67b-64bb23c98ebe_2twqnqg7ronayer9q8_844bc3fa3308446db71f9ac705150dd8,36400578-0bf3-4ce0-8f59-c8e02a838c61_2twknmg7rou6ki6ebk_b1ed55917b1e4f53aa5ee5b96aeb29ce,bce5afdd-7469-4fa3-aa82-e86f7bd58595_2twhx5g7royzt2w3k0_f2b7ccd45aad477d8c898030196f7878,6b9d935b-9415-4f98-b445-091b032a350c_2smzo0g7rp52x7ho8w_8f75d9237a67472a9aa37da8fb1f22a7,0261fe2e-442b-478d-b4e9-76a3878ee614_2twat5g7rpa6juqzgg_278078cad08f427fb7fa51e210032060,2021c979-a56e-44d1-a411-3eb4e7e66a1f_2u54ocg7rpghhwr0n4_f56dab7ce4b245d6932e0e12d97142fd
+    transcript_completed_at: 2026-12-19T18:25:18.162Z
