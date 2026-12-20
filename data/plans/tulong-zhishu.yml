@@ -1,5 +1,5 @@
 source: tulong-zhishu
-refreshed_at: 2026-12-19T18:06:47.146Z
+refreshed_at: 2026-12-20T03:03:17.017Z
 min_duration: 1800
 min_date: "20260101"
 total_candidates: 4
@@ -356,6 +356,6 @@ episodes:
     status: pending
     priority: 1
     transcript_provider: mimo
-    transcript_submitted_at: 2026-12-19T18:13:39.918Z
     transcript_job_id: cfadc9e0-be08-42a3-8772-f679242b4fc7_2sn1yig7rohb2dibk0_47d830b0fea040aabb16bc85b044eea9,c6ebbd42-b9a8-493f-b67b-64bb23c98ebe_2twqnqg7ronayer9q8_844bc3fa3308446db71f9ac705150dd8,36400578-0bf3-4ce0-8f59-c8e02a838c61_2twknmg7rou6ki6ebk_b1ed55917b1e4f53aa5ee5b96aeb29ce,bce5afdd-7469-4fa3-aa82-e86f7bd58595_2twhx5g7royzt2w3k0_f2b7ccd45aad477d8c898030196f7878,6b9d935b-9415-4f98-b445-091b032a350c_2smzo0g7rp52x7ho8w_8f75d9237a67472a9aa37da8fb1f22a7,0261fe2e-442b-478d-b4e9-76a3878ee614_2twat5g7rpa6juqzgg_278078cad08f427fb7fa51e210032060,2021c979-a56e-44d1-a411-3eb4e7e66a1f_2u54ocg7rpghhwr0n4_f56dab7ce4b245d6932e0e12d97142fd
+    transcript_submitted_at: 2026-12-19T18:13:39.918Z
     transcript_completed_at: 2026-12-19T18:25:18.162Z

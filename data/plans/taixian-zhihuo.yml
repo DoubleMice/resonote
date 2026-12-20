@@ -1,15 +1,56 @@
 source: taixian-zhihuo
-refreshed_at: 2026-12-19T18:06:47.150Z
+refreshed_at: 2026-12-20T03:03:17.027Z
 min_duration: 1800
 min_date: "20260101"
-total_candidates: 6
+total_candidates: 7
 done: 0
 pending: 3
-needs_transcript: 0
+needs_transcript: 1
 transcribing: 0
 transcribe_failed: 0
 downloaded: 0
 episodes:
+  - id: 6b24dc47b9db55f80b2a8ca9
+    guid: 6b24dc47b9db55f80b2a8ca9
+    title: 66. AI 四年，谁的工作没了?- 陈沁｜数据帝
+    duration: 5173
+    published: 2026-12-20T00:00:00.000Z
+    published_sort: "20261220"
+    first_seen_at: 2026-12-20T03:03:17.027Z
+    url: https://www.xiaoyuzhoufm.com/episode/6b24dc47b9db55f80b2a8ca9
+    audio_url: https://media.xyzcdn.net/67f40c212ac4d88190caa56a/niLZbdRg8mLSErtnbM7NfbZmV8K9.m4a
+    image: https://image.xyzcdn.net/FoqiqmwJuXYPSCqdOnlW4L0DyQg5.png
+    summary: |-
+      「AI既是你的福音，也是你的末日。」
+      「初级的岗位，更多的是由那些 senior 带着一群 AI 来完成，但是不需要一个新的年轻人加入。」
+      「AI 给你提供的是底线，是每个人都会达到的同一条水平线。真正能够让你和别人不一样的，依然是你自己的上下文。」
+      「对于技能来说，它的贬值速度会是前所未有的快。但是对于一个有所有权、有行政结构的东西来说，它的优势会比以前大很多。」
+      「人类大脑的溢价，在之前来说已经太高了。溢价越高，大模型用一个比较低的价格就可以把你大脑的事情做掉，你还没有办法去反抗。」
+      主持：Raymond - 科技投资人，苔藓之火主播
+      小红书 ｜B站 ｜抖音 ｜视频号｜Youtube | Substack | Linkedin｜即刻 ｜公众号：苔藓之火
+      嘉宾：陈沁 ｜ 知乎 数据帝 ｜ 公众号：城市数据团
+      陈沁老师毕业于复旦大学，曾任教于复旦大学经济学院，论文发表于 China Economic Review、《经济研究》、《中国人口科学》、《经济学季刊》、《金融研究》等期刊。陈沁现任脉搏深处首席经济学家，香港中文大学客座教授，上海科技大学客座教授，同时任粤港澳大湾区大数据研究院首席数据科学家。陈沁是知乎百万粉账号（数据帝）以及微信公众号「城市数据团」的运营者与写作者。陈沁多年参与国家相关政策研究，多篇专报获得主要领导批示。
+      2022 年秋天入学的那批学生，进校时最热门的志愿是计算机，今年要毕业了。
+      四年里，ChatGPT 从"能对话"走到"能干活"，而他们面对的是一个招聘名额在缩、起薪在降、面试题在变的市场。经济学家陈沁没有从"AI 会不会取代人"这类问题谈，而是把 1011 个职业一条条喂给模型，算出一件事：如果把 AI 放进这个岗位，这个人单位时间能多干多少活。多干得越多，越危险——同一个数字，既是福音，也是末日。
+      结论比想象中更冷，也比想象中更有出路。最先坍缩的不是最贵的岗位，而是最便宜的；断掉的不是阶梯的顶端，而是入口；而"因为 AI 裁员"这件事，在他掌握的招聘与就业数据里，几乎找不到明显的证据。
+      八十六分钟，从招聘名单讲到一人公司，从一个不会编程的人如何做出六十多万人使用的产品，讲到他给 12 岁儿子的一台 Mac。
+      时间轴
+      00:27 开场：GPT 四年，22 级毕业
+      02:25 什么叫 AI 暴露度
+      03:42 1 万以下的程序员在消失
+      05:26 阶梯断了：不再需要新人
+      06:24 职责双向渗透
+      13:26 这次不一样：AI 是大脑本身
+      16:57 顺手与不顺手
+      19:02 分界线是上下文
+      30:31 鲁滨逊与星期五
+      37:05 招聘流量塌了，存量没动
+      39:41 小公司裂变与杰文斯悖论
+      47:20 每年加一个九
+      52:37 Meta、微软、腾讯在动手
+      01:03:04 年轻人的两条路
+    status: needs_transcript
+    priority: 1
   - id: 6b2163dcee39310e2efeac6b
     guid: 6b2163dcee39310e2efeac6b
     title: 65. 大模型年终：差距，朝闻道，技能的复利，缺卡，开源窄门，养怪物? - 王铁震
@@ -345,8 +386,8 @@ episodes:
     status: pending
     priority: 1
     transcript_provider: mimo
-    transcript_submitted_at: 2026-12-19T18:06:48.103Z
     transcript_job_id: 8c1a2175-c803-4aac-b8f9-7bba93211584_2twg7pg7rnv4i19s74_fb6bfa0a9fe24849915f6227d42a741a,dbc019a0-8819-4491-84ff-ae671545bb5c_2twhx5g7ro04dxjq4g_0bfd44e791f24925a202865f5a1e517d,dd4bba46-86f1-496a-8dde-acac07e2c92c_2u526zg7ro3h6ey48w_a50163d5f8c2492e9a5b6aa0a09c6d98,2bc12d3a-4e9c-4c75-a1cd-8dc3f6163805_2u54ocg7ro70sbdmv4_a68b1bf02ba84960bfd338ccb63132c3,9fef8402-d99e-49ce-89f2-2b700987cc9f_2u54bcg7robadq7k74_ed296ae6147f4bd6bf76b0c74efb67d2,ce621478-ae68-4b74-975f-5c64595e3510_2u54bcg7rofpssx4ao_350a52a07af74bd892324cf06d15acb2
+    transcript_submitted_at: 2026-12-19T18:06:48.103Z
     transcript_completed_at: 2026-12-19T18:13:39.546Z
   - id: 6ae4609d97726cd4675a362d
     guid: 6ae4609d97726cd4675a362d
@@ -452,8 +493,8 @@ episodes:
     status: pending
     priority: 1
     transcript_provider: mimo
-    transcript_submitted_at: 2026-12-19T18:29:56.580Z
     transcript_job_id: 6896d409-c640-4887-b091-7321e284aaec_2twhx5g7rpxacx9wxs_dfb13767cb99411383492c3e129df342,61b8d388-71c4-4f96-b258-7fe5fcffdecd_2sn21eg7rq1lx4h5vk_ff1e18f948c54f0398a2ab68ec9d0057,7663fdd3-befc-43ed-b1a9-9219210b212b_2twdkgg7rq5ore78cg_95edd4b037f64176ab1847cc11d59706,3b089f75-a8e7-43a9-b358-6ddc21fa962e_2twhx5g7rqbqskok5c_b644cc942920441489f35379612b75ba,b910b794-42dc-44d3-aef0-ab2f1df5e845_2rzk16g7rqgjm31yio_d26da7b1809a4b9294d3e6a4dd50d52e
+    transcript_submitted_at: 2026-12-19T18:29:56.580Z
     transcript_completed_at: 2026-12-19T18:36:21.909Z
   - id: 6adf4c2697726cd46758024c
     guid: 6adf4c2697726cd46758024c
@@ -503,6 +544,6 @@ episodes:
     status: pending
     priority: 1
     transcript_provider: mimo
-    transcript_submitted_at: 2026-12-19T18:42:43.678Z
     transcript_job_id: 9f2bc59d-feb7-48e4-a34c-b7e3fbc261e6_2rzjptg7rr2po7zs3k_07652edb80074c71b8a21e9f6368f461,3da29408-ab29-4dff-b476-d6f7058933d8_2sn1r6g7rr7f8e3ym8_452216879f89436e8bc8c3529f5dc9a6,c802bbf7-9e32-4dcb-9b3a-ddf7d595c935_2twruzg7rrdelmrrwg_7f753bcf9c9a435492a2ab63b6e8ec20,1a5090dc-4417-4d3e-a148-2a25da6b70f3_2sn20jg7rrxq9ov9xc_b9e19d60fb5d440cb8100fd53421b523,6ed6a2fb-ba29-437e-a65e-b891d0359731_2twlctg7rs34i0ydc0_8114a241efc94c6c8b112bd264c16c51,53665adb-6a1c-422b-9df2-34393df52e95_2u539cg7rs9frvzo5c_fad56eb5d09f4e168dcdab62092fb113,75ca2e7b-2f63-43d7-af5e-0b751be7bcb6_2tvli5g7rsh3jpfif4_688c1914a4ec48bf8ad5fb1a11903e83
+    transcript_submitted_at: 2026-12-19T18:42:43.678Z
     transcript_completed_at: 2026-12-19T18:59:15.555Z
