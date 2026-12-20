@@ -1,11 +1,11 @@
 source: taixian-zhihuo
-refreshed_at: 2026-12-20T03:03:17.027Z
+refreshed_at: 2026-12-20T18:07:58.898Z
 min_duration: 1800
 min_date: "20260101"
 total_candidates: 7
 done: 0
 pending: 3
-needs_transcript: 1
+needs_transcript: 0
 transcribing: 0
 transcribe_failed: 0
 downloaded: 0
@@ -49,8 +49,12 @@ episodes:
       47:20 每年加一个九
       52:37 Meta、微软、腾讯在动手
       01:03:04 年轻人的两条路
-    status: needs_transcript
+    status: failed
     priority: 1
+    transcript_provider: mimo
+    transcript_submitted_at: 2026-12-20T18:08:00.334Z
+    transcript_job_id: 3cb6a600-6285-496e-94f1-522ff4d5bddb_2twknmg7v8g1fr8av4_c5ffbf23c6c446ab90a346ba3aef1eba,d100f5df-3085-4ee6-acf0-68b0b80a956e_2u526zg7v8kusmflds_dd712648ea454c4f9df32e7d94ac4944,b98dc993-4f12-4feb-b66d-f1fcdd4f362d_2twqnqg7v8opo4jk00_2a8cf5f9be1f412c8eeb793b50e4afdc,ac850f74-2e08-4dd1-a42d-6dabbdce67ec_2twdp7g7v8ubymsge8_3e5a2806075f420e9b574c2e67dff7e2,33e0a030-6e75-452f-8749-054395a247d8_2sn20jg7v8yyw06uio_4ebb90c2df09428ea1ac3cd7b13768a6,5bfcaff9-4601-42e1-b9ed-cf3b63f4b61f_2twgepg7v92tqixb0g_f9aa1d14f68b4b7a85511833224d0e8e
+    transcript_completed_at: 2026-12-20T18:16:31.787Z
   - id: 6b2163dcee39310e2efeac6b
     guid: 6b2163dcee39310e2efeac6b
     title: 65. 大模型年终：差距，朝闻道，技能的复利，缺卡，开源窄门，养怪物? - 王铁震
