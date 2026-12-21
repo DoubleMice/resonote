@@ -46406,3 +46406,1465 @@ jobs:
     submitted_at: 2026-12-20T19:17:08.882Z
     updated_at: 2026-12-20T19:21:58.972Z
     completed_at: 2026-12-20T19:21:58.972Z
+  - key: xiaojun:6b28e2f7f59d3cbe22727da9:20261221:https://media.xyzcdn.net/626b46ea9cbbf0451cf5a962/nqG32i15SaRPElCTRJ5TsYpX3hTI.m4a:mimo:2026-12-21T18:07:23.447Z:chunk:0
+    parent_key: xiaojun:6b28e2f7f59d3cbe22727da9:20261221:https://media.xyzcdn.net/626b46ea9cbbf0451cf5a962/nqG32i15SaRPElCTRJ5TsYpX3hTI.m4a
+    attempt_key: xiaojun:6b28e2f7f59d3cbe22727da9:20261221:https://media.xyzcdn.net/626b46ea9cbbf0451cf5a962/nqG32i15SaRPElCTRJ5TsYpX3hTI.m4a:mimo:2026-12-21T18:07:23.447Z
+    provider: mimo
+    id: 6b28e2f7f59d3cbe22727da9
+    source: xiaojun
+    title: 161. 对斯坦福丛乐的6小时访谈：AI4S、科学史、鱼竿的重要性、孤独与反直觉、基因的秘密和人类教育的未来
+    audio_url: https://media.xyzcdn.net/626b46ea9cbbf0451cf5a962/nqG32i15SaRPElCTRJ5TsYpX3hTI.m4a
+    task_id: 2a9eb1bc-a2e4-4e5a-8d36-16036329994c_2rzh2yg7yswfv4cjy8_1c2eacfb17034645a83a7e1363ed5b30
+    submission_mode: data_uri
+    chunk_index: 0
+    chunk_count: 25
+    status: succeeded
+    retries: 0
+    submitted_at: 2026-12-21T18:07:23.447Z
+    updated_at: 2026-12-21T18:09:46.271Z
+    completed_at: 2026-12-21T18:09:46.271Z
+  - key: xiaojun:6b28e2f7f59d3cbe22727da9:20261221:https://media.xyzcdn.net/626b46ea9cbbf0451cf5a962/nqG32i15SaRPElCTRJ5TsYpX3hTI.m4a:mimo:2026-12-21T18:07:23.447Z:chunk:1
+    parent_key: xiaojun:6b28e2f7f59d3cbe22727da9:20261221:https://media.xyzcdn.net/626b46ea9cbbf0451cf5a962/nqG32i15SaRPElCTRJ5TsYpX3hTI.m4a
+    attempt_key: xiaojun:6b28e2f7f59d3cbe22727da9:20261221:https://media.xyzcdn.net/626b46ea9cbbf0451cf5a962/nqG32i15SaRPElCTRJ5TsYpX3hTI.m4a:mimo:2026-12-21T18:07:23.447Z
+    provider: mimo
+    id: 6b28e2f7f59d3cbe22727da9
+    source: xiaojun
+    title: 161. 对斯坦福丛乐的6小时访谈：AI4S、科学史、鱼竿的重要性、孤独与反直觉、基因的秘密和人类教育的未来
+    audio_url: https://media.xyzcdn.net/626b46ea9cbbf0451cf5a962/nqG32i15SaRPElCTRJ5TsYpX3hTI.m4a
+    task_id: ed7d360f-1f96-4206-abaf-0a0162ff4cfd_2u52azg7yt0pjpm9s0_fd8f587213724d85974739c3b2411ace
+    submission_mode: data_uri
+    chunk_index: 1
+    chunk_count: 25
+    status: succeeded
+    retries: 0
+    submitted_at: 2026-12-21T18:07:23.447Z
+    updated_at: 2026-12-21T18:10:44.266Z
+    completed_at: 2026-12-21T18:10:44.266Z
+  - key: xiaojun:6b28e2f7f59d3cbe22727da9:20261221:https://media.xyzcdn.net/626b46ea9cbbf0451cf5a962/nqG32i15SaRPElCTRJ5TsYpX3hTI.m4a:mimo:2026-12-21T18:07:23.447Z:chunk:2
+    parent_key: xiaojun:6b28e2f7f59d3cbe22727da9:20261221:https://media.xyzcdn.net/626b46ea9cbbf0451cf5a962/nqG32i15SaRPElCTRJ5TsYpX3hTI.m4a
+    attempt_key: xiaojun:6b28e2f7f59d3cbe22727da9:20261221:https://media.xyzcdn.net/626b46ea9cbbf0451cf5a962/nqG32i15SaRPElCTRJ5TsYpX3hTI.m4a:mimo:2026-12-21T18:07:23.447Z
+    provider: mimo
+    id: 6b28e2f7f59d3cbe22727da9
+    source: xiaojun
+    title: 161. 对斯坦福丛乐的6小时访谈：AI4S、科学史、鱼竿的重要性、孤独与反直觉、基因的秘密和人类教育的未来
+    audio_url: https://media.xyzcdn.net/626b46ea9cbbf0451cf5a962/nqG32i15SaRPElCTRJ5TsYpX3hTI.m4a
+    task_id: 8edfb492-5bcd-489b-9e99-5679b8e5b3c9_2twb90g7yt3t9lfny8_0cba47712cd7406282fc8be03df71e52
+    submission_mode: data_uri
+    chunk_index: 2
+    chunk_count: 25
+    status: succeeded
+    retries: 0
+    submitted_at: 2026-12-21T18:07:23.447Z
+    updated_at: 2026-12-21T18:11:43.691Z
+    completed_at: 2026-12-21T18:11:43.691Z
+  - key: xiaojun:6b28e2f7f59d3cbe22727da9:20261221:https://media.xyzcdn.net/626b46ea9cbbf0451cf5a962/nqG32i15SaRPElCTRJ5TsYpX3hTI.m4a:mimo:2026-12-21T18:07:23.447Z:chunk:3
+    parent_key: xiaojun:6b28e2f7f59d3cbe22727da9:20261221:https://media.xyzcdn.net/626b46ea9cbbf0451cf5a962/nqG32i15SaRPElCTRJ5TsYpX3hTI.m4a
+    attempt_key: xiaojun:6b28e2f7f59d3cbe22727da9:20261221:https://media.xyzcdn.net/626b46ea9cbbf0451cf5a962/nqG32i15SaRPElCTRJ5TsYpX3hTI.m4a:mimo:2026-12-21T18:07:23.447Z
+    provider: mimo
+    id: 6b28e2f7f59d3cbe22727da9
+    source: xiaojun
+    title: 161. 对斯坦福丛乐的6小时访谈：AI4S、科学史、鱼竿的重要性、孤独与反直觉、基因的秘密和人类教育的未来
+    audio_url: https://media.xyzcdn.net/626b46ea9cbbf0451cf5a962/nqG32i15SaRPElCTRJ5TsYpX3hTI.m4a
+    task_id: 2a7c94a3-7521-4573-a836-079af2c41ce4_2sn1yig7yt6zrvb6dc_9427b050457349e69697e036b43c9836
+    submission_mode: data_uri
+    chunk_index: 3
+    chunk_count: 25
+    status: succeeded
+    retries: 0
+    submitted_at: 2026-12-21T18:07:23.447Z
+    updated_at: 2026-12-21T18:12:45.800Z
+    completed_at: 2026-12-21T18:12:45.800Z
+  - key: xiaojun:6b28e2f7f59d3cbe22727da9:20261221:https://media.xyzcdn.net/626b46ea9cbbf0451cf5a962/nqG32i15SaRPElCTRJ5TsYpX3hTI.m4a:mimo:2026-12-21T18:07:23.447Z:chunk:4
+    parent_key: xiaojun:6b28e2f7f59d3cbe22727da9:20261221:https://media.xyzcdn.net/626b46ea9cbbf0451cf5a962/nqG32i15SaRPElCTRJ5TsYpX3hTI.m4a
+    attempt_key: xiaojun:6b28e2f7f59d3cbe22727da9:20261221:https://media.xyzcdn.net/626b46ea9cbbf0451cf5a962/nqG32i15SaRPElCTRJ5TsYpX3hTI.m4a:mimo:2026-12-21T18:07:23.447Z
+    provider: mimo
+    id: 6b28e2f7f59d3cbe22727da9
+    source: xiaojun
+    title: 161. 对斯坦福丛乐的6小时访谈：AI4S、科学史、鱼竿的重要性、孤独与反直觉、基因的秘密和人类教育的未来
+    audio_url: https://media.xyzcdn.net/626b46ea9cbbf0451cf5a962/nqG32i15SaRPElCTRJ5TsYpX3hTI.m4a
+    task_id: a71029b4-a9e2-465e-bf12-0f14d03d7251_2sn1mvg7ytabips6bk_ef87990fe4d64bceb6e43794ae72ec1c
+    submission_mode: data_uri
+    chunk_index: 4
+    chunk_count: 25
+    status: succeeded
+    retries: 0
+    submitted_at: 2026-12-21T18:07:23.447Z
+    updated_at: 2026-12-21T18:14:17.819Z
+    completed_at: 2026-12-21T18:14:17.819Z
+  - key: xiaojun:6b28e2f7f59d3cbe22727da9:20261221:https://media.xyzcdn.net/626b46ea9cbbf0451cf5a962/nqG32i15SaRPElCTRJ5TsYpX3hTI.m4a:mimo:2026-12-21T18:07:23.447Z:chunk:5
+    parent_key: xiaojun:6b28e2f7f59d3cbe22727da9:20261221:https://media.xyzcdn.net/626b46ea9cbbf0451cf5a962/nqG32i15SaRPElCTRJ5TsYpX3hTI.m4a
+    attempt_key: xiaojun:6b28e2f7f59d3cbe22727da9:20261221:https://media.xyzcdn.net/626b46ea9cbbf0451cf5a962/nqG32i15SaRPElCTRJ5TsYpX3hTI.m4a:mimo:2026-12-21T18:07:23.447Z
+    provider: mimo
+    id: 6b28e2f7f59d3cbe22727da9
+    source: xiaojun
+    title: 161. 对斯坦福丛乐的6小时访谈：AI4S、科学史、鱼竿的重要性、孤独与反直觉、基因的秘密和人类教育的未来
+    audio_url: https://media.xyzcdn.net/626b46ea9cbbf0451cf5a962/nqG32i15SaRPElCTRJ5TsYpX3hTI.m4a
+    task_id: 3afc7c7c-6101-45fd-9919-7b1f7ff37b9f_2sn1yig7ytf8s16hog_f95bf64273564c9b975e19f86a051f7b
+    submission_mode: data_uri
+    chunk_index: 5
+    chunk_count: 25
+    status: succeeded
+    retries: 0
+    submitted_at: 2026-12-21T18:07:23.447Z
+    updated_at: 2026-12-21T18:15:27.905Z
+    completed_at: 2026-12-21T18:15:27.905Z
+  - key: xiaojun:6b28e2f7f59d3cbe22727da9:20261221:https://media.xyzcdn.net/626b46ea9cbbf0451cf5a962/nqG32i15SaRPElCTRJ5TsYpX3hTI.m4a:mimo:2026-12-21T18:07:23.447Z:chunk:6
+    parent_key: xiaojun:6b28e2f7f59d3cbe22727da9:20261221:https://media.xyzcdn.net/626b46ea9cbbf0451cf5a962/nqG32i15SaRPElCTRJ5TsYpX3hTI.m4a
+    attempt_key: xiaojun:6b28e2f7f59d3cbe22727da9:20261221:https://media.xyzcdn.net/626b46ea9cbbf0451cf5a962/nqG32i15SaRPElCTRJ5TsYpX3hTI.m4a:mimo:2026-12-21T18:07:23.447Z
+    provider: mimo
+    id: 6b28e2f7f59d3cbe22727da9
+    source: xiaojun
+    title: 161. 对斯坦福丛乐的6小时访谈：AI4S、科学史、鱼竿的重要性、孤独与反直觉、基因的秘密和人类教育的未来
+    audio_url: https://media.xyzcdn.net/626b46ea9cbbf0451cf5a962/nqG32i15SaRPElCTRJ5TsYpX3hTI.m4a
+    task_id: d98c4a86-f752-4062-a4b3-cf48c7272cdd_2u54ocg7ytizs24tfk_5487c9892ae444719aa8f9b46e279fed
+    submission_mode: data_uri
+    chunk_index: 6
+    chunk_count: 25
+    status: succeeded
+    retries: 0
+    submitted_at: 2026-12-21T18:07:23.447Z
+    updated_at: 2026-12-21T18:16:44.797Z
+    completed_at: 2026-12-21T18:16:44.797Z
+  - key: xiaojun:6b28e2f7f59d3cbe22727da9:20261221:https://media.xyzcdn.net/626b46ea9cbbf0451cf5a962/nqG32i15SaRPElCTRJ5TsYpX3hTI.m4a:mimo:2026-12-21T18:07:23.447Z:chunk:7
+    parent_key: xiaojun:6b28e2f7f59d3cbe22727da9:20261221:https://media.xyzcdn.net/626b46ea9cbbf0451cf5a962/nqG32i15SaRPElCTRJ5TsYpX3hTI.m4a
+    attempt_key: xiaojun:6b28e2f7f59d3cbe22727da9:20261221:https://media.xyzcdn.net/626b46ea9cbbf0451cf5a962/nqG32i15SaRPElCTRJ5TsYpX3hTI.m4a:mimo:2026-12-21T18:07:23.447Z
+    provider: mimo
+    id: 6b28e2f7f59d3cbe22727da9
+    source: xiaojun
+    title: 161. 对斯坦福丛乐的6小时访谈：AI4S、科学史、鱼竿的重要性、孤独与反直觉、基因的秘密和人类教育的未来
+    audio_url: https://media.xyzcdn.net/626b46ea9cbbf0451cf5a962/nqG32i15SaRPElCTRJ5TsYpX3hTI.m4a
+    task_id: a95fd4d5-5e9b-4dae-8673-cb819fcaeb8e_2rzk16g7ytn3yj8a2o_b01ee955e1c847f7a1bcb6670dbdd253
+    submission_mode: data_uri
+    chunk_index: 7
+    chunk_count: 25
+    status: succeeded
+    retries: 0
+    submitted_at: 2026-12-21T18:07:23.447Z
+    updated_at: 2026-12-21T18:18:22.218Z
+    completed_at: 2026-12-21T18:18:22.218Z
+  - key: xiaojun:6b28e2f7f59d3cbe22727da9:20261221:https://media.xyzcdn.net/626b46ea9cbbf0451cf5a962/nqG32i15SaRPElCTRJ5TsYpX3hTI.m4a:mimo:2026-12-21T18:07:23.447Z:chunk:8
+    parent_key: xiaojun:6b28e2f7f59d3cbe22727da9:20261221:https://media.xyzcdn.net/626b46ea9cbbf0451cf5a962/nqG32i15SaRPElCTRJ5TsYpX3hTI.m4a
+    attempt_key: xiaojun:6b28e2f7f59d3cbe22727da9:20261221:https://media.xyzcdn.net/626b46ea9cbbf0451cf5a962/nqG32i15SaRPElCTRJ5TsYpX3hTI.m4a:mimo:2026-12-21T18:07:23.447Z
+    provider: mimo
+    id: 6b28e2f7f59d3cbe22727da9
+    source: xiaojun
+    title: 161. 对斯坦福丛乐的6小时访谈：AI4S、科学史、鱼竿的重要性、孤独与反直觉、基因的秘密和人类教育的未来
+    audio_url: https://media.xyzcdn.net/626b46ea9cbbf0451cf5a962/nqG32i15SaRPElCTRJ5TsYpX3hTI.m4a
+    task_id: f4567005-327d-48cc-9836-580f05b9f68d_2twdp7g7ytsbpth0xs_654521c65a8041c6b32de484b0f09ecf
+    submission_mode: data_uri
+    chunk_index: 8
+    chunk_count: 25
+    status: succeeded
+    retries: 0
+    submitted_at: 2026-12-21T18:07:23.447Z
+    updated_at: 2026-12-21T18:20:10.605Z
+    completed_at: 2026-12-21T18:20:10.605Z
+  - key: xiaojun:6b28e2f7f59d3cbe22727da9:20261221:https://media.xyzcdn.net/626b46ea9cbbf0451cf5a962/nqG32i15SaRPElCTRJ5TsYpX3hTI.m4a:mimo:2026-12-21T18:07:23.447Z:chunk:9
+    parent_key: xiaojun:6b28e2f7f59d3cbe22727da9:20261221:https://media.xyzcdn.net/626b46ea9cbbf0451cf5a962/nqG32i15SaRPElCTRJ5TsYpX3hTI.m4a
+    attempt_key: xiaojun:6b28e2f7f59d3cbe22727da9:20261221:https://media.xyzcdn.net/626b46ea9cbbf0451cf5a962/nqG32i15SaRPElCTRJ5TsYpX3hTI.m4a:mimo:2026-12-21T18:07:23.447Z
+    provider: mimo
+    id: 6b28e2f7f59d3cbe22727da9
+    source: xiaojun
+    title: 161. 对斯坦福丛乐的6小时访谈：AI4S、科学史、鱼竿的重要性、孤独与反直觉、基因的秘密和人类教育的未来
+    audio_url: https://media.xyzcdn.net/626b46ea9cbbf0451cf5a962/nqG32i15SaRPElCTRJ5TsYpX3hTI.m4a
+    task_id: 6e110e98-6f09-498a-8ef1-491162a42fb1_2tvrmsg7yty4fykjy8_9529137fc0d54456a93ccacdb18eca13
+    submission_mode: data_uri
+    chunk_index: 9
+    chunk_count: 25
+    status: succeeded
+    retries: 0
+    submitted_at: 2026-12-21T18:07:23.447Z
+    updated_at: 2026-12-21T18:21:12.487Z
+    completed_at: 2026-12-21T18:21:12.487Z
+  - key: xiaojun:6b28e2f7f59d3cbe22727da9:20261221:https://media.xyzcdn.net/626b46ea9cbbf0451cf5a962/nqG32i15SaRPElCTRJ5TsYpX3hTI.m4a:mimo:2026-12-21T18:07:23.447Z:chunk:10
+    parent_key: xiaojun:6b28e2f7f59d3cbe22727da9:20261221:https://media.xyzcdn.net/626b46ea9cbbf0451cf5a962/nqG32i15SaRPElCTRJ5TsYpX3hTI.m4a
+    attempt_key: xiaojun:6b28e2f7f59d3cbe22727da9:20261221:https://media.xyzcdn.net/626b46ea9cbbf0451cf5a962/nqG32i15SaRPElCTRJ5TsYpX3hTI.m4a:mimo:2026-12-21T18:07:23.447Z
+    provider: mimo
+    id: 6b28e2f7f59d3cbe22727da9
+    source: xiaojun
+    title: 161. 对斯坦福丛乐的6小时访谈：AI4S、科学史、鱼竿的重要性、孤独与反直觉、基因的秘密和人类教育的未来
+    audio_url: https://media.xyzcdn.net/626b46ea9cbbf0451cf5a962/nqG32i15SaRPElCTRJ5TsYpX3hTI.m4a
+    task_id: 41eee25f-68fe-4677-beb7-db5c262ccc27_2rzjptg7yu1fpmsh6o_7a552e9c8e0441cdbfd6841a7a6bd1d2
+    submission_mode: data_uri
+    chunk_index: 10
+    chunk_count: 25
+    status: succeeded
+    retries: 0
+    submitted_at: 2026-12-21T18:07:23.447Z
+    updated_at: 2026-12-21T18:22:16.622Z
+    completed_at: 2026-12-21T18:22:16.622Z
+  - key: xiaojun:6b28e2f7f59d3cbe22727da9:20261221:https://media.xyzcdn.net/626b46ea9cbbf0451cf5a962/nqG32i15SaRPElCTRJ5TsYpX3hTI.m4a:mimo:2026-12-21T18:07:23.447Z:chunk:11
+    parent_key: xiaojun:6b28e2f7f59d3cbe22727da9:20261221:https://media.xyzcdn.net/626b46ea9cbbf0451cf5a962/nqG32i15SaRPElCTRJ5TsYpX3hTI.m4a
+    attempt_key: xiaojun:6b28e2f7f59d3cbe22727da9:20261221:https://media.xyzcdn.net/626b46ea9cbbf0451cf5a962/nqG32i15SaRPElCTRJ5TsYpX3hTI.m4a:mimo:2026-12-21T18:07:23.447Z
+    provider: mimo
+    id: 6b28e2f7f59d3cbe22727da9
+    source: xiaojun
+    title: 161. 对斯坦福丛乐的6小时访谈：AI4S、科学史、鱼竿的重要性、孤独与反直觉、基因的秘密和人类教育的未来
+    audio_url: https://media.xyzcdn.net/626b46ea9cbbf0451cf5a962/nqG32i15SaRPElCTRJ5TsYpX3hTI.m4a
+    task_id: 2b350e4d-4f0a-41f5-837d-2bf3b954071c_2u54ocg7yu4v8ja96o_0644abc6402b4bd7b1e67b4af1d57dc4
+    submission_mode: data_uri
+    chunk_index: 11
+    chunk_count: 25
+    status: succeeded
+    retries: 0
+    submitted_at: 2026-12-21T18:07:23.447Z
+    updated_at: 2026-12-21T18:24:08.455Z
+    completed_at: 2026-12-21T18:24:08.455Z
+  - key: xiaojun:6b28e2f7f59d3cbe22727da9:20261221:https://media.xyzcdn.net/626b46ea9cbbf0451cf5a962/nqG32i15SaRPElCTRJ5TsYpX3hTI.m4a:mimo:2026-12-21T18:07:23.447Z:chunk:12
+    parent_key: xiaojun:6b28e2f7f59d3cbe22727da9:20261221:https://media.xyzcdn.net/626b46ea9cbbf0451cf5a962/nqG32i15SaRPElCTRJ5TsYpX3hTI.m4a
+    attempt_key: xiaojun:6b28e2f7f59d3cbe22727da9:20261221:https://media.xyzcdn.net/626b46ea9cbbf0451cf5a962/nqG32i15SaRPElCTRJ5TsYpX3hTI.m4a:mimo:2026-12-21T18:07:23.447Z
+    provider: mimo
+    id: 6b28e2f7f59d3cbe22727da9
+    source: xiaojun
+    title: 161. 对斯坦福丛乐的6小时访谈：AI4S、科学史、鱼竿的重要性、孤独与反直觉、基因的秘密和人类教育的未来
+    audio_url: https://media.xyzcdn.net/626b46ea9cbbf0451cf5a962/nqG32i15SaRPElCTRJ5TsYpX3hTI.m4a
+    task_id: 6a8d7253-cdd1-44af-93da-a821ea393925_2sn1mvg7yuauqn47wg_5ee549cf1cf243ed8d42346864a5d0f7
+    submission_mode: data_uri
+    chunk_index: 12
+    chunk_count: 25
+    status: succeeded
+    retries: 0
+    submitted_at: 2026-12-21T18:07:23.447Z
+    updated_at: 2026-12-21T18:25:51.674Z
+    completed_at: 2026-12-21T18:25:51.674Z
+  - key: xiaojun:6b28e2f7f59d3cbe22727da9:20261221:https://media.xyzcdn.net/626b46ea9cbbf0451cf5a962/nqG32i15SaRPElCTRJ5TsYpX3hTI.m4a:mimo:2026-12-21T18:07:23.447Z:chunk:13
+    parent_key: xiaojun:6b28e2f7f59d3cbe22727da9:20261221:https://media.xyzcdn.net/626b46ea9cbbf0451cf5a962/nqG32i15SaRPElCTRJ5TsYpX3hTI.m4a
+    attempt_key: xiaojun:6b28e2f7f59d3cbe22727da9:20261221:https://media.xyzcdn.net/626b46ea9cbbf0451cf5a962/nqG32i15SaRPElCTRJ5TsYpX3hTI.m4a:mimo:2026-12-21T18:07:23.447Z
+    provider: mimo
+    id: 6b28e2f7f59d3cbe22727da9
+    source: xiaojun
+    title: 161. 对斯坦福丛乐的6小时访谈：AI4S、科学史、鱼竿的重要性、孤独与反直觉、基因的秘密和人类教育的未来
+    audio_url: https://media.xyzcdn.net/626b46ea9cbbf0451cf5a962/nqG32i15SaRPElCTRJ5TsYpX3hTI.m4a
+    task_id: 906f24fe-5c24-49f4-8703-c0926402ac58_2twfkjg7yugdnudwjk_74f684ee26374ced9199696a94b5105c
+    submission_mode: data_uri
+    chunk_index: 13
+    chunk_count: 25
+    status: succeeded
+    retries: 0
+    submitted_at: 2026-12-21T18:07:23.447Z
+    updated_at: 2026-12-21T18:26:46.253Z
+    completed_at: 2026-12-21T18:26:46.253Z
+  - key: xiaojun:6b28e2f7f59d3cbe22727da9:20261221:https://media.xyzcdn.net/626b46ea9cbbf0451cf5a962/nqG32i15SaRPElCTRJ5TsYpX3hTI.m4a:mimo:2026-12-21T18:07:23.447Z:chunk:14
+    parent_key: xiaojun:6b28e2f7f59d3cbe22727da9:20261221:https://media.xyzcdn.net/626b46ea9cbbf0451cf5a962/nqG32i15SaRPElCTRJ5TsYpX3hTI.m4a
+    attempt_key: xiaojun:6b28e2f7f59d3cbe22727da9:20261221:https://media.xyzcdn.net/626b46ea9cbbf0451cf5a962/nqG32i15SaRPElCTRJ5TsYpX3hTI.m4a:mimo:2026-12-21T18:07:23.447Z
+    provider: mimo
+    id: 6b28e2f7f59d3cbe22727da9
+    source: xiaojun
+    title: 161. 对斯坦福丛乐的6小时访谈：AI4S、科学史、鱼竿的重要性、孤独与反直觉、基因的秘密和人类教育的未来
+    audio_url: https://media.xyzcdn.net/626b46ea9cbbf0451cf5a962/nqG32i15SaRPElCTRJ5TsYpX3hTI.m4a
+    task_id: 3f26327e-6e26-4e16-bd06-918f99723bb1_2sn1tgg7yujas7prsw_4fd37363318d449092ad8eed93ab9ded
+    submission_mode: data_uri
+    chunk_index: 14
+    chunk_count: 25
+    status: succeeded
+    retries: 0
+    submitted_at: 2026-12-21T18:07:23.447Z
+    updated_at: 2026-12-21T18:27:46.186Z
+    completed_at: 2026-12-21T18:27:46.186Z
+  - key: xiaojun:6b28e2f7f59d3cbe22727da9:20261221:https://media.xyzcdn.net/626b46ea9cbbf0451cf5a962/nqG32i15SaRPElCTRJ5TsYpX3hTI.m4a:mimo:2026-12-21T18:07:23.447Z:chunk:15
+    parent_key: xiaojun:6b28e2f7f59d3cbe22727da9:20261221:https://media.xyzcdn.net/626b46ea9cbbf0451cf5a962/nqG32i15SaRPElCTRJ5TsYpX3hTI.m4a
+    attempt_key: xiaojun:6b28e2f7f59d3cbe22727da9:20261221:https://media.xyzcdn.net/626b46ea9cbbf0451cf5a962/nqG32i15SaRPElCTRJ5TsYpX3hTI.m4a:mimo:2026-12-21T18:07:23.447Z
+    provider: mimo
+    id: 6b28e2f7f59d3cbe22727da9
+    source: xiaojun
+    title: 161. 对斯坦福丛乐的6小时访谈：AI4S、科学史、鱼竿的重要性、孤独与反直觉、基因的秘密和人类教育的未来
+    audio_url: https://media.xyzcdn.net/626b46ea9cbbf0451cf5a962/nqG32i15SaRPElCTRJ5TsYpX3hTI.m4a
+    task_id: 73915ace-3d25-4f7d-b4a2-28faa857bbad_2sn1tgg7yumibc5edc_581fbdde287d4768bbb64732621a100c
+    submission_mode: data_uri
+    chunk_index: 15
+    chunk_count: 25
+    status: succeeded
+    retries: 0
+    submitted_at: 2026-12-21T18:07:23.447Z
+    updated_at: 2026-12-21T18:28:58.251Z
+    completed_at: 2026-12-21T18:28:58.251Z
+  - key: xiaojun:6b28e2f7f59d3cbe22727da9:20261221:https://media.xyzcdn.net/626b46ea9cbbf0451cf5a962/nqG32i15SaRPElCTRJ5TsYpX3hTI.m4a:mimo:2026-12-21T18:07:23.447Z:chunk:16
+    parent_key: xiaojun:6b28e2f7f59d3cbe22727da9:20261221:https://media.xyzcdn.net/626b46ea9cbbf0451cf5a962/nqG32i15SaRPElCTRJ5TsYpX3hTI.m4a
+    attempt_key: xiaojun:6b28e2f7f59d3cbe22727da9:20261221:https://media.xyzcdn.net/626b46ea9cbbf0451cf5a962/nqG32i15SaRPElCTRJ5TsYpX3hTI.m4a:mimo:2026-12-21T18:07:23.447Z
+    provider: mimo
+    id: 6b28e2f7f59d3cbe22727da9
+    source: xiaojun
+    title: 161. 对斯坦福丛乐的6小时访谈：AI4S、科学史、鱼竿的重要性、孤独与反直觉、基因的秘密和人类教育的未来
+    audio_url: https://media.xyzcdn.net/626b46ea9cbbf0451cf5a962/nqG32i15SaRPElCTRJ5TsYpX3hTI.m4a
+    task_id: 3d921569-de12-43a1-80eb-85c1090de277_2twgepg7yuqd9rme4g_6b34d48cbe6a4b0b996b40d6a475dc73
+    submission_mode: data_uri
+    chunk_index: 16
+    chunk_count: 25
+    status: succeeded
+    retries: 0
+    submitted_at: 2026-12-21T18:07:23.447Z
+    updated_at: 2026-12-21T18:29:54.403Z
+    completed_at: 2026-12-21T18:29:54.403Z
+  - key: xiaojun:6b28e2f7f59d3cbe22727da9:20261221:https://media.xyzcdn.net/626b46ea9cbbf0451cf5a962/nqG32i15SaRPElCTRJ5TsYpX3hTI.m4a:mimo:2026-12-21T18:07:23.447Z:chunk:17
+    parent_key: xiaojun:6b28e2f7f59d3cbe22727da9:20261221:https://media.xyzcdn.net/626b46ea9cbbf0451cf5a962/nqG32i15SaRPElCTRJ5TsYpX3hTI.m4a
+    attempt_key: xiaojun:6b28e2f7f59d3cbe22727da9:20261221:https://media.xyzcdn.net/626b46ea9cbbf0451cf5a962/nqG32i15SaRPElCTRJ5TsYpX3hTI.m4a:mimo:2026-12-21T18:07:23.447Z
+    provider: mimo
+    id: 6b28e2f7f59d3cbe22727da9
+    source: xiaojun
+    title: 161. 对斯坦福丛乐的6小时访谈：AI4S、科学史、鱼竿的重要性、孤独与反直觉、基因的秘密和人类教育的未来
+    audio_url: https://media.xyzcdn.net/626b46ea9cbbf0451cf5a962/nqG32i15SaRPElCTRJ5TsYpX3hTI.m4a
+    task_id: 240c5b72-a49e-460a-abd8-84bff810632a_2twqnqg7yutdb6n5z4_e8da982a6d7b426f950dea950ab0cf6b
+    submission_mode: data_uri
+    chunk_index: 17
+    chunk_count: 25
+    status: succeeded
+    retries: 0
+    submitted_at: 2026-12-21T18:07:23.447Z
+    updated_at: 2026-12-21T18:31:11.027Z
+    completed_at: 2026-12-21T18:31:11.027Z
+  - key: xiaojun:6b28e2f7f59d3cbe22727da9:20261221:https://media.xyzcdn.net/626b46ea9cbbf0451cf5a962/nqG32i15SaRPElCTRJ5TsYpX3hTI.m4a:mimo:2026-12-21T18:07:23.447Z:chunk:18
+    parent_key: xiaojun:6b28e2f7f59d3cbe22727da9:20261221:https://media.xyzcdn.net/626b46ea9cbbf0451cf5a962/nqG32i15SaRPElCTRJ5TsYpX3hTI.m4a
+    attempt_key: xiaojun:6b28e2f7f59d3cbe22727da9:20261221:https://media.xyzcdn.net/626b46ea9cbbf0451cf5a962/nqG32i15SaRPElCTRJ5TsYpX3hTI.m4a:mimo:2026-12-21T18:07:23.447Z
+    provider: mimo
+    id: 6b28e2f7f59d3cbe22727da9
+    source: xiaojun
+    title: 161. 对斯坦福丛乐的6小时访谈：AI4S、科学史、鱼竿的重要性、孤独与反直觉、基因的秘密和人类教育的未来
+    audio_url: https://media.xyzcdn.net/626b46ea9cbbf0451cf5a962/nqG32i15SaRPElCTRJ5TsYpX3hTI.m4a
+    task_id: 44b3d355-007d-4bbb-b68b-4dd1274de2f3_2twdp7g7yuxh0es0lc_4e9a1e243b2a463fb03bfb12e2471523
+    submission_mode: data_uri
+    chunk_index: 18
+    chunk_count: 25
+    status: succeeded
+    retries: 0
+    submitted_at: 2026-12-21T18:07:23.447Z
+    updated_at: 2026-12-21T18:33:08.152Z
+    completed_at: 2026-12-21T18:33:08.152Z
+  - key: xiaojun:6b28e2f7f59d3cbe22727da9:20261221:https://media.xyzcdn.net/626b46ea9cbbf0451cf5a962/nqG32i15SaRPElCTRJ5TsYpX3hTI.m4a:mimo:2026-12-21T18:07:23.447Z:chunk:19
+    parent_key: xiaojun:6b28e2f7f59d3cbe22727da9:20261221:https://media.xyzcdn.net/626b46ea9cbbf0451cf5a962/nqG32i15SaRPElCTRJ5TsYpX3hTI.m4a
+    attempt_key: xiaojun:6b28e2f7f59d3cbe22727da9:20261221:https://media.xyzcdn.net/626b46ea9cbbf0451cf5a962/nqG32i15SaRPElCTRJ5TsYpX3hTI.m4a:mimo:2026-12-21T18:07:23.447Z
+    provider: mimo
+    id: 6b28e2f7f59d3cbe22727da9
+    source: xiaojun
+    title: 161. 对斯坦福丛乐的6小时访谈：AI4S、科学史、鱼竿的重要性、孤独与反直觉、基因的秘密和人类教育的未来
+    audio_url: https://media.xyzcdn.net/626b46ea9cbbf0451cf5a962/nqG32i15SaRPElCTRJ5TsYpX3hTI.m4a
+    task_id: 80779799-428b-4d42-bde7-a57b8f0cd9fc_2twfkjg7yv3qnv6m0w_4baa7bceaed04b5aab2e499a78b18d76
+    submission_mode: data_uri
+    chunk_index: 19
+    chunk_count: 25
+    status: succeeded
+    retries: 0
+    submitted_at: 2026-12-21T18:07:23.447Z
+    updated_at: 2026-12-21T18:34:00.187Z
+    completed_at: 2026-12-21T18:34:00.187Z
+  - key: xiaojun:6b28e2f7f59d3cbe22727da9:20261221:https://media.xyzcdn.net/626b46ea9cbbf0451cf5a962/nqG32i15SaRPElCTRJ5TsYpX3hTI.m4a:mimo:2026-12-21T18:07:23.447Z:chunk:20
+    parent_key: xiaojun:6b28e2f7f59d3cbe22727da9:20261221:https://media.xyzcdn.net/626b46ea9cbbf0451cf5a962/nqG32i15SaRPElCTRJ5TsYpX3hTI.m4a
+    attempt_key: xiaojun:6b28e2f7f59d3cbe22727da9:20261221:https://media.xyzcdn.net/626b46ea9cbbf0451cf5a962/nqG32i15SaRPElCTRJ5TsYpX3hTI.m4a:mimo:2026-12-21T18:07:23.447Z
+    provider: mimo
+    id: 6b28e2f7f59d3cbe22727da9
+    source: xiaojun
+    title: 161. 对斯坦福丛乐的6小时访谈：AI4S、科学史、鱼竿的重要性、孤独与反直觉、基因的秘密和人类教育的未来
+    audio_url: https://media.xyzcdn.net/626b46ea9cbbf0451cf5a962/nqG32i15SaRPElCTRJ5TsYpX3hTI.m4a
+    task_id: 7dfd9cd9-5999-4977-ac5e-2b28820f7554_2u54j5g7yv6j27mha8_39d78288d506411cb998fc5ca361302d
+    submission_mode: data_uri
+    chunk_index: 20
+    chunk_count: 25
+    status: succeeded
+    retries: 0
+    submitted_at: 2026-12-21T18:07:23.447Z
+    updated_at: 2026-12-21T18:35:54.214Z
+    completed_at: 2026-12-21T18:35:54.214Z
+  - key: xiaojun:6b28e2f7f59d3cbe22727da9:20261221:https://media.xyzcdn.net/626b46ea9cbbf0451cf5a962/nqG32i15SaRPElCTRJ5TsYpX3hTI.m4a:mimo:2026-12-21T18:07:23.447Z:chunk:21
+    parent_key: xiaojun:6b28e2f7f59d3cbe22727da9:20261221:https://media.xyzcdn.net/626b46ea9cbbf0451cf5a962/nqG32i15SaRPElCTRJ5TsYpX3hTI.m4a
+    attempt_key: xiaojun:6b28e2f7f59d3cbe22727da9:20261221:https://media.xyzcdn.net/626b46ea9cbbf0451cf5a962/nqG32i15SaRPElCTRJ5TsYpX3hTI.m4a:mimo:2026-12-21T18:07:23.447Z
+    provider: mimo
+    id: 6b28e2f7f59d3cbe22727da9
+    source: xiaojun
+    title: 161. 对斯坦福丛乐的6小时访谈：AI4S、科学史、鱼竿的重要性、孤独与反直觉、基因的秘密和人类教育的未来
+    audio_url: https://media.xyzcdn.net/626b46ea9cbbf0451cf5a962/nqG32i15SaRPElCTRJ5TsYpX3hTI.m4a
+    task_id: 8297d2bd-1668-4c9f-ba23-7f3df8ba7722_2u532dg7yvcmouiz28_0bc89ac549b44d1f88f8be6e4183b395
+    submission_mode: data_uri
+    chunk_index: 21
+    chunk_count: 25
+    status: succeeded
+    retries: 0
+    submitted_at: 2026-12-21T18:07:23.447Z
+    updated_at: 2026-12-21T18:36:51.449Z
+    completed_at: 2026-12-21T18:36:51.449Z
+  - key: xiaojun:6b28e2f7f59d3cbe22727da9:20261221:https://media.xyzcdn.net/626b46ea9cbbf0451cf5a962/nqG32i15SaRPElCTRJ5TsYpX3hTI.m4a:mimo:2026-12-21T18:07:23.447Z:chunk:22
+    parent_key: xiaojun:6b28e2f7f59d3cbe22727da9:20261221:https://media.xyzcdn.net/626b46ea9cbbf0451cf5a962/nqG32i15SaRPElCTRJ5TsYpX3hTI.m4a
+    attempt_key: xiaojun:6b28e2f7f59d3cbe22727da9:20261221:https://media.xyzcdn.net/626b46ea9cbbf0451cf5a962/nqG32i15SaRPElCTRJ5TsYpX3hTI.m4a:mimo:2026-12-21T18:07:23.447Z
+    provider: mimo
+    id: 6b28e2f7f59d3cbe22727da9
+    source: xiaojun
+    title: 161. 对斯坦福丛乐的6小时访谈：AI4S、科学史、鱼竿的重要性、孤独与反直觉、基因的秘密和人类教育的未来
+    audio_url: https://media.xyzcdn.net/626b46ea9cbbf0451cf5a962/nqG32i15SaRPElCTRJ5TsYpX3hTI.m4a
+    task_id: ed667c56-4e33-4116-b3b5-e1d904484105_2tvli5g7yvfoslqnsw_8d4d32cbd8fa4c1795414d58b915f59a
+    submission_mode: data_uri
+    chunk_index: 22
+    chunk_count: 25
+    status: succeeded
+    retries: 0
+    submitted_at: 2026-12-21T18:07:23.447Z
+    updated_at: 2026-12-21T18:38:25.916Z
+    completed_at: 2026-12-21T18:38:25.916Z
+  - key: xiaojun:6b28e2f7f59d3cbe22727da9:20261221:https://media.xyzcdn.net/626b46ea9cbbf0451cf5a962/nqG32i15SaRPElCTRJ5TsYpX3hTI.m4a:mimo:2026-12-21T18:07:23.447Z:chunk:23
+    parent_key: xiaojun:6b28e2f7f59d3cbe22727da9:20261221:https://media.xyzcdn.net/626b46ea9cbbf0451cf5a962/nqG32i15SaRPElCTRJ5TsYpX3hTI.m4a
+    attempt_key: xiaojun:6b28e2f7f59d3cbe22727da9:20261221:https://media.xyzcdn.net/626b46ea9cbbf0451cf5a962/nqG32i15SaRPElCTRJ5TsYpX3hTI.m4a:mimo:2026-12-21T18:07:23.447Z
+    provider: mimo
+    id: 6b28e2f7f59d3cbe22727da9
+    source: xiaojun
+    title: 161. 对斯坦福丛乐的6小时访谈：AI4S、科学史、鱼竿的重要性、孤独与反直觉、基因的秘密和人类教育的未来
+    audio_url: https://media.xyzcdn.net/626b46ea9cbbf0451cf5a962/nqG32i15SaRPElCTRJ5TsYpX3hTI.m4a
+    task_id: 82843e80-d8f0-4386-b249-0dac8e4d8773_2twgepg7yvkr0c2ha8_a4be5be9f0b64446b289497484c552d3
+    submission_mode: data_uri
+    chunk_index: 23
+    chunk_count: 25
+    status: succeeded
+    retries: 0
+    submitted_at: 2026-12-21T18:07:23.447Z
+    updated_at: 2026-12-21T18:39:13.620Z
+    completed_at: 2026-12-21T18:39:13.620Z
+  - key: xiaojun:6b28e2f7f59d3cbe22727da9:20261221:https://media.xyzcdn.net/626b46ea9cbbf0451cf5a962/nqG32i15SaRPElCTRJ5TsYpX3hTI.m4a:mimo:2026-12-21T18:07:23.447Z:chunk:24
+    parent_key: xiaojun:6b28e2f7f59d3cbe22727da9:20261221:https://media.xyzcdn.net/626b46ea9cbbf0451cf5a962/nqG32i15SaRPElCTRJ5TsYpX3hTI.m4a
+    attempt_key: xiaojun:6b28e2f7f59d3cbe22727da9:20261221:https://media.xyzcdn.net/626b46ea9cbbf0451cf5a962/nqG32i15SaRPElCTRJ5TsYpX3hTI.m4a:mimo:2026-12-21T18:07:23.447Z
+    provider: mimo
+    id: 6b28e2f7f59d3cbe22727da9
+    source: xiaojun
+    title: 161. 对斯坦福丛乐的6小时访谈：AI4S、科学史、鱼竿的重要性、孤独与反直觉、基因的秘密和人类教育的未来
+    audio_url: https://media.xyzcdn.net/626b46ea9cbbf0451cf5a962/nqG32i15SaRPElCTRJ5TsYpX3hTI.m4a
+    task_id: ccc29242-5fcf-49d7-83d3-ed4537660a77_2sn20jg7yvnaexdwqo_f0d0ee20fe1f4c38b02182fbdb11a35e
+    submission_mode: data_uri
+    chunk_index: 24
+    chunk_count: 25
+    status: succeeded
+    retries: 0
+    submitted_at: 2026-12-21T18:07:23.447Z
+    updated_at: 2026-12-21T18:39:44.007Z
+    completed_at: 2026-12-21T18:39:44.007Z
+  - key: lex-fridman:p-7849:20261220:https://media.blubrry.com/takeituneasy/ins.blubrry.com/takeituneasy/lex_ai_boris_cherny_katelyn_lesse.mp3:mimo:2026-12-21T18:39:44.441Z:chunk:0
+    parent_key: lex-fridman:p-7849:20261220:https://media.blubrry.com/takeituneasy/ins.blubrry.com/takeituneasy/lex_ai_boris_cherny_katelyn_lesse.mp3
+    attempt_key: lex-fridman:p-7849:20261220:https://media.blubrry.com/takeituneasy/ins.blubrry.com/takeituneasy/lex_ai_boris_cherny_katelyn_lesse.mp3:mimo:2026-12-21T18:39:44.441Z
+    provider: mimo
+    id: p-7849
+    source: lex-fridman
+    title: "#507 – Anthropic, Claude, Claude Code, AI Agents &#038; the Future of Programming"
+    audio_url: https://media.blubrry.com/takeituneasy/ins.blubrry.com/takeituneasy/lex_ai_boris_cherny_katelyn_lesse.mp3
+    task_id: mimo:p-7849:0:2026-12-21T18:39:44.441Z
+    submission_mode: data_uri
+    chunk_index: 0
+    chunk_count: 11
+    status: succeeded
+    retries: 0
+    submitted_at: 2026-12-21T18:39:44.441Z
+    updated_at: 2026-12-21T18:40:26.030Z
+    completed_at: 2026-12-21T18:40:26.030Z
+  - key: lex-fridman:p-7849:20261220:https://media.blubrry.com/takeituneasy/ins.blubrry.com/takeituneasy/lex_ai_boris_cherny_katelyn_lesse.mp3:mimo:2026-12-21T18:39:44.441Z:chunk:1
+    parent_key: lex-fridman:p-7849:20261220:https://media.blubrry.com/takeituneasy/ins.blubrry.com/takeituneasy/lex_ai_boris_cherny_katelyn_lesse.mp3
+    attempt_key: lex-fridman:p-7849:20261220:https://media.blubrry.com/takeituneasy/ins.blubrry.com/takeituneasy/lex_ai_boris_cherny_katelyn_lesse.mp3:mimo:2026-12-21T18:39:44.441Z
+    provider: mimo
+    id: p-7849
+    source: lex-fridman
+    title: "#507 – Anthropic, Claude, Claude Code, AI Agents &#038; the Future of Programming"
+    audio_url: https://media.blubrry.com/takeituneasy/ins.blubrry.com/takeituneasy/lex_ai_boris_cherny_katelyn_lesse.mp3
+    task_id: f11805d3-f61a-4cdb-b4d1-2a925d9b03ab_2sn1tgg7yvr6fbln9c_326ddf4a43fb4e1f9364a6cd91f22687
+    submission_mode: data_uri
+    chunk_index: 1
+    chunk_count: 11
+    status: succeeded
+    retries: 0
+    submitted_at: 2026-12-21T18:39:44.441Z
+    updated_at: 2026-12-21T18:41:51.436Z
+    completed_at: 2026-12-21T18:41:51.436Z
+  - key: lex-fridman:p-7849:20261220:https://media.blubrry.com/takeituneasy/ins.blubrry.com/takeituneasy/lex_ai_boris_cherny_katelyn_lesse.mp3:mimo:2026-12-21T18:39:44.441Z:chunk:2
+    parent_key: lex-fridman:p-7849:20261220:https://media.blubrry.com/takeituneasy/ins.blubrry.com/takeituneasy/lex_ai_boris_cherny_katelyn_lesse.mp3
+    attempt_key: lex-fridman:p-7849:20261220:https://media.blubrry.com/takeituneasy/ins.blubrry.com/takeituneasy/lex_ai_boris_cherny_katelyn_lesse.mp3:mimo:2026-12-21T18:39:44.441Z
+    provider: mimo
+    id: p-7849
+    source: lex-fridman
+    title: "#507 – Anthropic, Claude, Claude Code, AI Agents &#038; the Future of Programming"
+    audio_url: https://media.blubrry.com/takeituneasy/ins.blubrry.com/takeituneasy/lex_ai_boris_cherny_katelyn_lesse.mp3
+    task_id: 11f5bd4e-f65f-4b00-9c38-35b770c24d9c_2twlctg7yvvqxd38qo_371992ed1dd5447c97cbebc1e12a74d9
+    submission_mode: data_uri
+    chunk_index: 2
+    chunk_count: 11
+    status: succeeded
+    retries: 0
+    submitted_at: 2026-12-21T18:39:44.441Z
+    updated_at: 2026-12-21T18:43:45.095Z
+    completed_at: 2026-12-21T18:43:45.095Z
+  - key: lex-fridman:p-7849:20261220:https://media.blubrry.com/takeituneasy/ins.blubrry.com/takeituneasy/lex_ai_boris_cherny_katelyn_lesse.mp3:mimo:2026-12-21T18:39:44.441Z:chunk:3
+    parent_key: lex-fridman:p-7849:20261220:https://media.blubrry.com/takeituneasy/ins.blubrry.com/takeituneasy/lex_ai_boris_cherny_katelyn_lesse.mp3
+    attempt_key: lex-fridman:p-7849:20261220:https://media.blubrry.com/takeituneasy/ins.blubrry.com/takeituneasy/lex_ai_boris_cherny_katelyn_lesse.mp3:mimo:2026-12-21T18:39:44.441Z
+    provider: mimo
+    id: p-7849
+    source: lex-fridman
+    title: "#507 – Anthropic, Claude, Claude Code, AI Agents &#038; the Future of Programming"
+    audio_url: https://media.blubrry.com/takeituneasy/ins.blubrry.com/takeituneasy/lex_ai_boris_cherny_katelyn_lesse.mp3
+    task_id: fc42af07-37a9-4d3d-8156-1d54014f499c_2u54ocg7yw1u0sj2m8_812ea83a417642e4ab3ddc14d553f9fd
+    submission_mode: data_uri
+    chunk_index: 3
+    chunk_count: 11
+    status: succeeded
+    retries: 0
+    submitted_at: 2026-12-21T18:39:44.441Z
+    updated_at: 2026-12-21T18:45:08.366Z
+    completed_at: 2026-12-21T18:45:08.366Z
+  - key: lex-fridman:p-7849:20261220:https://media.blubrry.com/takeituneasy/ins.blubrry.com/takeituneasy/lex_ai_boris_cherny_katelyn_lesse.mp3:mimo:2026-12-21T18:39:44.441Z:chunk:4
+    parent_key: lex-fridman:p-7849:20261220:https://media.blubrry.com/takeituneasy/ins.blubrry.com/takeituneasy/lex_ai_boris_cherny_katelyn_lesse.mp3
+    attempt_key: lex-fridman:p-7849:20261220:https://media.blubrry.com/takeituneasy/ins.blubrry.com/takeituneasy/lex_ai_boris_cherny_katelyn_lesse.mp3:mimo:2026-12-21T18:39:44.441Z
+    provider: mimo
+    id: p-7849
+    source: lex-fridman
+    title: "#507 – Anthropic, Claude, Claude Code, AI Agents &#038; the Future of Programming"
+    audio_url: https://media.blubrry.com/takeituneasy/ins.blubrry.com/takeituneasy/lex_ai_boris_cherny_katelyn_lesse.mp3
+    task_id: ed3781ae-2f51-4fb9-9f11-51d64a93c50e_2sn1mvg7yw6affzkzk_4a54eb13e44844e7a1d4d3cf1baf62ae
+    submission_mode: data_uri
+    chunk_index: 4
+    chunk_count: 11
+    status: succeeded
+    retries: 0
+    submitted_at: 2026-12-21T18:39:44.441Z
+    updated_at: 2026-12-21T18:46:26.401Z
+    completed_at: 2026-12-21T18:46:26.401Z
+  - key: lex-fridman:p-7849:20261220:https://media.blubrry.com/takeituneasy/ins.blubrry.com/takeituneasy/lex_ai_boris_cherny_katelyn_lesse.mp3:mimo:2026-12-21T18:39:44.441Z:chunk:5
+    parent_key: lex-fridman:p-7849:20261220:https://media.blubrry.com/takeituneasy/ins.blubrry.com/takeituneasy/lex_ai_boris_cherny_katelyn_lesse.mp3
+    attempt_key: lex-fridman:p-7849:20261220:https://media.blubrry.com/takeituneasy/ins.blubrry.com/takeituneasy/lex_ai_boris_cherny_katelyn_lesse.mp3:mimo:2026-12-21T18:39:44.441Z
+    provider: mimo
+    id: p-7849
+    source: lex-fridman
+    title: "#507 – Anthropic, Claude, Claude Code, AI Agents &#038; the Future of Programming"
+    audio_url: https://media.blubrry.com/takeituneasy/ins.blubrry.com/takeituneasy/lex_ai_boris_cherny_katelyn_lesse.mp3
+    task_id: a922df45-3a72-44a3-b923-bb763450d922_2smzo0g7ywagsh651c_9edda5fc0f11406b93001cdfcb99bf62
+    submission_mode: data_uri
+    chunk_index: 5
+    chunk_count: 11
+    status: succeeded
+    retries: 0
+    submitted_at: 2026-12-21T18:39:44.441Z
+    updated_at: 2026-12-21T18:47:58.172Z
+    completed_at: 2026-12-21T18:47:58.172Z
+  - key: lex-fridman:p-7849:20261220:https://media.blubrry.com/takeituneasy/ins.blubrry.com/takeituneasy/lex_ai_boris_cherny_katelyn_lesse.mp3:mimo:2026-12-21T18:39:44.441Z:chunk:6
+    parent_key: lex-fridman:p-7849:20261220:https://media.blubrry.com/takeituneasy/ins.blubrry.com/takeituneasy/lex_ai_boris_cherny_katelyn_lesse.mp3
+    attempt_key: lex-fridman:p-7849:20261220:https://media.blubrry.com/takeituneasy/ins.blubrry.com/takeituneasy/lex_ai_boris_cherny_katelyn_lesse.mp3:mimo:2026-12-21T18:39:44.441Z
+    provider: mimo
+    id: p-7849
+    source: lex-fridman
+    title: "#507 – Anthropic, Claude, Claude Code, AI Agents &#038; the Future of Programming"
+    audio_url: https://media.blubrry.com/takeituneasy/ins.blubrry.com/takeituneasy/lex_ai_boris_cherny_katelyn_lesse.mp3
+    task_id: 2afc323c-cdb4-4bd9-80cb-38d0a8834a61_2twt9wg7ywfdjj3ls0_1b703b53ac6b49158b7dc175e2ff932b
+    submission_mode: data_uri
+    chunk_index: 6
+    chunk_count: 11
+    status: succeeded
+    retries: 0
+    submitted_at: 2026-12-21T18:39:44.441Z
+    updated_at: 2026-12-21T18:49:00.057Z
+    completed_at: 2026-12-21T18:49:00.057Z
+  - key: lex-fridman:p-7849:20261220:https://media.blubrry.com/takeituneasy/ins.blubrry.com/takeituneasy/lex_ai_boris_cherny_katelyn_lesse.mp3:mimo:2026-12-21T18:39:44.441Z:chunk:7
+    parent_key: lex-fridman:p-7849:20261220:https://media.blubrry.com/takeituneasy/ins.blubrry.com/takeituneasy/lex_ai_boris_cherny_katelyn_lesse.mp3
+    attempt_key: lex-fridman:p-7849:20261220:https://media.blubrry.com/takeituneasy/ins.blubrry.com/takeituneasy/lex_ai_boris_cherny_katelyn_lesse.mp3:mimo:2026-12-21T18:39:44.441Z
+    provider: mimo
+    id: p-7849
+    source: lex-fridman
+    title: "#507 – Anthropic, Claude, Claude Code, AI Agents &#038; the Future of Programming"
+    audio_url: https://media.blubrry.com/takeituneasy/ins.blubrry.com/takeituneasy/lex_ai_boris_cherny_katelyn_lesse.mp3
+    task_id: 16aee40c-8961-4bee-823f-f7f806fd0238_2twat5g7ywiosrh5a8_061e7bed9e1d45379ca63bc172946922
+    submission_mode: data_uri
+    chunk_index: 7
+    chunk_count: 11
+    status: succeeded
+    retries: 0
+    submitted_at: 2026-12-21T18:39:44.441Z
+    updated_at: 2026-12-21T18:50:24.925Z
+    completed_at: 2026-12-21T18:50:24.925Z
+  - key: lex-fridman:p-7849:20261220:https://media.blubrry.com/takeituneasy/ins.blubrry.com/takeituneasy/lex_ai_boris_cherny_katelyn_lesse.mp3:mimo:2026-12-21T18:39:44.441Z:chunk:8
+    parent_key: lex-fridman:p-7849:20261220:https://media.blubrry.com/takeituneasy/ins.blubrry.com/takeituneasy/lex_ai_boris_cherny_katelyn_lesse.mp3
+    attempt_key: lex-fridman:p-7849:20261220:https://media.blubrry.com/takeituneasy/ins.blubrry.com/takeituneasy/lex_ai_boris_cherny_katelyn_lesse.mp3:mimo:2026-12-21T18:39:44.441Z
+    provider: mimo
+    id: p-7849
+    source: lex-fridman
+    title: "#507 – Anthropic, Claude, Claude Code, AI Agents &#038; the Future of Programming"
+    audio_url: https://media.blubrry.com/takeituneasy/ins.blubrry.com/takeituneasy/lex_ai_boris_cherny_katelyn_lesse.mp3
+    task_id: 035a6100-e666-465c-b5bf-8ca8a51e7bfe_2twdkgg7ywn8ezrrpc_c2c35fa39e5c460a9506ef83f115b2f0
+    submission_mode: data_uri
+    chunk_index: 8
+    chunk_count: 11
+    status: succeeded
+    retries: 0
+    submitted_at: 2026-12-21T18:39:44.441Z
+    updated_at: 2026-12-21T18:52:14.705Z
+    completed_at: 2026-12-21T18:52:14.705Z
+  - key: lex-fridman:p-7849:20261220:https://media.blubrry.com/takeituneasy/ins.blubrry.com/takeituneasy/lex_ai_boris_cherny_katelyn_lesse.mp3:mimo:2026-12-21T18:39:44.441Z:chunk:9
+    parent_key: lex-fridman:p-7849:20261220:https://media.blubrry.com/takeituneasy/ins.blubrry.com/takeituneasy/lex_ai_boris_cherny_katelyn_lesse.mp3
+    attempt_key: lex-fridman:p-7849:20261220:https://media.blubrry.com/takeituneasy/ins.blubrry.com/takeituneasy/lex_ai_boris_cherny_katelyn_lesse.mp3:mimo:2026-12-21T18:39:44.441Z
+    provider: mimo
+    id: p-7849
+    source: lex-fridman
+    title: "#507 – Anthropic, Claude, Claude Code, AI Agents &#038; the Future of Programming"
+    audio_url: https://media.blubrry.com/takeituneasy/ins.blubrry.com/takeituneasy/lex_ai_boris_cherny_katelyn_lesse.mp3
+    task_id: 0423e75b-a13d-4aaf-987b-26ac73331eb3_2twat5g7ywt3xl0h6o_2595e316085b468d80505c7b2426e447
+    submission_mode: data_uri
+    chunk_index: 9
+    chunk_count: 11
+    status: succeeded
+    retries: 0
+    submitted_at: 2026-12-21T18:39:44.441Z
+    updated_at: 2026-12-21T18:53:34.732Z
+    completed_at: 2026-12-21T18:53:34.732Z
+  - key: lex-fridman:p-7849:20261220:https://media.blubrry.com/takeituneasy/ins.blubrry.com/takeituneasy/lex_ai_boris_cherny_katelyn_lesse.mp3:mimo:2026-12-21T18:39:44.441Z:chunk:10
+    parent_key: lex-fridman:p-7849:20261220:https://media.blubrry.com/takeituneasy/ins.blubrry.com/takeituneasy/lex_ai_boris_cherny_katelyn_lesse.mp3
+    attempt_key: lex-fridman:p-7849:20261220:https://media.blubrry.com/takeituneasy/ins.blubrry.com/takeituneasy/lex_ai_boris_cherny_katelyn_lesse.mp3:mimo:2026-12-21T18:39:44.441Z
+    provider: mimo
+    id: p-7849
+    source: lex-fridman
+    title: "#507 – Anthropic, Claude, Claude Code, AI Agents &#038; the Future of Programming"
+    audio_url: https://media.blubrry.com/takeituneasy/ins.blubrry.com/takeituneasy/lex_ai_boris_cherny_katelyn_lesse.mp3
+    task_id: 4b25a830-b9b5-4933-88b8-9fe4e8d406ea_2smzo0g7ywxdm650jk_d84dc007773e4a84ba75169c6a44cd27
+    submission_mode: data_uri
+    chunk_index: 10
+    chunk_count: 11
+    status: succeeded
+    retries: 0
+    submitted_at: 2026-12-21T18:39:44.441Z
+    updated_at: 2026-12-21T18:54:38.569Z
+    completed_at: 2026-12-21T18:54:38.569Z
+  - key: sv101:828bcc52-5523-4473-81b9-b35074967be7:20261220:https://aphid.fireside.fm/d/1437767933/f0f20376-8faf-4940-b920-84af6c734e2d/828bcc52-5523-4473-81b9-b35074967be7.mp3:mimo:2026-12-21T18:54:38.992Z:chunk:0
+    parent_key: sv101:828bcc52-5523-4473-81b9-b35074967be7:20261220:https://aphid.fireside.fm/d/1437767933/f0f20376-8faf-4940-b920-84af6c734e2d/828bcc52-5523-4473-81b9-b35074967be7.mp3
+    attempt_key: sv101:828bcc52-5523-4473-81b9-b35074967be7:20261220:https://aphid.fireside.fm/d/1437767933/f0f20376-8faf-4940-b920-84af6c734e2d/828bcc52-5523-4473-81b9-b35074967be7.mp3:mimo:2026-12-21T18:54:38.992Z
+    provider: mimo
+    id: 828bcc52-5523-4473-81b9-b35074967be7
+    source: sv101
+    title: E265｜AI十倍速的一周：聊聊Skydive、Astra6.3和被吃掉的垂直模型
+    audio_url: https://aphid.fireside.fm/d/1437767933/f0f20376-8faf-4940-b920-84af6c734e2d/828bcc52-5523-4473-81b9-b35074967be7.mp3
+    task_id: c84d34b1-280e-4f6c-8394-b8819afc6e91_2twruzg7yx1qj9epz4_ca9a5722185c4ecba2f4ad24a6d3df69
+    submission_mode: data_uri
+    chunk_index: 0
+    chunk_count: 7
+    status: succeeded
+    retries: 0
+    submitted_at: 2026-12-21T18:54:38.992Z
+    updated_at: 2026-12-21T18:56:29.326Z
+    completed_at: 2026-12-21T18:56:29.326Z
+  - key: sv101:828bcc52-5523-4473-81b9-b35074967be7:20261220:https://aphid.fireside.fm/d/1437767933/f0f20376-8faf-4940-b920-84af6c734e2d/828bcc52-5523-4473-81b9-b35074967be7.mp3:mimo:2026-12-21T18:54:38.992Z:chunk:1
+    parent_key: sv101:828bcc52-5523-4473-81b9-b35074967be7:20261220:https://aphid.fireside.fm/d/1437767933/f0f20376-8faf-4940-b920-84af6c734e2d/828bcc52-5523-4473-81b9-b35074967be7.mp3
+    attempt_key: sv101:828bcc52-5523-4473-81b9-b35074967be7:20261220:https://aphid.fireside.fm/d/1437767933/f0f20376-8faf-4940-b920-84af6c734e2d/828bcc52-5523-4473-81b9-b35074967be7.mp3:mimo:2026-12-21T18:54:38.992Z
+    provider: mimo
+    id: 828bcc52-5523-4473-81b9-b35074967be7
+    source: sv101
+    title: E265｜AI十倍速的一周：聊聊Skydive、Astra6.3和被吃掉的垂直模型
+    audio_url: https://aphid.fireside.fm/d/1437767933/f0f20376-8faf-4940-b920-84af6c734e2d/828bcc52-5523-4473-81b9-b35074967be7.mp3
+    task_id: 985f8af7-d300-46c3-a0ef-3abb2610bd92_2twlctg7yx6qgz7vuo_87ea07ce38f4406a976fc40af166a39a
+    submission_mode: data_uri
+    chunk_index: 1
+    chunk_count: 7
+    status: succeeded
+    retries: 0
+    submitted_at: 2026-12-21T18:54:38.992Z
+    updated_at: 2026-12-21T18:58:15.511Z
+    completed_at: 2026-12-21T18:58:15.511Z
+  - key: sv101:828bcc52-5523-4473-81b9-b35074967be7:20261220:https://aphid.fireside.fm/d/1437767933/f0f20376-8faf-4940-b920-84af6c734e2d/828bcc52-5523-4473-81b9-b35074967be7.mp3:mimo:2026-12-21T18:54:38.992Z:chunk:2
+    parent_key: sv101:828bcc52-5523-4473-81b9-b35074967be7:20261220:https://aphid.fireside.fm/d/1437767933/f0f20376-8faf-4940-b920-84af6c734e2d/828bcc52-5523-4473-81b9-b35074967be7.mp3
+    attempt_key: sv101:828bcc52-5523-4473-81b9-b35074967be7:20261220:https://aphid.fireside.fm/d/1437767933/f0f20376-8faf-4940-b920-84af6c734e2d/828bcc52-5523-4473-81b9-b35074967be7.mp3:mimo:2026-12-21T18:54:38.992Z
+    provider: mimo
+    id: 828bcc52-5523-4473-81b9-b35074967be7
+    source: sv101
+    title: E265｜AI十倍速的一周：聊聊Skydive、Astra6.3和被吃掉的垂直模型
+    audio_url: https://aphid.fireside.fm/d/1437767933/f0f20376-8faf-4940-b920-84af6c734e2d/828bcc52-5523-4473-81b9-b35074967be7.mp3
+    task_id: ebb9f79a-8c0d-4d1f-983f-02d7b1a67030_2twbnag7yxcfcu3sao_7f3810457f0d4dabb465cbb2e18405d1
+    submission_mode: data_uri
+    chunk_index: 2
+    chunk_count: 7
+    status: succeeded
+    retries: 0
+    submitted_at: 2026-12-21T18:54:38.992Z
+    updated_at: 2026-12-21T18:59:51.393Z
+    completed_at: 2026-12-21T18:59:51.393Z
+  - key: sv101:828bcc52-5523-4473-81b9-b35074967be7:20261220:https://aphid.fireside.fm/d/1437767933/f0f20376-8faf-4940-b920-84af6c734e2d/828bcc52-5523-4473-81b9-b35074967be7.mp3:mimo:2026-12-21T18:54:38.992Z:chunk:3
+    parent_key: sv101:828bcc52-5523-4473-81b9-b35074967be7:20261220:https://aphid.fireside.fm/d/1437767933/f0f20376-8faf-4940-b920-84af6c734e2d/828bcc52-5523-4473-81b9-b35074967be7.mp3
+    attempt_key: sv101:828bcc52-5523-4473-81b9-b35074967be7:20261220:https://aphid.fireside.fm/d/1437767933/f0f20376-8faf-4940-b920-84af6c734e2d/828bcc52-5523-4473-81b9-b35074967be7.mp3:mimo:2026-12-21T18:54:38.992Z
+    provider: mimo
+    id: 828bcc52-5523-4473-81b9-b35074967be7
+    source: sv101
+    title: E265｜AI十倍速的一周：聊聊Skydive、Astra6.3和被吃掉的垂直模型
+    audio_url: https://aphid.fireside.fm/d/1437767933/f0f20376-8faf-4940-b920-84af6c734e2d/828bcc52-5523-4473-81b9-b35074967be7.mp3
+    task_id: c57d44be-aea3-4ce9-9570-235beff86717_2rzkz5g7yxhjuoaz28_0fdf8c447d444cb4bcdca928bb7d0991
+    submission_mode: data_uri
+    chunk_index: 3
+    chunk_count: 7
+    status: succeeded
+    retries: 0
+    submitted_at: 2026-12-21T18:54:38.992Z
+    updated_at: 2026-12-21T19:01:31.559Z
+    completed_at: 2026-12-21T19:01:31.559Z
+  - key: sv101:828bcc52-5523-4473-81b9-b35074967be7:20261220:https://aphid.fireside.fm/d/1437767933/f0f20376-8faf-4940-b920-84af6c734e2d/828bcc52-5523-4473-81b9-b35074967be7.mp3:mimo:2026-12-21T18:54:38.992Z:chunk:4
+    parent_key: sv101:828bcc52-5523-4473-81b9-b35074967be7:20261220:https://aphid.fireside.fm/d/1437767933/f0f20376-8faf-4940-b920-84af6c734e2d/828bcc52-5523-4473-81b9-b35074967be7.mp3
+    attempt_key: sv101:828bcc52-5523-4473-81b9-b35074967be7:20261220:https://aphid.fireside.fm/d/1437767933/f0f20376-8faf-4940-b920-84af6c734e2d/828bcc52-5523-4473-81b9-b35074967be7.mp3:mimo:2026-12-21T18:54:38.992Z
+    provider: mimo
+    id: 828bcc52-5523-4473-81b9-b35074967be7
+    source: sv101
+    title: E265｜AI十倍速的一周：聊聊Skydive、Astra6.3和被吃掉的垂直模型
+    audio_url: https://aphid.fireside.fm/d/1437767933/f0f20376-8faf-4940-b920-84af6c734e2d/828bcc52-5523-4473-81b9-b35074967be7.mp3
+    task_id: 50c45180-fef0-44a5-8b8f-e4d88d914b36_2u54ocg7yxmws4mz9c_caa5d0970ee7417fae4741cb27f7c792
+    submission_mode: data_uri
+    chunk_index: 4
+    chunk_count: 7
+    status: succeeded
+    retries: 0
+    submitted_at: 2026-12-21T18:54:38.992Z
+    updated_at: 2026-12-21T19:03:04.426Z
+    completed_at: 2026-12-21T19:03:04.426Z
+  - key: sv101:828bcc52-5523-4473-81b9-b35074967be7:20261220:https://aphid.fireside.fm/d/1437767933/f0f20376-8faf-4940-b920-84af6c734e2d/828bcc52-5523-4473-81b9-b35074967be7.mp3:mimo:2026-12-21T18:54:38.992Z:chunk:5
+    parent_key: sv101:828bcc52-5523-4473-81b9-b35074967be7:20261220:https://aphid.fireside.fm/d/1437767933/f0f20376-8faf-4940-b920-84af6c734e2d/828bcc52-5523-4473-81b9-b35074967be7.mp3
+    attempt_key: sv101:828bcc52-5523-4473-81b9-b35074967be7:20261220:https://aphid.fireside.fm/d/1437767933/f0f20376-8faf-4940-b920-84af6c734e2d/828bcc52-5523-4473-81b9-b35074967be7.mp3:mimo:2026-12-21T18:54:38.992Z
+    provider: mimo
+    id: 828bcc52-5523-4473-81b9-b35074967be7
+    source: sv101
+    title: E265｜AI十倍速的一周：聊聊Skydive、Astra6.3和被吃掉的垂直模型
+    audio_url: https://aphid.fireside.fm/d/1437767933/f0f20376-8faf-4940-b920-84af6c734e2d/828bcc52-5523-4473-81b9-b35074967be7.mp3
+    task_id: 54ec420f-c9aa-4b33-94b0-8392150f5ecd_2rzh5qg7yxrvpk1czk_ae06ed61b75e4752b8981dc551ff89e6
+    submission_mode: data_uri
+    chunk_index: 5
+    chunk_count: 7
+    status: succeeded
+    retries: 0
+    submitted_at: 2026-12-21T18:54:38.992Z
+    updated_at: 2026-12-21T19:04:46.015Z
+    completed_at: 2026-12-21T19:04:46.015Z
+  - key: sv101:828bcc52-5523-4473-81b9-b35074967be7:20261220:https://aphid.fireside.fm/d/1437767933/f0f20376-8faf-4940-b920-84af6c734e2d/828bcc52-5523-4473-81b9-b35074967be7.mp3:mimo:2026-12-21T18:54:38.992Z:chunk:6
+    parent_key: sv101:828bcc52-5523-4473-81b9-b35074967be7:20261220:https://aphid.fireside.fm/d/1437767933/f0f20376-8faf-4940-b920-84af6c734e2d/828bcc52-5523-4473-81b9-b35074967be7.mp3
+    attempt_key: sv101:828bcc52-5523-4473-81b9-b35074967be7:20261220:https://aphid.fireside.fm/d/1437767933/f0f20376-8faf-4940-b920-84af6c734e2d/828bcc52-5523-4473-81b9-b35074967be7.mp3:mimo:2026-12-21T18:54:38.992Z
+    provider: mimo
+    id: 828bcc52-5523-4473-81b9-b35074967be7
+    source: sv101
+    title: E265｜AI十倍速的一周：聊聊Skydive、Astra6.3和被吃掉的垂直模型
+    audio_url: https://aphid.fireside.fm/d/1437767933/f0f20376-8faf-4940-b920-84af6c734e2d/828bcc52-5523-4473-81b9-b35074967be7.mp3
+    task_id: 1b7bb4fa-6765-4902-8b3c-c0b14b8224f2_2twdkgg7yxxa0v2adc_8448cb78e703469c9347b4fe01b33ca3
+    submission_mode: data_uri
+    chunk_index: 6
+    chunk_count: 7
+    status: succeeded
+    retries: 0
+    submitted_at: 2026-12-21T18:54:38.992Z
+    updated_at: 2026-12-21T19:04:51.434Z
+    completed_at: 2026-12-21T19:04:51.434Z
+  - key: risky-business:risky-business-RB842:20260617:https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RB842.mp3:mimo:2026-12-21T19:04:51.863Z:chunk:0
+    parent_key: risky-business:risky-business-RB842:20260617:https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RB842.mp3
+    attempt_key: risky-business:risky-business-RB842:20260617:https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RB842.mp3:mimo:2026-12-21T19:04:51.863Z
+    provider: mimo
+    id: risky-business-RB842
+    source: risky-business
+    title: "Risky Business #842 -- Anthropic needs an adult in the C suite"
+    audio_url: https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RB842.mp3
+    task_id: 588dd126-e46f-4491-9219-61f1e4e269b7_2sn1mvg7yxyb4jcd1c_1df097f3488c449d919aba5c571b2756
+    submission_mode: data_uri
+    chunk_index: 0
+    chunk_count: 4
+    status: succeeded
+    retries: 0
+    submitted_at: 2026-12-21T19:04:51.863Z
+    updated_at: 2026-12-21T19:06:47.071Z
+    completed_at: 2026-12-21T19:06:47.071Z
+  - key: risky-business:risky-business-RB842:20260617:https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RB842.mp3:mimo:2026-12-21T19:04:51.863Z:chunk:1
+    parent_key: risky-business:risky-business-RB842:20260617:https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RB842.mp3
+    attempt_key: risky-business:risky-business-RB842:20260617:https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RB842.mp3:mimo:2026-12-21T19:04:51.863Z
+    provider: mimo
+    id: risky-business-RB842
+    source: risky-business
+    title: "Risky Business #842 -- Anthropic needs an adult in the C suite"
+    audio_url: https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RB842.mp3
+    task_id: ffa088c0-878f-405c-812d-1d4bcfec4a4f_2twn60g7yy3su7394w_fcbdad967c5545f29c3caec8393156a1
+    submission_mode: data_uri
+    chunk_index: 1
+    chunk_count: 4
+    status: succeeded
+    retries: 0
+    submitted_at: 2026-12-21T19:04:51.863Z
+    updated_at: 2026-12-21T19:08:40.307Z
+    completed_at: 2026-12-21T19:08:40.307Z
+  - key: risky-business:risky-business-RB842:20260617:https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RB842.mp3:mimo:2026-12-21T19:04:51.863Z:chunk:2
+    parent_key: risky-business:risky-business-RB842:20260617:https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RB842.mp3
+    attempt_key: risky-business:risky-business-RB842:20260617:https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RB842.mp3:mimo:2026-12-21T19:04:51.863Z
+    provider: mimo
+    id: risky-business-RB842
+    source: risky-business
+    title: "Risky Business #842 -- Anthropic needs an adult in the C suite"
+    audio_url: https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RB842.mp3
+    task_id: 7dd75bbe-54da-46bf-811e-fb2a84f857ff_2twqnqg7yy9v0m7im8_50974040be8544ec83310f328c5df8d2
+    submission_mode: data_uri
+    chunk_index: 2
+    chunk_count: 4
+    status: succeeded
+    retries: 0
+    submitted_at: 2026-12-21T19:04:51.863Z
+    updated_at: 2026-12-21T19:10:26.544Z
+    completed_at: 2026-12-21T19:10:26.544Z
+  - key: risky-business:risky-business-RB842:20260617:https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RB842.mp3:mimo:2026-12-21T19:04:51.863Z:chunk:3
+    parent_key: risky-business:risky-business-RB842:20260617:https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RB842.mp3
+    attempt_key: risky-business:risky-business-RB842:20260617:https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RB842.mp3:mimo:2026-12-21T19:04:51.863Z
+    provider: mimo
+    id: risky-business-RB842
+    source: risky-business
+    title: "Risky Business #842 -- Anthropic needs an adult in the C suite"
+    audio_url: https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RB842.mp3
+    task_id: 5618eb0a-7b58-45d9-8e5b-269224daef63_2u52azg7yyfjmlv08w_18e0e7906bc946a2a44e0875e6fc11ee
+    submission_mode: data_uri
+    chunk_index: 3
+    chunk_count: 4
+    status: succeeded
+    retries: 0
+    submitted_at: 2026-12-21T19:04:51.863Z
+    updated_at: 2026-12-21T19:12:08.425Z
+    completed_at: 2026-12-21T19:12:08.425Z
+  - key: risky-business:risky-business-RB841:20260610:https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RB841.mp3:mimo:2026-12-21T19:12:08.819Z:chunk:0
+    parent_key: risky-business:risky-business-RB841:20260610:https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RB841.mp3
+    attempt_key: risky-business:risky-business-RB841:20260610:https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RB841.mp3:mimo:2026-12-21T19:12:08.819Z
+    provider: mimo
+    id: risky-business-RB841
+    source: risky-business
+    title: "Risky Business #841 -- Microsoft gets owned and 0day&apos;d"
+    audio_url: https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RB841.mp3
+    task_id: 92e8b6f8-78b5-4a94-a60b-b90b2959d952_2twat5g7yylt2slb7k_3aa60701e58b48bc9cf632196303bddc
+    submission_mode: data_uri
+    chunk_index: 0
+    chunk_count: 5
+    status: succeeded
+    retries: 0
+    submitted_at: 2026-12-21T19:12:08.819Z
+    updated_at: 2026-12-21T19:14:19.396Z
+    completed_at: 2026-12-21T19:14:19.396Z
+  - key: risky-business:risky-business-RB841:20260610:https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RB841.mp3:mimo:2026-12-21T19:12:08.819Z:chunk:1
+    parent_key: risky-business:risky-business-RB841:20260610:https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RB841.mp3
+    attempt_key: risky-business:risky-business-RB841:20260610:https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RB841.mp3:mimo:2026-12-21T19:12:08.819Z
+    provider: mimo
+    id: risky-business-RB841
+    source: risky-business
+    title: "Risky Business #841 -- Microsoft gets owned and 0day&apos;d"
+    audio_url: https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RB841.mp3
+    task_id: c0e9b235-fdfc-4f53-99d5-79fc78aa1de3_2u54ocg7yys0gdtc74_7d38f030fa174dd0b7ba0b92b3235b34
+    submission_mode: data_uri
+    chunk_index: 1
+    chunk_count: 5
+    status: succeeded
+    retries: 0
+    submitted_at: 2026-12-21T19:12:08.819Z
+    updated_at: 2026-12-21T19:15:56.038Z
+    completed_at: 2026-12-21T19:15:56.038Z
+  - key: risky-business:risky-business-RB841:20260610:https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RB841.mp3:mimo:2026-12-21T19:12:08.819Z:chunk:2
+    parent_key: risky-business:risky-business-RB841:20260610:https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RB841.mp3
+    attempt_key: risky-business:risky-business-RB841:20260610:https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RB841.mp3:mimo:2026-12-21T19:12:08.819Z
+    provider: mimo
+    id: risky-business-RB841
+    source: risky-business
+    title: "Risky Business #841 -- Microsoft gets owned and 0day&apos;d"
+    audio_url: https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RB841.mp3
+    task_id: 13542773-d2cd-4651-8833-f6622d820fe5_2twdkgg7yyx6mhzy0w_81244425cc13480b8cfd6cd8f42d8acf
+    submission_mode: data_uri
+    chunk_index: 2
+    chunk_count: 5
+    status: succeeded
+    retries: 0
+    submitted_at: 2026-12-21T19:12:08.819Z
+    updated_at: 2026-12-21T19:16:48.752Z
+    completed_at: 2026-12-21T19:16:48.752Z
+  - key: risky-business:risky-business-RB841:20260610:https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RB841.mp3:mimo:2026-12-21T19:12:08.819Z:chunk:3
+    parent_key: risky-business:risky-business-RB841:20260610:https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RB841.mp3
+    attempt_key: risky-business:risky-business-RB841:20260610:https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RB841.mp3:mimo:2026-12-21T19:12:08.819Z
+    provider: mimo
+    id: risky-business-RB841
+    source: risky-business
+    title: "Risky Business #841 -- Microsoft gets owned and 0day&apos;d"
+    audio_url: https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RB841.mp3
+    task_id: a1712299-1728-4484-9391-cde56efbd7e0_2u52azg7yz007gyscg_206996c45ed54eab9f56ecf415c96388
+    submission_mode: data_uri
+    chunk_index: 3
+    chunk_count: 5
+    status: succeeded
+    retries: 0
+    submitted_at: 2026-12-21T19:12:08.819Z
+    updated_at: 2026-12-21T19:18:09.675Z
+    completed_at: 2026-12-21T19:18:09.675Z
+  - key: risky-business:risky-business-RB841:20260610:https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RB841.mp3:mimo:2026-12-21T19:12:08.819Z:chunk:4
+    parent_key: risky-business:risky-business-RB841:20260610:https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RB841.mp3
+    attempt_key: risky-business:risky-business-RB841:20260610:https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RB841.mp3:mimo:2026-12-21T19:12:08.819Z
+    provider: mimo
+    id: risky-business-RB841
+    source: risky-business
+    title: "Risky Business #841 -- Microsoft gets owned and 0day&apos;d"
+    audio_url: https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RB841.mp3
+    task_id: c2716180-3b34-4865-8a95-1b3c73568375_2twfkjg7yz4b9qdcsg_8c1a2b150fb34e76aa7c97ebd7c3e610
+    submission_mode: data_uri
+    chunk_index: 4
+    chunk_count: 5
+    status: succeeded
+    retries: 0
+    submitted_at: 2026-12-21T19:12:08.819Z
+    updated_at: 2026-12-21T19:18:27.445Z
+    completed_at: 2026-12-21T19:18:27.445Z
+  - key: risky-business:risky-business-RB840:20260603:https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RB840.mp3:mimo:2026-12-21T19:18:27.884Z:chunk:0
+    parent_key: risky-business:risky-business-RB840:20260603:https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RB840.mp3
+    attempt_key: risky-business:risky-business-RB840:20260603:https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RB840.mp3:mimo:2026-12-21T19:18:27.884Z
+    provider: mimo
+    id: risky-business-RB840
+    source: risky-business
+    title: "Risky Business #840 -- Microsoft walks back researcher threats"
+    audio_url: https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RB840.mp3
+    task_id: 51994dfd-6521-4ee0-96f9-f718f251e126_2twknmg7yz633lca9s_16c305b7a2e549f4b81625551c5c0234
+    submission_mode: data_uri
+    chunk_index: 0
+    chunk_count: 5
+    status: succeeded
+    retries: 0
+    submitted_at: 2026-12-21T19:18:27.884Z
+    updated_at: 2026-12-21T19:20:02.843Z
+    completed_at: 2026-12-21T19:20:02.843Z
+  - key: risky-business:risky-business-RB840:20260603:https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RB840.mp3:mimo:2026-12-21T19:18:27.884Z:chunk:1
+    parent_key: risky-business:risky-business-RB840:20260603:https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RB840.mp3
+    attempt_key: risky-business:risky-business-RB840:20260603:https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RB840.mp3:mimo:2026-12-21T19:18:27.884Z
+    provider: mimo
+    id: risky-business-RB840
+    source: risky-business
+    title: "Risky Business #840 -- Microsoft walks back researcher threats"
+    audio_url: https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RB840.mp3
+    task_id: mimo:risky-business-RB840:1:2026-12-21T19:18:27.884Z
+    submission_mode: data_uri
+    chunk_index: 1
+    chunk_count: 5
+    status: succeeded
+    retries: 0
+    submitted_at: 2026-12-21T19:18:27.884Z
+    updated_at: 2026-12-21T19:20:19.387Z
+    completed_at: 2026-12-21T19:20:19.387Z
+  - key: risky-business:risky-business-RB840:20260603:https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RB840.mp3:mimo:2026-12-21T19:18:27.884Z:chunk:2
+    parent_key: risky-business:risky-business-RB840:20260603:https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RB840.mp3
+    attempt_key: risky-business:risky-business-RB840:20260603:https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RB840.mp3:mimo:2026-12-21T19:18:27.884Z
+    provider: mimo
+    id: risky-business-RB840
+    source: risky-business
+    title: "Risky Business #840 -- Microsoft walks back researcher threats"
+    audio_url: https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RB840.mp3
+    task_id: e288ecd6-ad72-423a-9f24-44fd2ec462e7_2u54bcg7yzba3iuneo_984b716bd3444ad59a61bd92a461290c
+    submission_mode: data_uri
+    chunk_index: 2
+    chunk_count: 5
+    status: succeeded
+    retries: 0
+    submitted_at: 2026-12-21T19:18:27.884Z
+    updated_at: 2026-12-21T19:21:43.451Z
+    completed_at: 2026-12-21T19:21:43.451Z
+  - key: risky-business:risky-business-RB840:20260603:https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RB840.mp3:mimo:2026-12-21T19:18:27.884Z:chunk:3
+    parent_key: risky-business:risky-business-RB840:20260603:https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RB840.mp3
+    attempt_key: risky-business:risky-business-RB840:20260603:https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RB840.mp3:mimo:2026-12-21T19:18:27.884Z
+    provider: mimo
+    id: risky-business-RB840
+    source: risky-business
+    title: "Risky Business #840 -- Microsoft walks back researcher threats"
+    audio_url: https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RB840.mp3
+    task_id: 0d930864-7c77-4c30-9fe4-944998deedbf_2twfkjg7yzfrxqhe68_57b7d908c38f42d6a5487d69f6cd2119
+    submission_mode: data_uri
+    chunk_index: 3
+    chunk_count: 5
+    status: succeeded
+    retries: 0
+    submitted_at: 2026-12-21T19:18:27.884Z
+    updated_at: 2026-12-21T19:22:51.861Z
+    completed_at: 2026-12-21T19:22:51.861Z
+  - key: risky-business:risky-business-RB840:20260603:https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RB840.mp3:mimo:2026-12-21T19:18:27.884Z:chunk:4
+    parent_key: risky-business:risky-business-RB840:20260603:https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RB840.mp3
+    attempt_key: risky-business:risky-business-RB840:20260603:https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RB840.mp3:mimo:2026-12-21T19:18:27.884Z
+    provider: mimo
+    id: risky-business-RB840
+    source: risky-business
+    title: "Risky Business #840 -- Microsoft walks back researcher threats"
+    audio_url: https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RB840.mp3
+    task_id: 9622c22a-499a-498e-b475-f16a63a45cf7_2sn0cjg7yzjf9mqzgg_c04f87c68c794c5db4be2fbacbaa3424
+    submission_mode: data_uri
+    chunk_index: 4
+    chunk_count: 5
+    status: succeeded
+    retries: 0
+    submitted_at: 2026-12-21T19:18:27.884Z
+    updated_at: 2026-12-21T19:23:27.226Z
+    completed_at: 2026-12-21T19:23:27.226Z
+  - key: risky-business:risky-business-RB838:20260520:https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RB838.mp3:mimo:2026-12-21T19:23:27.644Z:chunk:0
+    parent_key: risky-business:risky-business-RB838:20260520:https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RB838.mp3
+    attempt_key: risky-business:risky-business-RB838:20260520:https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RB838.mp3:mimo:2026-12-21T19:23:27.644Z
+    provider: mimo
+    id: risky-business-RB838
+    source: risky-business
+    title: "Risky Business #838 -- GitHub investigates possible breach"
+    audio_url: https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RB838.mp3
+    task_id: 46a46a68-4211-46ef-9129-660993ad1cbd_2twknmg7yzm2v5s000_f6852649f3f44dac9aaf8ec43313713b
+    submission_mode: data_uri
+    chunk_index: 0
+    chunk_count: 5
+    status: succeeded
+    retries: 0
+    submitted_at: 2026-12-21T19:23:27.644Z
+    updated_at: 2026-12-21T19:25:19.804Z
+    completed_at: 2026-12-21T19:25:19.804Z
+  - key: risky-business:risky-business-RB838:20260520:https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RB838.mp3:mimo:2026-12-21T19:23:27.644Z:chunk:1
+    parent_key: risky-business:risky-business-RB838:20260520:https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RB838.mp3
+    attempt_key: risky-business:risky-business-RB838:20260520:https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RB838.mp3:mimo:2026-12-21T19:23:27.644Z
+    provider: mimo
+    id: risky-business-RB838
+    source: risky-business
+    title: "Risky Business #838 -- GitHub investigates possible breach"
+    audio_url: https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RB838.mp3
+    task_id: 89c00b4a-2992-4230-9a77-62caa1f0f1ea_2twgepg7yzrcv8c3cw_97bdc174ae294004b329f6289ba59e28
+    submission_mode: data_uri
+    chunk_index: 1
+    chunk_count: 5
+    status: succeeded
+    retries: 0
+    submitted_at: 2026-12-21T19:23:27.644Z
+    updated_at: 2026-12-21T19:26:51.523Z
+    completed_at: 2026-12-21T19:26:51.523Z
+  - key: risky-business:risky-business-RB838:20260520:https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RB838.mp3:mimo:2026-12-21T19:23:27.644Z:chunk:2
+    parent_key: risky-business:risky-business-RB838:20260520:https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RB838.mp3
+    attempt_key: risky-business:risky-business-RB838:20260520:https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RB838.mp3:mimo:2026-12-21T19:23:27.644Z
+    provider: mimo
+    id: risky-business-RB838
+    source: risky-business
+    title: "Risky Business #838 -- GitHub investigates possible breach"
+    audio_url: https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RB838.mp3
+    task_id: 46168aa7-84d0-4222-8ebe-3c5213603ff2_2twospg7yzw9iwshkw_9f6b67db8229436c9f269c39ec502d70
+    submission_mode: data_uri
+    chunk_index: 2
+    chunk_count: 5
+    status: succeeded
+    retries: 0
+    submitted_at: 2026-12-21T19:23:27.644Z
+    updated_at: 2026-12-21T19:27:51.150Z
+    completed_at: 2026-12-21T19:27:51.150Z
+  - key: risky-business:risky-business-RB838:20260520:https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RB838.mp3:mimo:2026-12-21T19:23:27.644Z:chunk:3
+    parent_key: risky-business:risky-business-RB838:20260520:https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RB838.mp3
+    attempt_key: risky-business:risky-business-RB838:20260520:https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RB838.mp3:mimo:2026-12-21T19:23:27.644Z
+    provider: mimo
+    id: risky-business-RB838
+    source: risky-business
+    title: "Risky Business #838 -- GitHub investigates possible breach"
+    audio_url: https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RB838.mp3
+    task_id: a4ab1439-e2ad-46ab-a0fc-69d2f35b83ee_2twpa3g7yzzget4d1c_de6ce58318684e25b1ec7e9e89ea8cf4
+    submission_mode: data_uri
+    chunk_index: 3
+    chunk_count: 5
+    status: succeeded
+    retries: 0
+    submitted_at: 2026-12-21T19:23:27.644Z
+    updated_at: 2026-12-21T19:29:11.078Z
+    completed_at: 2026-12-21T19:29:11.078Z
+  - key: risky-business:risky-business-RB838:20260520:https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RB838.mp3:mimo:2026-12-21T19:23:27.644Z:chunk:4
+    parent_key: risky-business:risky-business-RB838:20260520:https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RB838.mp3
+    attempt_key: risky-business:risky-business-RB838:20260520:https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RB838.mp3:mimo:2026-12-21T19:23:27.644Z
+    provider: mimo
+    id: risky-business-RB838
+    source: risky-business
+    title: "Risky Business #838 -- GitHub investigates possible breach"
+    audio_url: https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RB838.mp3
+    task_id: 2446192b-1181-4cc3-99fc-e4117f359a5b_2twknmg7z03pa3dzi8_294207b73850461aa148dfa196d5e3d7
+    submission_mode: data_uri
+    chunk_index: 4
+    chunk_count: 5
+    status: succeeded
+    retries: 0
+    submitted_at: 2026-12-21T19:23:27.644Z
+    updated_at: 2026-12-21T19:29:27.147Z
+    completed_at: 2026-12-21T19:29:27.147Z
+  - key: risky-business:risky-business-RB837:20260513:https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RB837.mp3:mimo:2026-12-21T19:29:27.565Z:chunk:0
+    parent_key: risky-business:risky-business-RB837:20260513:https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RB837.mp3
+    attempt_key: risky-business:risky-business-RB837:20260513:https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RB837.mp3:mimo:2026-12-21T19:29:27.565Z
+    provider: mimo
+    id: risky-business-RB837
+    source: risky-business
+    title: "Risky Business #837 -- GitHub Actions footgun claims TanStack"
+    audio_url: https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RB837.mp3
+    task_id: 938f1502-cabd-46be-b0e0-f19a6baab047_2twmszg7z05cuwnnr4_c0773436febc4486a15b4972271bc17e
+    submission_mode: data_uri
+    chunk_index: 0
+    chunk_count: 5
+    status: succeeded
+    retries: 0
+    submitted_at: 2026-12-21T19:29:27.565Z
+    updated_at: 2026-12-21T19:31:05.851Z
+    completed_at: 2026-12-21T19:31:05.851Z
+  - key: risky-business:risky-business-RB837:20260513:https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RB837.mp3:mimo:2026-12-21T19:29:27.565Z:chunk:1
+    parent_key: risky-business:risky-business-RB837:20260513:https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RB837.mp3
+    attempt_key: risky-business:risky-business-RB837:20260513:https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RB837.mp3:mimo:2026-12-21T19:29:27.565Z
+    provider: mimo
+    id: risky-business-RB837
+    source: risky-business
+    title: "Risky Business #837 -- GitHub Actions footgun claims TanStack"
+    audio_url: https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RB837.mp3
+    task_id: ebdc7474-f42a-43e0-8a19-6770b3c10b46_2twpa3g7z09vl83cw0_4f6d63c27c99490788ac31057aca89e7
+    submission_mode: data_uri
+    chunk_index: 1
+    chunk_count: 5
+    status: succeeded
+    retries: 0
+    submitted_at: 2026-12-21T19:29:27.565Z
+    updated_at: 2026-12-21T19:32:08.782Z
+    completed_at: 2026-12-21T19:32:08.782Z
+  - key: risky-business:risky-business-RB837:20260513:https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RB837.mp3:mimo:2026-12-21T19:29:27.565Z:chunk:2
+    parent_key: risky-business:risky-business-RB837:20260513:https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RB837.mp3
+    attempt_key: risky-business:risky-business-RB837:20260513:https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RB837.mp3:mimo:2026-12-21T19:29:27.565Z
+    provider: mimo
+    id: risky-business-RB837
+    source: risky-business
+    title: "Risky Business #837 -- GitHub Actions footgun claims TanStack"
+    audio_url: https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RB837.mp3
+    task_id: f1280d0f-e2ce-4112-897f-2db36ea831a7_2twgepg7z0d8vynw1s_b7445ff991c841389398465368e003a8
+    submission_mode: data_uri
+    chunk_index: 2
+    chunk_count: 5
+    status: succeeded
+    retries: 0
+    submitted_at: 2026-12-21T19:29:27.565Z
+    updated_at: 2026-12-21T19:33:42.726Z
+    completed_at: 2026-12-21T19:33:42.726Z
+  - key: risky-business:risky-business-RB837:20260513:https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RB837.mp3:mimo:2026-12-21T19:29:27.565Z:chunk:3
+    parent_key: risky-business:risky-business-RB837:20260513:https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RB837.mp3
+    attempt_key: risky-business:risky-business-RB837:20260513:https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RB837.mp3:mimo:2026-12-21T19:29:27.565Z
+    provider: mimo
+    id: risky-business-RB837
+    source: risky-business
+    title: "Risky Business #837 -- GitHub Actions footgun claims TanStack"
+    audio_url: https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RB837.mp3
+    task_id: 843dd81e-eeeb-41fa-80fb-b2454b45de2c_2twhx5g7z0i9v0ycjk_da549d1168f047aeaeaf87c930b3dd68
+    submission_mode: data_uri
+    chunk_index: 3
+    chunk_count: 5
+    status: succeeded
+    retries: 0
+    submitted_at: 2026-12-21T19:29:27.565Z
+    updated_at: 2026-12-21T19:35:08.664Z
+    completed_at: 2026-12-21T19:35:08.664Z
+  - key: risky-business:risky-business-RB837:20260513:https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RB837.mp3:mimo:2026-12-21T19:29:27.565Z:chunk:4
+    parent_key: risky-business:risky-business-RB837:20260513:https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RB837.mp3
+    attempt_key: risky-business:risky-business-RB837:20260513:https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RB837.mp3:mimo:2026-12-21T19:29:27.565Z
+    provider: mimo
+    id: risky-business-RB837
+    source: risky-business
+    title: "Risky Business #837 -- GitHub Actions footgun claims TanStack"
+    audio_url: https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RB837.mp3
+    task_id: 2b133e2b-4825-4e27-9cfe-8358c2eb73e9_2sn20jg7z0mup3ow74_40d2e750a2ba4fc7a38721373dae278a
+    submission_mode: data_uri
+    chunk_index: 4
+    chunk_count: 5
+    status: succeeded
+    retries: 0
+    submitted_at: 2026-12-21T19:29:27.565Z
+    updated_at: 2026-12-21T19:35:49.290Z
+    completed_at: 2026-12-21T19:35:49.290Z
+  - key: risky-business:risky-business-RB836:20260506:https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RB836.mp3:mimo:2026-12-21T19:35:49.777Z:chunk:0
+    parent_key: risky-business:risky-business-RB836:20260506:https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RB836.mp3
+    attempt_key: risky-business:risky-business-RB836:20260506:https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RB836.mp3:mimo:2026-12-21T19:35:49.777Z
+    provider: mimo
+    id: risky-business-RB836
+    source: risky-business
+    title: "Risky Business #836 -- You can&apos;t patch the bugpocalypse"
+    audio_url: https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RB836.mp3
+    task_id: 36cb58f6-c056-49bd-a1eb-e617c77219d1_2rzh48g7z0ptfyicxs_f2488624b918454db1101a48bdec7799
+    submission_mode: data_uri
+    chunk_index: 0
+    chunk_count: 5
+    status: succeeded
+    retries: 0
+    submitted_at: 2026-12-21T19:35:49.777Z
+    updated_at: 2026-12-21T19:37:36.209Z
+    completed_at: 2026-12-21T19:37:36.209Z
+  - key: risky-business:risky-business-RB836:20260506:https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RB836.mp3:mimo:2026-12-21T19:35:49.777Z:chunk:1
+    parent_key: risky-business:risky-business-RB836:20260506:https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RB836.mp3
+    attempt_key: risky-business:risky-business-RB836:20260506:https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RB836.mp3:mimo:2026-12-21T19:35:49.777Z
+    provider: mimo
+    id: risky-business-RB836
+    source: risky-business
+    title: "Risky Business #836 -- You can&apos;t patch the bugpocalypse"
+    audio_url: https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RB836.mp3
+    task_id: e964ba81-ce77-4e8b-9b06-48e492105c15_2smzo0g7z0uruvopvk_2571a7607cbd46148463c8a03cc79360
+    submission_mode: data_uri
+    chunk_index: 1
+    chunk_count: 5
+    status: succeeded
+    retries: 0
+    submitted_at: 2026-12-21T19:35:49.777Z
+    updated_at: 2026-12-21T19:39:10.126Z
+    completed_at: 2026-12-21T19:39:10.126Z
+  - key: risky-business:risky-business-RB836:20260506:https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RB836.mp3:mimo:2026-12-21T19:35:49.777Z:chunk:2
+    parent_key: risky-business:risky-business-RB836:20260506:https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RB836.mp3
+    attempt_key: risky-business:risky-business-RB836:20260506:https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RB836.mp3:mimo:2026-12-21T19:35:49.777Z
+    provider: mimo
+    id: risky-business-RB836
+    source: risky-business
+    title: "Risky Business #836 -- You can&apos;t patch the bugpocalypse"
+    audio_url: https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RB836.mp3
+    task_id: 5e3cad9e-91ee-4dc0-a6ab-5e9f4ef0b466_2tvrmsg7z0zspl3q4g_651f5dc6a7294c98b95223a8d619d9cc
+    submission_mode: data_uri
+    chunk_index: 2
+    chunk_count: 5
+    status: succeeded
+    retries: 0
+    submitted_at: 2026-12-21T19:35:49.777Z
+    updated_at: 2026-12-21T19:40:38.064Z
+    completed_at: 2026-12-21T19:40:38.064Z
+  - key: risky-business:risky-business-RB836:20260506:https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RB836.mp3:mimo:2026-12-21T19:35:49.777Z:chunk:3
+    parent_key: risky-business:risky-business-RB836:20260506:https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RB836.mp3
+    attempt_key: risky-business:risky-business-RB836:20260506:https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RB836.mp3:mimo:2026-12-21T19:35:49.777Z
+    provider: mimo
+    id: risky-business-RB836
+    source: risky-business
+    title: "Risky Business #836 -- You can&apos;t patch the bugpocalypse"
+    audio_url: https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RB836.mp3
+    task_id: 01f616e4-2381-4e3f-9f6b-4d9a6b61056c_2twg7pg7z14i54bmrk_dfeaf617d4b545c697842510df070096
+    submission_mode: data_uri
+    chunk_index: 3
+    chunk_count: 5
+    status: succeeded
+    retries: 0
+    submitted_at: 2026-12-21T19:35:49.777Z
+    updated_at: 2026-12-21T19:41:52.983Z
+    completed_at: 2026-12-21T19:41:52.983Z
+  - key: risky-business:risky-business-RB836:20260506:https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RB836.mp3:mimo:2026-12-21T19:35:49.777Z:chunk:4
+    parent_key: risky-business:risky-business-RB836:20260506:https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RB836.mp3
+    attempt_key: risky-business:risky-business-RB836:20260506:https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RB836.mp3:mimo:2026-12-21T19:35:49.777Z
+    provider: mimo
+    id: risky-business-RB836
+    source: risky-business
+    title: "Risky Business #836 -- You can&apos;t patch the bugpocalypse"
+    audio_url: https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RB836.mp3
+    task_id: 83840fc2-1f74-44e4-9947-63ea00882720_2sn1tgg7z18he2rrwg_321096b0db19497a99efbc1b886cba0c
+    submission_mode: data_uri
+    chunk_index: 4
+    chunk_count: 5
+    status: succeeded
+    retries: 0
+    submitted_at: 2026-12-21T19:35:49.777Z
+    updated_at: 2026-12-21T19:42:05.845Z
+    completed_at: 2026-12-21T19:42:05.845Z
+  - key: risky-business:risky-business-RB835:20260429:https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RB835.mp3:mimo:2026-12-21T19:42:06.230Z:chunk:0
+    parent_key: risky-business:risky-business-RB835:20260429:https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RB835.mp3
+    attempt_key: risky-business:risky-business-RB835:20260429:https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RB835.mp3:mimo:2026-12-21T19:42:06.230Z
+    provider: mimo
+    id: risky-business-RB835
+    source: risky-business
+    title: "Risky Business #835 -- Why the Fast16 malware is badass"
+    audio_url: https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RB835.mp3
+    task_id: 061eafe7-85ff-4108-a819-296321bf674d_2twn60g7z19yv6k9og_85894114f23f410b9e7cd7060fa12ade
+    submission_mode: data_uri
+    chunk_index: 0
+    chunk_count: 5
+    status: succeeded
+    retries: 0
+    submitted_at: 2026-12-21T19:42:06.230Z
+    updated_at: 2026-12-21T19:43:51.324Z
+    completed_at: 2026-12-21T19:43:51.324Z
+  - key: risky-business:risky-business-RB835:20260429:https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RB835.mp3:mimo:2026-12-21T19:42:06.230Z:chunk:1
+    parent_key: risky-business:risky-business-RB835:20260429:https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RB835.mp3
+    attempt_key: risky-business:risky-business-RB835:20260429:https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RB835.mp3:mimo:2026-12-21T19:42:06.230Z
+    provider: mimo
+    id: risky-business-RB835
+    source: risky-business
+    title: "Risky Business #835 -- Why the Fast16 malware is badass"
+    audio_url: https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RB835.mp3
+    task_id: bc2cfe5b-1190-4be5-976f-6326f5cbac2b_2twegrg7z1eun5pd6o_aa335b2d073b4162bb8e3524155cd095
+    submission_mode: data_uri
+    chunk_index: 1
+    chunk_count: 5
+    status: succeeded
+    retries: 0
+    submitted_at: 2026-12-21T19:42:06.230Z
+    updated_at: 2026-12-21T19:45:04.974Z
+    completed_at: 2026-12-21T19:45:04.974Z
+  - key: risky-business:risky-business-RB835:20260429:https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RB835.mp3:mimo:2026-12-21T19:42:06.230Z:chunk:2
+    parent_key: risky-business:risky-business-RB835:20260429:https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RB835.mp3
+    attempt_key: risky-business:risky-business-RB835:20260429:https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RB835.mp3:mimo:2026-12-21T19:42:06.230Z
+    provider: mimo
+    id: risky-business-RB835
+    source: risky-business
+    title: "Risky Business #835 -- Why the Fast16 malware is badass"
+    audio_url: https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RB835.mp3
+    task_id: 96ecd4aa-f595-4e84-abe6-3e8772a630a2_2sn21eg7z1isj6fshs_3552e090629e4a15821b41aba164c769
+    submission_mode: data_uri
+    chunk_index: 2
+    chunk_count: 5
+    status: succeeded
+    retries: 0
+    submitted_at: 2026-12-21T19:42:06.230Z
+    updated_at: 2026-12-21T19:46:01.116Z
+    completed_at: 2026-12-21T19:46:01.116Z
+  - key: risky-business:risky-business-RB835:20260429:https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RB835.mp3:mimo:2026-12-21T19:42:06.230Z:chunk:3
+    parent_key: risky-business:risky-business-RB835:20260429:https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RB835.mp3
+    attempt_key: risky-business:risky-business-RB835:20260429:https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RB835.mp3:mimo:2026-12-21T19:42:06.230Z
+    provider: mimo
+    id: risky-business-RB835
+    source: risky-business
+    title: "Risky Business #835 -- Why the Fast16 malware is badass"
+    audio_url: https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RB835.mp3
+    task_id: 61ef23ad-5e83-4cf5-abb4-a5d4bec6212f_2smzo0g7z1lss1xm9s_47bf48b7f181468e8b7f2f86196b3314
+    submission_mode: data_uri
+    chunk_index: 3
+    chunk_count: 5
+    status: succeeded
+    retries: 0
+    submitted_at: 2026-12-21T19:42:06.230Z
+    updated_at: 2026-12-21T19:47:33.030Z
+    completed_at: 2026-12-21T19:47:33.030Z
+  - key: risky-business:risky-business-RB835:20260429:https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RB835.mp3:mimo:2026-12-21T19:42:06.230Z:chunk:4
+    parent_key: risky-business:risky-business-RB835:20260429:https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RB835.mp3
+    attempt_key: risky-business:risky-business-RB835:20260429:https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RB835.mp3:mimo:2026-12-21T19:42:06.230Z
+    provider: mimo
+    id: risky-business-RB835
+    source: risky-business
+    title: "Risky Business #835 -- Why the Fast16 malware is badass"
+    audio_url: https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RB835.mp3
+    task_id: 7271730a-8611-47c3-936b-6b3d32e385fa_2twlctg7z1qpak5jwg_ebc73d1640984dd8976bdb960d51daf1
+    submission_mode: data_uri
+    chunk_index: 4
+    chunk_count: 5
+    status: succeeded
+    retries: 0
+    submitted_at: 2026-12-21T19:42:06.230Z
+    updated_at: 2026-12-21T19:48:13.209Z
+    completed_at: 2026-12-21T19:48:13.209Z
+  - key: risky-business:risky-business-RB834:20260422:https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RB834.mp3:mimo:2026-12-21T19:48:13.626Z:chunk:0
+    parent_key: risky-business:risky-business-RB834:20260422:https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RB834.mp3
+    attempt_key: risky-business:risky-business-RB834:20260422:https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RB834.mp3:mimo:2026-12-21T19:48:13.626Z
+    provider: mimo
+    id: risky-business-RB834
+    source: risky-business
+    title: "Risky Business #834 -- Vercel gets owned, Mozilla dumps hundreds of Mythos bugs"
+    audio_url: https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RB834.mp3
+    task_id: 9aec99c4-37c2-4757-a2ed-0b8963d67abc_2twegrg7z1tlrngu80_d643576ed8504058bb8174ca1863ad4c
+    submission_mode: data_uri
+    chunk_index: 0
+    chunk_count: 5
+    status: succeeded
+    retries: 0
+    submitted_at: 2026-12-21T19:48:13.626Z
+    updated_at: 2026-12-21T19:49:52.662Z
+    completed_at: 2026-12-21T19:49:52.662Z
+  - key: risky-business:risky-business-RB834:20260422:https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RB834.mp3:mimo:2026-12-21T19:48:13.626Z:chunk:1
+    parent_key: risky-business:risky-business-RB834:20260422:https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RB834.mp3
+    attempt_key: risky-business:risky-business-RB834:20260422:https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RB834.mp3:mimo:2026-12-21T19:48:13.626Z
+    provider: mimo
+    id: risky-business-RB834
+    source: risky-business
+    title: "Risky Business #834 -- Vercel gets owned, Mozilla dumps hundreds of Mythos bugs"
+    audio_url: https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RB834.mp3
+    task_id: 517a2e59-f1db-4515-9d35-c837c8d54255_2u54yng7z1y6wr0zr4_b0df5bba5b0b45c0a43921c6c0b72b72
+    submission_mode: data_uri
+    chunk_index: 1
+    chunk_count: 5
+    status: succeeded
+    retries: 0
+    submitted_at: 2026-12-21T19:48:13.626Z
+    updated_at: 2026-12-21T19:51:02.612Z
+    completed_at: 2026-12-21T19:51:02.612Z
+  - key: risky-business:risky-business-RB834:20260422:https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RB834.mp3:mimo:2026-12-21T19:48:13.626Z:chunk:2
+    parent_key: risky-business:risky-business-RB834:20260422:https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RB834.mp3
+    attempt_key: risky-business:risky-business-RB834:20260422:https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RB834.mp3:mimo:2026-12-21T19:48:13.626Z
+    provider: mimo
+    id: risky-business-RB834
+    source: risky-business
+    title: "Risky Business #834 -- Vercel gets owned, Mozilla dumps hundreds of Mythos bugs"
+    audio_url: https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RB834.mp3
+    task_id: 99b46a22-cfb4-47e6-b2cf-d4037918955b_2twegrg7z21xmm5pts_e8c61413b2ab4f6ca019613de22c8bd8
+    submission_mode: data_uri
+    chunk_index: 2
+    chunk_count: 5
+    status: succeeded
+    retries: 0
+    submitted_at: 2026-12-21T19:48:13.626Z
+    updated_at: 2026-12-21T19:52:57.006Z
+    completed_at: 2026-12-21T19:52:57.006Z
+  - key: risky-business:risky-business-RB834:20260422:https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RB834.mp3:mimo:2026-12-21T19:48:13.626Z:chunk:3
+    parent_key: risky-business:risky-business-RB834:20260422:https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RB834.mp3
+    attempt_key: risky-business:risky-business-RB834:20260422:https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RB834.mp3:mimo:2026-12-21T19:48:13.626Z
+    provider: mimo
+    id: risky-business-RB834
+    source: risky-business
+    title: "Risky Business #834 -- Vercel gets owned, Mozilla dumps hundreds of Mythos bugs"
+    audio_url: https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RB834.mp3
+    task_id: 37a26754-16e7-4951-ab89-145df09c112a_2u54j5g7z2821udon4_9cd2e8aa4c9748ce8a35aac8b0e2b8e5
+    submission_mode: data_uri
+    chunk_index: 3
+    chunk_count: 5
+    status: succeeded
+    retries: 0
+    submitted_at: 2026-12-21T19:48:13.626Z
+    updated_at: 2026-12-21T19:54:14.786Z
+    completed_at: 2026-12-21T19:54:14.786Z
+  - key: risky-business:risky-business-RB834:20260422:https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RB834.mp3:mimo:2026-12-21T19:48:13.626Z:chunk:4
+    parent_key: risky-business:risky-business-RB834:20260422:https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RB834.mp3
+    attempt_key: risky-business:risky-business-RB834:20260422:https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RB834.mp3:mimo:2026-12-21T19:48:13.626Z
+    provider: mimo
+    id: risky-business-RB834
+    source: risky-business
+    title: "Risky Business #834 -- Vercel gets owned, Mozilla dumps hundreds of Mythos bugs"
+    audio_url: https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RB834.mp3
+    task_id: 473dae2e-27f2-47da-b2c7-567286ae4bbf_2u52azg7z2c5z685j4_1ee650a5707940cd9a6877eead9531d7
+    submission_mode: data_uri
+    chunk_index: 4
+    chunk_count: 5
+    status: succeeded
+    retries: 0
+    submitted_at: 2026-12-21T19:48:13.626Z
+    updated_at: 2026-12-21T19:54:18.869Z
+    completed_at: 2026-12-21T19:54:18.869Z
+  - key: risky-business:risky-business-RB833:20260415:https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RB833.mp3:mimo:2026-12-21T19:54:19.264Z:chunk:0
+    parent_key: risky-business:risky-business-RB833:20260415:https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RB833.mp3
+    attempt_key: risky-business:risky-business-RB833:20260415:https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RB833.mp3:mimo:2026-12-21T19:54:19.264Z
+    provider: mimo
+    id: risky-business-RB833
+    source: risky-business
+    title: "Risky Business #833 -- The Great Mythos Freakout of 2026"
+    audio_url: https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RB833.mp3
+    task_id: af7e603a-12e7-4c69-9aee-c0606985a724_2rzk16g7z2d67nwagw_f77760addeac48559bd76c9375fc2607
+    submission_mode: data_uri
+    chunk_index: 0
+    chunk_count: 4
+    status: succeeded
+    retries: 0
+    submitted_at: 2026-12-21T19:54:19.264Z
+    updated_at: 2026-12-21T19:56:22.921Z
+    completed_at: 2026-12-21T19:56:22.921Z
+  - key: risky-business:risky-business-RB833:20260415:https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RB833.mp3:mimo:2026-12-21T19:54:19.264Z:chunk:1
+    parent_key: risky-business:risky-business-RB833:20260415:https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RB833.mp3
+    attempt_key: risky-business:risky-business-RB833:20260415:https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RB833.mp3:mimo:2026-12-21T19:54:19.264Z
+    provider: mimo
+    id: risky-business-RB833
+    source: risky-business
+    title: "Risky Business #833 -- The Great Mythos Freakout of 2026"
+    audio_url: https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RB833.mp3
+    task_id: 988aeed3-bce9-4883-98dd-ece709b64a18_2sn1tgg7z2j2umig3k_40dc9c6da4f14478bc2a834fbc3a5d6b
+    submission_mode: data_uri
+    chunk_index: 1
+    chunk_count: 4
+    status: succeeded
+    retries: 0
+    submitted_at: 2026-12-21T19:54:19.264Z
+    updated_at: 2026-12-21T19:57:38.572Z
+    completed_at: 2026-12-21T19:57:38.572Z
+  - key: risky-business:risky-business-RB833:20260415:https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RB833.mp3:mimo:2026-12-21T19:54:19.264Z:chunk:2
+    parent_key: risky-business:risky-business-RB833:20260415:https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RB833.mp3
+    attempt_key: risky-business:risky-business-RB833:20260415:https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RB833.mp3:mimo:2026-12-21T19:54:19.264Z
+    provider: mimo
+    id: risky-business-RB833
+    source: risky-business
+    title: "Risky Business #833 -- The Great Mythos Freakout of 2026"
+    audio_url: https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RB833.mp3
+    task_id: 5864bf24-a0bf-4195-a2a9-7497c95bb342_2twc9ig7z2n4npyk8w_82d4219751114d9b8ec75d25bf52c0d9
+    submission_mode: data_uri
+    chunk_index: 2
+    chunk_count: 4
+    status: succeeded
+    retries: 0
+    submitted_at: 2026-12-21T19:54:19.264Z
+    updated_at: 2026-12-21T19:58:41.135Z
+    completed_at: 2026-12-21T19:58:41.135Z
+  - key: risky-business:risky-business-RB833:20260415:https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RB833.mp3:mimo:2026-12-21T19:54:19.264Z:chunk:3
+    parent_key: risky-business:risky-business-RB833:20260415:https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RB833.mp3
+    attempt_key: risky-business:risky-business-RB833:20260415:https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RB833.mp3:mimo:2026-12-21T19:54:19.264Z
+    provider: mimo
+    id: risky-business-RB833
+    source: risky-business
+    title: "Risky Business #833 -- The Great Mythos Freakout of 2026"
+    audio_url: https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RB833.mp3
+    task_id: 348bf17c-c1f5-48b8-9e98-d05f478b2651_2u52azg7z2qh9eo4qo_8739296d1d6644578da44edb082224d0
+    submission_mode: data_uri
+    chunk_index: 3
+    chunk_count: 4
+    status: succeeded
+    retries: 0
+    submitted_at: 2026-12-21T19:54:19.264Z
+    updated_at: 2026-12-21T19:59:59.667Z
+    completed_at: 2026-12-21T19:59:59.667Z

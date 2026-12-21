@@ -1,11 +1,11 @@
 source: lex-fridman
-refreshed_at: 2026-12-21T03:03:28.306Z
+refreshed_at: 2026-12-21T18:07:22.477Z
 min_duration: 3600
 min_date: "20260101"
 total_candidates: 13
 done: 12
 pending: 0
-needs_transcript: 1
+needs_transcript: 0
 transcribing: 0
 transcribe_failed: 0
 downloaded: 0
@@ -20,8 +20,12 @@ episodes:
     url: https://lexfridman.com/boris-cherny-katelyn-lesse/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=boris-cherny-katelyn-lesse
     audio_url: https://media.blubrry.com/takeituneasy/ins.blubrry.com/takeituneasy/lex_ai_boris_cherny_katelyn_lesse.mp3
     image: https://lexfridman.com/wordpress/wp-content/uploads/powerpress/lex_fridman_podcast_cover_3000.jpg
-    status: needs_transcript
+    status: failed
     priority: 1
+    transcript_provider: mimo
+    transcript_submitted_at: 2026-12-21T18:39:44.441Z
+    transcript_job_id: mimo:p-7849:0:2026-12-21T18:39:44.441Z,f11805d3-f61a-4cdb-b4d1-2a925d9b03ab_2sn1tgg7yvr6fbln9c_326ddf4a43fb4e1f9364a6cd91f22687,11f5bd4e-f65f-4b00-9c38-35b770c24d9c_2twlctg7yvvqxd38qo_371992ed1dd5447c97cbebc1e12a74d9,fc42af07-37a9-4d3d-8156-1d54014f499c_2u54ocg7yw1u0sj2m8_812ea83a417642e4ab3ddc14d553f9fd,ed3781ae-2f51-4fb9-9f11-51d64a93c50e_2sn1mvg7yw6affzkzk_4a54eb13e44844e7a1d4d3cf1baf62ae,a922df45-3a72-44a3-b923-bb763450d922_2smzo0g7ywagsh651c_9edda5fc0f11406b93001cdfcb99bf62,2afc323c-cdb4-4bd9-80cb-38d0a8834a61_2twt9wg7ywfdjj3ls0_1b703b53ac6b49158b7dc175e2ff932b,16aee40c-8961-4bee-823f-f7f806fd0238_2twat5g7ywiosrh5a8_061e7bed9e1d45379ca63bc172946922,035a6100-e666-465c-b5bf-8ca8a51e7bfe_2twdkgg7ywn8ezrrpc_c2c35fa39e5c460a9506ef83f115b2f0,0423e75b-a13d-4aaf-987b-26ac73331eb3_2twat5g7ywt3xl0h6o_2595e316085b468d80505c7b2426e447,4b25a830-b9b5-4933-88b8-9fe4e8d406ea_2smzo0g7ywxdm650jk_d84dc007773e4a84ba75169c6a44cd27
+    transcript_completed_at: 2026-12-21T18:54:38.569Z
   - id: p-7841
     guid: https://lexfridman.com/?p=7841
     title: "#506 – Threat of Superintelligent AI and the Future of Human Civilization"
