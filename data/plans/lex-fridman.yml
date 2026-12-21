@@ -1,15 +1,27 @@
 source: lex-fridman
-refreshed_at: 2026-12-20T18:07:58.906Z
+refreshed_at: 2026-12-21T03:03:28.306Z
 min_duration: 3600
 min_date: "20260101"
-total_candidates: 12
+total_candidates: 13
 done: 12
 pending: 0
-needs_transcript: 0
+needs_transcript: 1
 transcribing: 0
 transcribe_failed: 0
 downloaded: 0
 episodes:
+  - id: p-7849
+    guid: https://lexfridman.com/?p=7849
+    title: "#507 – Anthropic, Claude, Claude Code, AI Agents &#038; the Future of Programming"
+    duration: 9626
+    published: Sun, 20 Dec 2026 22:41:25 +0000
+    published_sort: "20261220"
+    first_seen_at: 2026-12-21T03:03:28.306Z
+    url: https://lexfridman.com/boris-cherny-katelyn-lesse/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=boris-cherny-katelyn-lesse
+    audio_url: https://media.blubrry.com/takeituneasy/ins.blubrry.com/takeituneasy/lex_ai_boris_cherny_katelyn_lesse.mp3
+    image: https://lexfridman.com/wordpress/wp-content/uploads/powerpress/lex_fridman_podcast_cover_3000.jpg
+    status: needs_transcript
+    priority: 1
   - id: p-7841
     guid: https://lexfridman.com/?p=7841
     title: "#506 – Threat of Superintelligent AI and the Future of Human Civilization"

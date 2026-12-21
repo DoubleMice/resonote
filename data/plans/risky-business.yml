@@ -1,5 +1,5 @@
 source: risky-business
-refreshed_at: 2026-12-20T18:07:58.826Z
+refreshed_at: 2026-12-21T03:03:28.246Z
 min_duration: 900
 min_date: "20260101"
 total_candidates: 49
@@ -555,8 +555,8 @@ episodes:
     status: pending
     priority: 1
     transcript_provider: mimo
-    transcript_submitted_at: 2026-12-20T18:16:32.360Z
     transcript_job_id: 58405249-8076-4b13-844f-ce63ac347294_2twospg7v96zw55urk_91cb5d198624495eb0aa9b5440123279,6d2b10db-24e4-487c-8fb4-ccbde48c1f98_2twhx5g7v9bzepm48w_43001e8515c145e4a4350fefb32df2db,7509693c-7b7f-43ae-bb3e-a4d99a4747be_2sn0cjg7v9h14rj5z4_b7ae82319e964cafa7b366d69b553711,62efd7a8-a9ab-4b14-a466-de94b8da2a55_2u54yng7v9l0k4zsow_c31e9c4e44a443c4b90f18cbf5e56d86
+    transcript_submitted_at: 2026-12-20T18:16:32.360Z
     transcript_completed_at: 2026-12-20T18:22:34.578Z
   - id: risky-business-RB852
     guid: https://risky.biz/RB852/
@@ -587,8 +587,8 @@ episodes:
     status: pending
     priority: 1
     transcript_provider: mimo
-    transcript_submitted_at: 2026-12-20T18:22:35.207Z
     transcript_job_id: e0bcf51e-a3d9-49c0-89b1-7693b00191f5_2rzh48g7v9qj03vocg_8da975f68c884e28b210ec8c446ad788,5ffb675d-cdbd-4f2d-8db0-af06d52f17c6_2twdkgg7v9v53faneo_0322924543504e0da51a4354478ca568,8bec6799-1c67-4862-acdb-add4aa223d19_2tvup9g7va0bfmpg5c_885a84a04c3b4d85b9f6e4031f47ab18,b59e9be2-007c-4844-b410-9d37283a5428_2tvli5g7va4y4cmo74_8f3ac0274c794dce887702a42453c972,9c4e2f97-e5a4-4b5e-bf81-1b5c4f6175da_2sn21eg7vaa84g1534_b150fa56ced2483cbfef4e4289115319
+    transcript_submitted_at: 2026-12-20T18:22:35.207Z
     transcript_completed_at: 2026-12-20T18:29:20.347Z
   - id: risky-business-RB851
     guid: https://risky.biz/RB851/
@@ -619,8 +619,8 @@ episodes:
     status: pending
     priority: 1
     transcript_provider: mimo
-    transcript_submitted_at: 2026-12-20T18:29:20.964Z
     transcript_job_id: 8069c934-20f9-48a5-b7f9-921f7b2432a1_2rzh5qg7vac60ryyv4_c979b18f79ac4cd7acac2a4a53bc8f95,30dba5c4-94c2-48cb-8525-644854e8886e_2rzh5qg7vagvogp3wg_9a2322037e3f4b2d8f3cd021d0d46343,fb680d11-90b8-420a-a83e-f7b4e156a4ff_2rzk16g7vam5s6pc74_b39702c6797941f78bfbaea80ffc0e0a,eb22c61a-ffa5-48f8-9107-49e41b8948fd_2twegrg7varhgjwq9s_54d7a632dd634e269f105423aab2ea8c
+    transcript_submitted_at: 2026-12-20T18:29:20.964Z
     transcript_completed_at: 2026-12-20T18:35:40.204Z
   - id: risky-business-RB850
     guid: https://risky.biz/RB850/
@@ -652,8 +652,8 @@ episodes:
     status: pending
     priority: 1
     transcript_provider: mimo
-    transcript_submitted_at: 2026-12-20T18:35:40.840Z
     transcript_job_id: 55a37540-0314-497b-a411-9098c5f0ca3a_2u532dg7vawnlp3j0g_5e107899cfa24888bfb0ab4c8cda05a3,4eaae88d-33d1-4b0f-a01f-90396d1a9b9b_2rzgw7g7vb1244z08w_1035345bea5b4f9d9d71d05523b05928,529c2b39-a4f5-4c3d-bab7-e08e176a0c6e_2twn60g7vb4ze7xji8_d95ae1c47b2249feb65020436206026a,f073bf26-5152-47d4-aece-d59a42352f4c_2tvoazg7vbacm2vmyo_2ded7b8b05004df4ac5e266910bf6b2f,f3dd46c3-da2e-4833-a723-8272eb8124b4_2twqnqg7vbeyejgmbk_b8d8959af25742e9b8590f91bc1ed698
+    transcript_submitted_at: 2026-12-20T18:35:40.840Z
     transcript_completed_at: 2026-12-20T18:41:56.597Z
   - id: risky-business-RB849
     guid: https://risky.biz/RB849/
@@ -690,8 +690,8 @@ episodes:
     status: pending
     priority: 1
     transcript_provider: mimo
-    transcript_submitted_at: 2026-12-20T18:41:57.173Z
     transcript_job_id: db09dc4e-31a1-4721-a365-6d089bce7433_2u54t6g7vbgmcomozk_35a579a3a0cf492f990d58f0269cc02d,f28a9789-f5fc-4674-aadd-3ab964e39d43_2tvup9g7vbkqi3zeo0_5356ff0043a24414889d05d48395c1fe,ef59b403-75d4-40a2-9f1c-b67f8954d2fc_2u54ocg7vbol6hbw1s_7e20f0aa536142a6a88b83b2ae495eb1,161f3a21-a059-4ae5-a87b-d573554bc02f_2u54j5g7vbt3ty8e80_c318146deb1d4bc8858b87c572530632
+    transcript_submitted_at: 2026-12-20T18:41:57.173Z
     transcript_completed_at: 2026-12-20T18:47:09.739Z
   - id: risky-business-RB848
     guid: https://risky.biz/RB848/
@@ -722,8 +722,8 @@ episodes:
     status: pending
     priority: 1
     transcript_provider: mimo
-    transcript_submitted_at: 2026-12-20T18:47:10.372Z
     transcript_job_id: 819fc186-727e-440a-9dc0-7508d676b148_2twqnqg7vbxfc8epds_408855be6cd14455befeaf2016cb6935,637ed6b5-d57d-4d2f-a38f-cf802dc59c0d_2rzkz5g7vc21yer9q8_07cf5d3278f24264b9d2fbf0c6caf925,d3920610-933f-4e89-a72c-91638e430b94_2tvli5g7vc6y0buo00_a41eb7e50114420d8d4eceeb784435a7,e4915c53-50ec-4a02-b3ec-ab2f10bb37d2_2twi33g7vcbnk5io74_e4f8805c0474442eaa9460b628752adc
+    transcript_submitted_at: 2026-12-20T18:47:10.372Z
     transcript_completed_at: 2026-12-20T18:53:00.483Z
   - id: risky-business-RB847
     guid: https://risky.biz/RB847/
@@ -754,8 +754,8 @@ episodes:
     status: pending
     priority: 1
     transcript_provider: mimo
-    transcript_submitted_at: 2026-12-20T18:53:01.112Z
     transcript_job_id: 88ae1f7e-d13d-4327-852f-5aeb53c6ed21_2twqnqg7vcgaakcb9c_c4f147b10b684e7995cfc8bc45a1a128,aa91f95f-3675-40cb-851b-1134e00a20b2_2sn21eg7vckb1hd88w_7845df7cdcdf47faa61d4a3739ffbd34,e20f053a-9b25-4c4b-b236-8acdcc63e2a9_2twdp7g7vcqb2x5e68_c2df11924610482296012bd419c06c7e,327f8a11-48ee-4f35-a277-3f1686e87e71_2sn1tgg7vctc7wpx4w_b7e1cc3e032d4015bb39310fcdb07dea,dfeadd90-a867-4d85-92b4-03e37eae50c0_2twegrg7vcx63fvda8_dd7f6e17b76c4d25b87472f18cbfd06c
+    transcript_submitted_at: 2026-12-20T18:53:01.112Z
     transcript_completed_at: 2026-12-20T18:59:27.174Z
   - id: risky-business-RB846
     guid: https://risky.biz/RB846/
@@ -786,8 +786,8 @@ episodes:
     status: pending
     priority: 1
     transcript_provider: mimo
-    transcript_submitted_at: 2026-12-20T18:59:27.795Z
     transcript_job_id: 8873c1e5-8ecb-42c2-a1e8-2f51c7bccc14_2twi33g7vd0ymja7ls_9e8d0484f00848878ccd92ff903203ac,b1edd4c4-051a-49f3-963e-bb5a476f59e1_2sn0cjg7vd5fc19ts0_e2867b9635714d37ba8514fcf29904ac,d75aa689-cf38-4121-b000-c9b0db6df041_2smzo0g7vdb042usxs_474b6147778246e788c7f966857c39a2,b4d32bd7-f409-4d3b-98a3-88cc6faaa52d_2rzh48g7vdeqcfnpj4_d80f49cefdb74d6488ff98a178e7c9f6,45579f9a-7dff-42a0-9077-4690ba236fc5_2twqnqg7vdjp6xyd4w_5fa1e656e3004795a3e8a3a3a340ed80
+    transcript_submitted_at: 2026-12-20T18:59:27.795Z
     transcript_completed_at: 2026-12-20T19:05:52.734Z
   - id: risky-business-RB845
     guid: https://risky.biz/RB845/
@@ -817,8 +817,8 @@ episodes:
     status: pending
     priority: 1
     transcript_provider: mimo
-    transcript_submitted_at: 2026-12-20T19:05:53.322Z
     transcript_job_id: 248e6b94-2c0e-4b22-8f48-3f9d11908c7c_2u539cg7vdlncsofeo_b46b163ddcb049418947d056b526dc03,a4ecf0a1-0ad0-4a4b-bfa9-c119c3665328_2twn60g7vdpnwgcwlc_30cf9dfceae44e0eb7c6d48c068bc882,mimo:risky-business-RB845:2:2026-12-20T19:05:53.322Z,e1d5f876-2e88-4000-90db-5ce54b0c1a8c_2twt9wg7vdvewj5v5s_4d73203bf12e4e42aad740a351529bc6,cf8514c1-64e1-4b98-aad6-d828e535fd2f_2u52azg7vdyty4uhhc_e778eeb922c841eda878d51e2205dea8
+    transcript_submitted_at: 2026-12-20T19:05:53.322Z
     transcript_completed_at: 2026-12-20T19:11:14.335Z
   - id: risky-business-RB844
     guid: https://risky.biz/RB844/
@@ -847,8 +847,8 @@ episodes:
     status: pending
     priority: 1
     transcript_provider: mimo
-    transcript_submitted_at: 2026-12-20T19:11:14.923Z
     transcript_job_id: be24cff7-89cd-4f82-a5b8-9e8e69b8825a_2u526zg7ve2q86nhts_435eb4ccad1f49eeb52955e6475c97ed,6a53104f-2523-46a6-b81b-96cf61bd4a26_2twpa3g7ve785sthxc_965bc1908b9a4834a3aa2affcd3d1395,e6d2a5f2-a1f6-4cc0-ba90-fcdb1a64a501_2u526zg7vebk5sw7wg_88ea49c1f9584c798181d00944a268b5,951587be-8329-43ec-b295-3df44e84a0b2_2twpa3g7veg3s9375s_9c7c0fbb12204ff3af26014490ae3f8b,fd91d3ef-98cb-4e31-a2f3-73b4be2b2fbf_2twpa3g7vekh0nzv9c_f173b4ac44a048329352d09b9ab74c6b
+    transcript_submitted_at: 2026-12-20T19:11:14.923Z
     transcript_completed_at: 2026-12-20T19:17:08.306Z
   - id: risky-business-RB843
     guid: https://risky.biz/RB843/
@@ -879,8 +879,8 @@ episodes:
     status: pending
     priority: 1
     transcript_provider: mimo
-    transcript_submitted_at: 2026-12-20T19:17:08.882Z
     transcript_job_id: 43decd6b-7c6e-41d2-9a9d-460f8a6dac23_2twegrg7velplyez9c_6f56fda4c7a4412a9c6dbf9c220a045c,326f4840-90dc-468b-8a75-fb918eb6ec37_2u54t6g7vepg2j2kn4_0253daf33848450a9a13c01eb7d9cc5c,fabb3ef0-72e2-4df6-b374-bb90612bdb22_2twgepg7vetqogasqo_cf234d63bd8e453cb751320479ff1a7a,mimo:risky-business-RB843:3:2026-12-20T19:17:08.882Z,6d22d047-1873-4ec6-a228-cf457cd8ed0e_2twrdng7vez7mm9r7k_e3db6426de024efdad10f287a110e629
+    transcript_submitted_at: 2026-12-20T19:17:08.882Z
     transcript_completed_at: 2026-12-20T19:21:58.972Z
   - id: risky-business-RB842
     guid: https://risky.biz/RB842/
