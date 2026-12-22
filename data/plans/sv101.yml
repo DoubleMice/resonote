@@ -1,5 +1,5 @@
 source: sv101
-refreshed_at: 2026-12-21T18:07:22.443Z
+refreshed_at: 2026-12-22T03:03:02.822Z
 min_duration: 3600
 min_date: "20260101"
 total_candidates: 9
@@ -167,8 +167,8 @@ episodes:
     status: failed
     priority: 1
     transcript_provider: mimo
-    transcript_submitted_at: 2026-12-21T18:54:38.992Z
     transcript_job_id: c84d34b1-280e-4f6c-8394-b8819afc6e91_2twruzg7yx1qj9epz4_ca9a5722185c4ecba2f4ad24a6d3df69,985f8af7-d300-46c3-a0ef-3abb2610bd92_2twlctg7yx6qgz7vuo_87ea07ce38f4406a976fc40af166a39a,ebb9f79a-8c0d-4d1f-983f-02d7b1a67030_2twbnag7yxcfcu3sao_7f3810457f0d4dabb465cbb2e18405d1,c57d44be-aea3-4ce9-9570-235beff86717_2rzkz5g7yxhjuoaz28_0fdf8c447d444cb4bcdca928bb7d0991,50c45180-fef0-44a5-8b8f-e4d88d914b36_2u54ocg7yxmws4mz9c_caa5d0970ee7417fae4741cb27f7c792,54ec420f-c9aa-4b33-94b0-8392150f5ecd_2rzh5qg7yxrvpk1czk_ae06ed61b75e4752b8981dc551ff89e6,1b7bb4fa-6765-4902-8b3c-c0b14b8224f2_2twdkgg7yxxa0v2adc_8448cb78e703469c9347b4fe01b33ca3
+    transcript_submitted_at: 2026-12-21T18:54:38.992Z
     transcript_completed_at: 2026-12-21T19:04:51.434Z
   - id: 0990e8ed-4754-4506-924b-3008364eeddf
     guid: 0990e8ed-4754-4506-924b-3008364eeddf
