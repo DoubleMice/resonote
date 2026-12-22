@@ -1,11 +1,11 @@
 source: risky-business
-refreshed_at: 2026-12-22T03:03:02.757Z
+refreshed_at: 2026-12-22T18:23:00.500Z
 min_duration: 900
 min_date: "20260101"
 total_candidates: 50
 done: 5
-pending: 28
-needs_transcript: 14
+pending: 39
+needs_transcript: 2
 transcribing: 0
 transcribe_failed: 0
 downloaded: 0
@@ -42,8 +42,12 @@ episodes:
 
 
       This podcast series is produced in partnership with SentinelOne.
-    status: needs_transcript
+    status: failed
     priority: 1
+    transcript_provider: mimo
+    transcript_submitted_at: 2026-12-22T18:23:01.899Z
+    transcript_job_id: 82161e47-dd55-4052-9957-dbaf5e5f3164_2tvup9g82eoalakwlc_f87327e4bb1a4252a2e3d389a853e8b6,eca628b8-eb97-464f-9c97-9193f74b0ad0_2twegrg82es8jhs0sg_c2fb632329ac4a0688ee1fd64b4896d2,86b256ee-dd19-47e6-9c11-32d3f4148946_2rzk16g82ex10u65mo_477b9af67fe1466dafb218bcef17e870,39792945-7647-4172-8efa-9085b5c38518_2rzk16g82f0oz62mf4_fc9dc1e2891343fb904fc4f2ef28ed32
+    transcript_completed_at: 2026-12-22T18:27:13.358Z
   - id: SOAPBOX114
     guid: https://risky.biz/SOAPBOX114/
     title: "Soap Box: AI assistants are being attacked via email"
@@ -1235,8 +1239,12 @@ episodes:
 
 
       This episode is also available on Youtube.
-    status: needs_transcript
+    status: pending
     priority: 1
+    transcript_provider: mimo
+    transcript_submitted_at: 2026-12-22T18:27:13.902Z
+    transcript_job_id: 22769fc1-779d-4410-b460-54e3edb81d65_2twegrg82f1vg14k5c_eb507b6b698e4ea89927d0ae7e3d5434,130b732d-876d-4f63-81b5-8db1300ab6d4_2u54yng82f6xft0wzk_d3f787db60c345bea56014da7972774a,d2f7c0d0-dbf2-4bf6-bc55-8f3160c4a187_2rzh48g82fcaib9wjk_43b75b47faaa4bf7928f8ae29a4aeb1d,09a1392a-ddfc-45e7-a153-e750f0e0b7dc_2sn1yig82fg5uz6vi8_86ec2d26d34e426f97e6f4470cb85c94
+    transcript_completed_at: 2026-12-22T18:32:31.247Z
   - id: risky-business-RB831
     guid: https://risky.biz/RB831/
     title: "Risky Business #831 -- The AI bugpocalypse begins"
@@ -1264,8 +1272,12 @@ episodes:
 
 
       This episode is also available on Youtube.
-    status: needs_transcript
+    status: pending
     priority: 1
+    transcript_provider: mimo
+    transcript_submitted_at: 2026-12-22T18:32:31.856Z
+    transcript_job_id: e4d7f372-9e4f-4c7c-9240-55b3a54d1d83_2twknmg82fiyaio6bk_06f98b47c37d4805bda59159e386dfd5,7f1077c9-bdaf-4af0-891c-434346826cc9_2u54t6g82fnrag4s8w_1237cde2f28c493e82402fc691c3a38d,30ce4da0-5a44-46fc-b174-2a8ab47682ed_2twg7pg82fsm53ufb4_e1055a992e6d4351bc7ce4e41ebbb72b,e35fb39b-c9f2-46ba-8c97-ac0d0ba52e7e_2u54ocg82fyxtoidc0_355d2ddd38bc47cba3b6d60e63831711
+    transcript_completed_at: 2026-12-22T18:38:42.543Z
   - id: risky-business-RB830
     guid: https://risky.biz/RB830/
     title: "Risky Business #830 -- LiteLLM and security scanner supply chains compromised"
@@ -1293,8 +1305,12 @@ episodes:
 
 
       This episode is also available on Youtube.
-    status: needs_transcript
+    status: pending
     priority: 1
+    transcript_provider: mimo
+    transcript_submitted_at: 2026-12-22T18:38:43.152Z
+    transcript_job_id: a48e6bcc-0248-4f9d-9817-0a7e496bc64e_2sn1mvg82g2vl7qz9c_4c175ebdfb884917b941d1fa11e771e1,62c2e341-4635-45c4-a786-e8ed89027cc0_2twat5g82g8chzahvk_288281cb729446ca9271dd17f56ba388,ada875f5-a443-4646-8ea7-42920586cc9c_2twi33g82gd2yct4hs_42ac3c5dce244c2796732a649ff4b327,9db80c4c-9865-4d81-8250-f4e5ba58815b_2sn1r6g82ghjv8h0cg_dad1853a651941d68d3f1ae11a78876f,9b811c76-7ba3-47ec-8b20-a541be9e6904_2twg7pg82gm66brdhc_add6777c272349cd8576ffef234de21e
+    transcript_completed_at: 2026-12-22T18:45:23.574Z
   - id: risky-business-RB829
     guid: https://risky.biz/RB829/
     title: "Risky Business #829 -- Sneaky lobsters: Why AI is the new insider threat"
@@ -1321,8 +1337,12 @@ episodes:
 
 
       This episode is also available on Youtube.
-    status: needs_transcript
+    status: pending
     priority: 1
+    transcript_provider: mimo
+    transcript_submitted_at: 2026-12-22T18:45:24.196Z
+    transcript_job_id: 6d4cfa1f-fd04-43a4-9311-15e5fe36fdc9_2u52azg82gocgmai2o_1cfce2868541424384b3674370013b12,884e88d4-883a-4688-898c-1a895d240a1a_2tvli5g82gtszaj6yo_d47f9343cd5f4ab9b250f62445c1f266,776249da-5626-4ffd-934d-78eb9dd1fc1b_2rzjptg82gxrdmtslc_79d637ff029440e8a0fa890f0b5afdeb,c53ce765-a29e-4d31-8620-e4f9b1a5bf9b_2sn1yig82h1um4m22o_b886b0944abd4543bbbe49dcd6db0d04,8e0c0dae-a08a-4695-87aa-f321935ff2b8_2tvli5g82h75nzlv5s_f36f1f6dd076442896838e776cbea37c
+    transcript_completed_at: 2026-12-22T18:51:50.019Z
   - id: risky-business-RB828
     guid: https://risky.biz/RB828/
     title: "Risky Business #828 -- The Coruna exploits are truly exquisite"
@@ -1348,8 +1368,12 @@ episodes:
 
 
       This episode is also available on Youtube.
-    status: needs_transcript
+    status: pending
     priority: 1
+    transcript_provider: mimo
+    transcript_submitted_at: 2026-12-22T18:51:50.642Z
+    transcript_job_id: dbb34ecd-633a-423a-8018-05bec7dae8c6_2twgepg82h92msnrpc_9ef773993ebb46d7a262956b44c4191c,afdf8175-63f1-4c52-b3e9-3a8fc739c210_2twn60g82hdkn9sutc_e33c57203bac4e9e9582379172b258c0,fb6676d7-4f77-46d7-9ae5-46070975f6cb_2twknmg82hjtvcvqio_f8813b400f9b4cb1a7bc8bc98322e203,fcdc2ef1-0678-424e-b259-6697d4917b17_2smzo0g82hoxo7vtvk_cce22956b2694a8f9ee43062c8ca9b1f,17f51fa3-b5b2-46a1-b2be-d4b54be19938_2twi33g82hu1hac7pc_4ce7fa69cc054bf1b6820e0801e42942
+    transcript_completed_at: 2026-12-22T18:58:52.795Z
   - id: risky-business-RB827
     guid: https://risky.biz/RB827/
     title: "Risky Business #827 -- Iranian cyber threat actors are down but not out"
@@ -1376,8 +1400,12 @@ episodes:
 
 
       This episode is also available on Youtube.
-    status: needs_transcript
+    status: pending
     priority: 1
+    transcript_provider: mimo
+    transcript_submitted_at: 2026-12-22T18:58:53.349Z
+    transcript_job_id: b8402f61-82d9-44b8-a523-f8570bc17c78_2twi33g82hvpmmbif4_b7ed2cd71284412e8d4d274419acb2dd,mimo:risky-business-RB827:1:2026-12-22T18:58:53.349Z,b4458e91-b1ec-4373-9772-072983d83d5a_2tvup9g82i11g2hgjk_eae6b1e7489e4fc6bd68dda6f286e59e,5f6ab91c-f132-45ef-9565-8699390ae37b_2twbnag82i60vludc0_e1a15bc067944adaa3f018d00ca5eaca,1bfc52a9-de07-411b-8fac-bf03e801575f_2twqnqg82i9j80yups_7169ed75bd9347cbbd71d751fd3fb09a
+    transcript_completed_at: 2026-12-22T19:03:37.014Z
   - id: risky-business-RB826
     guid: https://risky.biz/RB826/
     title: "Risky Business #826 -- A week of AI mishaps and skulduggery"
@@ -1403,8 +1431,12 @@ episodes:
 
 
       This episode is also available on Youtube.
-    status: needs_transcript
+    status: pending
     priority: 1
+    transcript_provider: mimo
+    transcript_submitted_at: 2026-12-22T19:03:37.563Z
+    transcript_job_id: 52b5a3b4-004e-4a67-915b-5a5e83e32292_2u54t6g82iaxvypzwg_90d151c31b854ded9932464a12641381,efc4e192-0cd4-47d1-aae6-4717d82d2eed_2twdp7g82ifavxcqv4_d77d677d8a4a466aa9528b4275d14fb7,2cb6bb34-5a88-4339-a8bc-fba3aef7ab4c_2u52azg82ik7g1s35s_fa0c3ca53d994eb8ba5f4acb4637c6e0,91801c37-8c30-43c5-83e2-1314b949e6ea_2u532dg82ip57tm8zk_5672239f6b7549a6bb04e0bdb7257afd,6b9cb712-3858-4446-ae36-fda79b66eea4_2rzh5qg82it805bqio_011e79651ad947c6b9717f796bbfa133
+    transcript_completed_at: 2026-12-22T19:10:11.696Z
   - id: risky-business-RB825
     guid: https://risky.biz/RB825/
     title: "Risky Business #825 -- Palo Alto Networks blames it on the boogie"
@@ -1432,8 +1464,12 @@ episodes:
 
 
       This episode is also available on Youtube.
-    status: needs_transcript
+    status: pending
     priority: 1
+    transcript_provider: mimo
+    transcript_submitted_at: 2026-12-22T19:10:12.263Z
+    transcript_job_id: mimo:risky-business-RB825:0:2026-12-22T19:10:12.263Z,107f0205-48ce-45b8-ba45-d8b2e1480229_2u526zg82iwydxrg8w_a5ca202e767445bea4e8e581bc59c281,ac7522f4-527f-4d17-a39f-73d7fbb52f9e_2rzh5qg82j4qdofqio_b5568186c69b49cbb8eca75dd53047a4,9a5e3858-e0a7-4c80-8740-ba3acbd6c186_2tvrmsg82j8u272juo_6ed18448323c450685c742d3b5e94760,2323b94c-e10e-4bea-88ce-7a93ae462d7d_2tvli5g82jcihlcutc_c57fffd533464426956f9bd9178dbb5b
+    transcript_completed_at: 2026-12-22T19:15:56.982Z
   - id: risky-business-RB824
     guid: https://risky.biz/RB824/
     title: "Risky Business #824 -- Microsoft&apos;s Secure Future is looking a bit wobbly"
@@ -1460,8 +1496,12 @@ episodes:
 
 
       This episode is also available on Youtube.
-    status: needs_transcript
+    status: pending
     priority: 1
+    transcript_provider: mimo
+    transcript_submitted_at: 2026-12-22T19:15:57.612Z
+    transcript_job_id: 8b9f5a72-368b-4077-9a69-e717f6544680_2twpa3g82jefdjy77k_0ab5a6d3a9524d17b4d4074d31e53093,abc295ca-4baf-4a1c-9e93-c996cc7ad74b_2twg7pg82jjnb0mbk0_715426812ef24209a9fb3a189434dbc9,c9b65c6b-ca8f-495c-9007-c6316b512828_2sn1mvg82jnrerflz4_9192634ea3fc4d44aa2c31b77eea1088,7c40dcd3-e4ee-4367-b1a0-1a289a2c0287_2rzh2yg82jr3vr0nwg_ce3b67963cf54f3ca207db305324c230
+    transcript_completed_at: 2026-12-22T19:21:20.698Z
   - id: risky-business-RB823
     guid: https://risky.biz/RB823/
     title: "Risky Business #823 -- Humans impersonate clawdbots impersonating humans"
@@ -1488,8 +1528,12 @@ episodes:
 
 
       This episode is also available on Youtube.
-    status: needs_transcript
+    status: pending
     priority: 1
+    transcript_provider: mimo
+    transcript_submitted_at: 2026-12-22T19:21:21.335Z
+    transcript_job_id: 7e9b2f48-cecb-46a1-828c-5d640b6d7a88_2sn1mvg82jvpvz7gu8_2e9af37c33d84d4599f57715739861f1,1c7fddb1-b83a-4e1a-b73c-ec6de610305f_2u526zg82k0dr171fk_4e925dd1624c4f12bc6d043378870a8d,235442de-b382-4dcd-bd40-6c4e05f6a418_2twegrg82k3u4nhs74_dd2a05c14bd7429fa8089b4da298e389,2c9e5931-7833-44a5-b8f2-5fa7cb7b16b6_2twmszg82k9kguamtc_4bb121f5b50d4d059c8d23ae1bef5992
+    transcript_completed_at: 2026-12-22T19:26:09.501Z
   - id: risky-business-RB822
     guid: https://risky.biz/RB822/
     title: "Risky Business #822 -- France will ditch American tech over security risks"
@@ -1516,8 +1560,12 @@ episodes:
 
 
       This episode is also available on Youtube.
-    status: needs_transcript
+    status: pending
     priority: 1
+    transcript_provider: mimo
+    transcript_submitted_at: 2026-12-22T19:26:10.059Z
+    transcript_job_id: 57f2320d-70a9-4ca3-a5a6-26f28d3d9e33_2rzgw7g82kbb1vdrls_78a21be4f4e6433e8ce9fe30e64a5787,mimo:risky-business-RB822:1:2026-12-22T19:26:10.059Z,b6962e5b-9b7e-4511-b26a-936ad08e09c7_2sn1r6g82kgnshr7k0_e57c12fafb5b4f45958ce47b502a26cc,4805419c-f35e-4cb2-907b-f53d2787d866_2twdkgg82klcf9m3gg_11b6c7a07ec34e5692063a99ed04fc54,40c0c25a-d5be-4698-a4d0-4424b575a35a_2tvup9g82koo48jvuo_bd692ad668bc4f06b5e00355314a41ea
+    transcript_completed_at: 2026-12-22T19:30:53.662Z
   - id: risky-business-RB821
     guid: https://risky.biz/RB821/
     title: "Risky Business #821 -- Wiz researchers could have owned every AWS customer"
