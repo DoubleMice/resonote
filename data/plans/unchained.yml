@@ -1,8 +1,8 @@
 source: unchained
-refreshed_at: 2026-12-23T03:03:10.764Z
+refreshed_at: 2026-12-23T18:07:39.502Z
 min_duration: 3300
 min_date: "20261202"
-total_candidates: 7
+total_candidates: 8
 done: 7
 pending: 0
 needs_transcript: 0
@@ -10,6 +10,113 @@ transcribing: 0
 transcribe_failed: 0
 downloaded: 0
 episodes:
+  - id: 91987372-fe8a-11f1-a449-4bfb16a33632
+    guid: 91987372-fe8a-11f1-a449-4bfb16a33632
+    title: Bitcoin Has Competing Plans to Defend Against AI and Quantum Attacks. Which Is Best?
+    duration: 4590
+    published: Wed, 23 Dec 2026 14:15:00 -0000
+    published_sort: "20261223"
+    first_seen_at: 2026-12-23T18:07:39.494Z
+    url: https://pdrl.fm/98e0b1/traffic.megaphone.fm/LSHML6915211715.mp3
+    audio_url: https://pdrl.fm/98e0b1/traffic.megaphone.fm/LSHML6915211715.mp3
+    image: https://megaphone-images.spotifycdn.com/podcasts/91987372-fe8a-11f1-a449-4bfb16a33632/image/7c9dab8453d3bf91d07ac16eea32952f.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress
+    summary: >-
+      Bitcoin's developers agree on most of an upgrade against AI and quantum attacks. One question remains: can you
+      keep using today's signatures on their own?
+
+
+      ========================================================
+
+
+      Thank you to our sponsor!
+
+        Already Have a Crypto-Backed Loan? Get a Better Rate with Arch Lending.
+
+      Arch Lending can beat your current crypto-backed loan interest rate by up to 2%, subject to eligibility. Plus,
+      refinance an eligible third-party loan by December 31 and pay no Arch origination fee. Use code SwitchToArch to
+      explore refinancing. Terms and eligibility apply.
+
+
+      Explore Refinancing
+
+
+      ========================================================
+
+
+      In two weeks, Bitcoin's developers went from a warning to rival blueprints for replacing the math behind every
+      coin. Most of the plan is settled. The open fight is whether holders can keep signing with secp256k1, Bitcoin's
+      curve since 2009, on its own inside new addresses.
+
+
+      Cory Klippsten, founder and CEO of Swan, backs Hashstone, which says yes. Samson Mow, CEO of JAN3, would use
+      Waystone, the stricter design from Pieter Wuille, Matt Corallo and other core developers, but has floated
+      Stonecover, a compromise with two address types. Laura Shin puts the Waystone authors' objections to both.
+
+
+      They cover what the NSA did and didn't say, the "tripwire" that angered users, the cost of hash-based SHRINCS
+      signatures, and why Klippsten fears that separating old coins from new ones could revive the fight over Satoshi's.
+      If neither side budges, Bitcoin faces a question harder than math: who gets to decide.
+
+
+      Host:
+
+        Laura Shin - Founder, CEO and Host of Unchained
+
+      Guests:
+
+        Cory Klippsten - Founder and CEO of Swan
+
+        Samson Mow - CEO of JAN3
+
+      Timestamps
+
+
+      Timestamps may shift slightly because of ads.
+
+
+      🎬 00:00 Intro
+
+
+      🧩 03:23 The last fight in Bitcoin's upgrade: can you still use secp256k1 alone?
+
+
+      🕵️ 06:50 Does it matter whether Bitcoin's curve is broken now or only later?
+
+
+      📣 12:06 Why Cory says rushing the upgrade sends Bitcoin's opponents a signal
+
+
+      🛡️ 20:32 Samson makes the core developers' case: Bitcoin is a security protocol
+
+
+      🪨 28:53 Stonecover: why Samson wants two address types instead of one
+
+
+      💳 37:21 Arch Lending: Beat your current crypto-backed loan rate by up to 2% with code SwitchToArch at
+      https://unchainedcrypto.com/go/arch-podcast-sn
+
+
+      🚨 38:14 The 'tripwire' that angered Bitcoiners, and why Samson still likes it
+
+
+      🪙 47:02 Why Cory fears separate address types put Satoshi's coins in play
+
+
+      🔐 54:24 SHRINCS: what quantum-resistant signatures would cost Bitcoin users
+
+
+      🔀 01:04:59 What happens if neither side budges, and could the chain split?
+
+
+      🎯 01:09:23 What would change Cory's and Samson's minds about the upgrade?
+
+      Learn more about your ad choices. Visit megaphone.fm/adchoices
+    status: failed
+    priority: 1
+    transcript_provider: mimo
+    transcript_submitted_at: 2026-12-23T18:07:41.259Z
+    transcript_job_id: 485ea604-9bcb-4f24-8a0b-84de829c955d_2u54bcg85xs1b0d3pc_10dec20e6d9f411a82a22981e073da8f,025223b3-f334-4f39-9564-f70d62259935_2twmszg85xwz5wvugw_a0ed68174b5b4ab9aeb0656124f810be,f9127a92-af94-4f3a-bd2a-d6975eb2051c_2sn21eg85y1r9c5vr4_6bb129065bfb4d4187d93ea94ae37a2c,e27ed648-3893-4cfb-b024-db2c3700f9e6_2rzh5qg85y737nzmkg_54909adea6ba4477ad7162651ddd5f27,0538c372-6da8-4a3b-a018-b2d3337cb774_2twmszg85yc0ssrl6o_3dd6e4dd317148a882638075a2d23b3c,3ae0dd97-789d-4fa2-a2e8-dc1ee16531cc_2rzh5qg85ygkdk8k5c_40ce811d66b145febec23deaa8fff145
+    transcript_completed_at: 2026-12-23T18:15:49.063Z
   - id: e7b0a1f4-faab-11f1-a9e3-7b3062a1a8e7
     guid: e7b0a1f4-faab-11f1-a9e3-7b3062a1a8e7
     title: "Uneasy Money: How the Ground Is 'Shifting' Under Bitcoin's Cryptography"

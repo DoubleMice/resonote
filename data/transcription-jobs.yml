@@ -48803,3 +48803,258 @@ jobs:
     submitted_at: 2026-12-22T19:26:10.059Z
     updated_at: 2026-12-22T19:30:53.662Z
     completed_at: 2026-12-22T19:30:53.662Z
+  - key: unchained:91987372-fe8a-11f1-a449-4bfb16a33632:20261223:https://pdrl.fm/98e0b1/traffic.megaphone.fm/LSHML6915211715.mp3:mimo:2026-12-23T18:07:41.259Z:chunk:0
+    parent_key: unchained:91987372-fe8a-11f1-a449-4bfb16a33632:20261223:https://pdrl.fm/98e0b1/traffic.megaphone.fm/LSHML6915211715.mp3
+    attempt_key: unchained:91987372-fe8a-11f1-a449-4bfb16a33632:20261223:https://pdrl.fm/98e0b1/traffic.megaphone.fm/LSHML6915211715.mp3:mimo:2026-12-23T18:07:41.259Z
+    provider: mimo
+    id: 91987372-fe8a-11f1-a449-4bfb16a33632
+    source: unchained
+    title: Bitcoin Has Competing Plans to Defend Against AI and Quantum Attacks. Which Is Best?
+    audio_url: https://pdrl.fm/98e0b1/traffic.megaphone.fm/LSHML6915211715.mp3
+    task_id: 485ea604-9bcb-4f24-8a0b-84de829c955d_2u54bcg85xs1b0d3pc_10dec20e6d9f411a82a22981e073da8f
+    submission_mode: data_uri
+    chunk_index: 0
+    chunk_count: 6
+    status: succeeded
+    retries: 0
+    submitted_at: 2026-12-23T18:07:41.259Z
+    updated_at: 2026-12-23T18:09:35.511Z
+    completed_at: 2026-12-23T18:09:35.511Z
+  - key: unchained:91987372-fe8a-11f1-a449-4bfb16a33632:20261223:https://pdrl.fm/98e0b1/traffic.megaphone.fm/LSHML6915211715.mp3:mimo:2026-12-23T18:07:41.259Z:chunk:1
+    parent_key: unchained:91987372-fe8a-11f1-a449-4bfb16a33632:20261223:https://pdrl.fm/98e0b1/traffic.megaphone.fm/LSHML6915211715.mp3
+    attempt_key: unchained:91987372-fe8a-11f1-a449-4bfb16a33632:20261223:https://pdrl.fm/98e0b1/traffic.megaphone.fm/LSHML6915211715.mp3:mimo:2026-12-23T18:07:41.259Z
+    provider: mimo
+    id: 91987372-fe8a-11f1-a449-4bfb16a33632
+    source: unchained
+    title: Bitcoin Has Competing Plans to Defend Against AI and Quantum Attacks. Which Is Best?
+    audio_url: https://pdrl.fm/98e0b1/traffic.megaphone.fm/LSHML6915211715.mp3
+    task_id: 025223b3-f334-4f39-9564-f70d62259935_2twmszg85xwz5wvugw_a0ed68174b5b4ab9aeb0656124f810be
+    submission_mode: data_uri
+    chunk_index: 1
+    chunk_count: 6
+    status: succeeded
+    retries: 0
+    submitted_at: 2026-12-23T18:07:41.259Z
+    updated_at: 2026-12-23T18:11:04.779Z
+    completed_at: 2026-12-23T18:11:04.779Z
+  - key: unchained:91987372-fe8a-11f1-a449-4bfb16a33632:20261223:https://pdrl.fm/98e0b1/traffic.megaphone.fm/LSHML6915211715.mp3:mimo:2026-12-23T18:07:41.259Z:chunk:2
+    parent_key: unchained:91987372-fe8a-11f1-a449-4bfb16a33632:20261223:https://pdrl.fm/98e0b1/traffic.megaphone.fm/LSHML6915211715.mp3
+    attempt_key: unchained:91987372-fe8a-11f1-a449-4bfb16a33632:20261223:https://pdrl.fm/98e0b1/traffic.megaphone.fm/LSHML6915211715.mp3:mimo:2026-12-23T18:07:41.259Z
+    provider: mimo
+    id: 91987372-fe8a-11f1-a449-4bfb16a33632
+    source: unchained
+    title: Bitcoin Has Competing Plans to Defend Against AI and Quantum Attacks. Which Is Best?
+    audio_url: https://pdrl.fm/98e0b1/traffic.megaphone.fm/LSHML6915211715.mp3
+    task_id: f9127a92-af94-4f3a-bd2a-d6975eb2051c_2sn21eg85y1r9c5vr4_6bb129065bfb4d4187d93ea94ae37a2c
+    submission_mode: data_uri
+    chunk_index: 2
+    chunk_count: 6
+    status: succeeded
+    retries: 0
+    submitted_at: 2026-12-23T18:07:41.259Z
+    updated_at: 2026-12-23T18:12:44.408Z
+    completed_at: 2026-12-23T18:12:44.408Z
+  - key: unchained:91987372-fe8a-11f1-a449-4bfb16a33632:20261223:https://pdrl.fm/98e0b1/traffic.megaphone.fm/LSHML6915211715.mp3:mimo:2026-12-23T18:07:41.259Z:chunk:3
+    parent_key: unchained:91987372-fe8a-11f1-a449-4bfb16a33632:20261223:https://pdrl.fm/98e0b1/traffic.megaphone.fm/LSHML6915211715.mp3
+    attempt_key: unchained:91987372-fe8a-11f1-a449-4bfb16a33632:20261223:https://pdrl.fm/98e0b1/traffic.megaphone.fm/LSHML6915211715.mp3:mimo:2026-12-23T18:07:41.259Z
+    provider: mimo
+    id: 91987372-fe8a-11f1-a449-4bfb16a33632
+    source: unchained
+    title: Bitcoin Has Competing Plans to Defend Against AI and Quantum Attacks. Which Is Best?
+    audio_url: https://pdrl.fm/98e0b1/traffic.megaphone.fm/LSHML6915211715.mp3
+    task_id: e27ed648-3893-4cfb-b024-db2c3700f9e6_2rzh5qg85y737nzmkg_54909adea6ba4477ad7162651ddd5f27
+    submission_mode: data_uri
+    chunk_index: 3
+    chunk_count: 6
+    status: succeeded
+    retries: 0
+    submitted_at: 2026-12-23T18:07:41.259Z
+    updated_at: 2026-12-23T18:14:16.559Z
+    completed_at: 2026-12-23T18:14:16.559Z
+  - key: unchained:91987372-fe8a-11f1-a449-4bfb16a33632:20261223:https://pdrl.fm/98e0b1/traffic.megaphone.fm/LSHML6915211715.mp3:mimo:2026-12-23T18:07:41.259Z:chunk:4
+    parent_key: unchained:91987372-fe8a-11f1-a449-4bfb16a33632:20261223:https://pdrl.fm/98e0b1/traffic.megaphone.fm/LSHML6915211715.mp3
+    attempt_key: unchained:91987372-fe8a-11f1-a449-4bfb16a33632:20261223:https://pdrl.fm/98e0b1/traffic.megaphone.fm/LSHML6915211715.mp3:mimo:2026-12-23T18:07:41.259Z
+    provider: mimo
+    id: 91987372-fe8a-11f1-a449-4bfb16a33632
+    source: unchained
+    title: Bitcoin Has Competing Plans to Defend Against AI and Quantum Attacks. Which Is Best?
+    audio_url: https://pdrl.fm/98e0b1/traffic.megaphone.fm/LSHML6915211715.mp3
+    task_id: 0538c372-6da8-4a3b-a018-b2d3337cb774_2twmszg85yc0ssrl6o_3dd6e4dd317148a882638075a2d23b3c
+    submission_mode: data_uri
+    chunk_index: 4
+    chunk_count: 6
+    status: succeeded
+    retries: 0
+    submitted_at: 2026-12-23T18:07:41.259Z
+    updated_at: 2026-12-23T18:15:42.398Z
+    completed_at: 2026-12-23T18:15:42.398Z
+  - key: unchained:91987372-fe8a-11f1-a449-4bfb16a33632:20261223:https://pdrl.fm/98e0b1/traffic.megaphone.fm/LSHML6915211715.mp3:mimo:2026-12-23T18:07:41.259Z:chunk:5
+    parent_key: unchained:91987372-fe8a-11f1-a449-4bfb16a33632:20261223:https://pdrl.fm/98e0b1/traffic.megaphone.fm/LSHML6915211715.mp3
+    attempt_key: unchained:91987372-fe8a-11f1-a449-4bfb16a33632:20261223:https://pdrl.fm/98e0b1/traffic.megaphone.fm/LSHML6915211715.mp3:mimo:2026-12-23T18:07:41.259Z
+    provider: mimo
+    id: 91987372-fe8a-11f1-a449-4bfb16a33632
+    source: unchained
+    title: Bitcoin Has Competing Plans to Defend Against AI and Quantum Attacks. Which Is Best?
+    audio_url: https://pdrl.fm/98e0b1/traffic.megaphone.fm/LSHML6915211715.mp3
+    task_id: 3ae0dd97-789d-4fa2-a2e8-dc1ee16531cc_2rzh5qg85ygkdk8k5c_40ce811d66b145febec23deaa8fff145
+    submission_mode: data_uri
+    chunk_index: 5
+    chunk_count: 6
+    status: succeeded
+    retries: 0
+    submitted_at: 2026-12-23T18:07:41.259Z
+    updated_at: 2026-12-23T18:15:49.063Z
+    completed_at: 2026-12-23T18:15:49.063Z
+  - key: risky-business:risky-business-RB821:20260121:https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RB821.mp3:mimo:2026-12-23T18:15:49.752Z:chunk:0
+    parent_key: risky-business:risky-business-RB821:20260121:https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RB821.mp3
+    attempt_key: risky-business:risky-business-RB821:20260121:https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RB821.mp3:mimo:2026-12-23T18:15:49.752Z
+    provider: mimo
+    id: risky-business-RB821
+    source: risky-business
+    title: "Risky Business #821 -- Wiz researchers could have owned every AWS customer"
+    audio_url: https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RB821.mp3
+    task_id: a31896f7-39dc-42df-99b2-ebb0b15f0be3_2rzgw7g85yhyrdbz7k_54c9e5657aeb40c583fc5444feb03a29
+    submission_mode: data_uri
+    chunk_index: 0
+    chunk_count: 5
+    status: succeeded
+    retries: 0
+    submitted_at: 2026-12-23T18:15:49.752Z
+    updated_at: 2026-12-23T18:17:41.847Z
+    completed_at: 2026-12-23T18:17:41.847Z
+  - key: risky-business:risky-business-RB821:20260121:https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RB821.mp3:mimo:2026-12-23T18:15:49.752Z:chunk:1
+    parent_key: risky-business:risky-business-RB821:20260121:https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RB821.mp3
+    attempt_key: risky-business:risky-business-RB821:20260121:https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RB821.mp3:mimo:2026-12-23T18:15:49.752Z
+    provider: mimo
+    id: risky-business-RB821
+    source: risky-business
+    title: "Risky Business #821 -- Wiz researchers could have owned every AWS customer"
+    audio_url: https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RB821.mp3
+    task_id: 2e022e5e-ee5e-4e20-a530-23624880976a_2twdp7g85yn0cnh2ww_45c955e4034b45dd811945430ffd79b2
+    submission_mode: data_uri
+    chunk_index: 1
+    chunk_count: 5
+    status: succeeded
+    retries: 0
+    submitted_at: 2026-12-23T18:15:49.752Z
+    updated_at: 2026-12-23T18:19:01.381Z
+    completed_at: 2026-12-23T18:19:01.381Z
+  - key: risky-business:risky-business-RB821:20260121:https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RB821.mp3:mimo:2026-12-23T18:15:49.752Z:chunk:2
+    parent_key: risky-business:risky-business-RB821:20260121:https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RB821.mp3
+    attempt_key: risky-business:risky-business-RB821:20260121:https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RB821.mp3:mimo:2026-12-23T18:15:49.752Z
+    provider: mimo
+    id: risky-business-RB821
+    source: risky-business
+    title: "Risky Business #821 -- Wiz researchers could have owned every AWS customer"
+    audio_url: https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RB821.mp3
+    task_id: 12835097-0253-42df-91f8-72a229dfe452_2rzh2yg85yr9hyhse8_c73f5868081541388c41aa669d3ba5b1
+    submission_mode: data_uri
+    chunk_index: 2
+    chunk_count: 5
+    status: succeeded
+    retries: 0
+    submitted_at: 2026-12-23T18:15:49.752Z
+    updated_at: 2026-12-23T18:20:48.382Z
+    completed_at: 2026-12-23T18:20:48.382Z
+  - key: risky-business:risky-business-RB821:20260121:https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RB821.mp3:mimo:2026-12-23T18:15:49.752Z:chunk:3
+    parent_key: risky-business:risky-business-RB821:20260121:https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RB821.mp3
+    attempt_key: risky-business:risky-business-RB821:20260121:https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RB821.mp3:mimo:2026-12-23T18:15:49.752Z
+    provider: mimo
+    id: risky-business-RB821
+    source: risky-business
+    title: "Risky Business #821 -- Wiz researchers could have owned every AWS customer"
+    audio_url: https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RB821.mp3
+    task_id: b7f50fa6-e392-45dc-ae15-11f426d12c17_2twat5g85ywzq8im0w_ab4b2fe5e0bf48f3a472255ef75e2c84
+    submission_mode: data_uri
+    chunk_index: 3
+    chunk_count: 5
+    status: succeeded
+    retries: 0
+    submitted_at: 2026-12-23T18:15:49.752Z
+    updated_at: 2026-12-23T18:22:18.776Z
+    completed_at: 2026-12-23T18:22:18.776Z
+  - key: risky-business:risky-business-RB821:20260121:https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RB821.mp3:mimo:2026-12-23T18:15:49.752Z:chunk:4
+    parent_key: risky-business:risky-business-RB821:20260121:https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RB821.mp3
+    attempt_key: risky-business:risky-business-RB821:20260121:https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RB821.mp3:mimo:2026-12-23T18:15:49.752Z
+    provider: mimo
+    id: risky-business-RB821
+    source: risky-business
+    title: "Risky Business #821 -- Wiz researchers could have owned every AWS customer"
+    audio_url: https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RB821.mp3
+    task_id: 296e0c50-2e15-4cc5-9dd7-b39ee612e025_2twb90g85z1sy7ol4w_8fe0d55a33054b8e8ca6b875c2e8a82e
+    submission_mode: data_uri
+    chunk_index: 4
+    chunk_count: 5
+    status: succeeded
+    retries: 0
+    submitted_at: 2026-12-23T18:15:49.752Z
+    updated_at: 2026-12-23T18:22:38.036Z
+    completed_at: 2026-12-23T18:22:38.036Z
+  - key: risky-business:risky-business-RB820:20260114:https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RB820.mp3:mimo:2026-12-23T18:22:38.802Z:chunk:0
+    parent_key: risky-business:risky-business-RB820:20260114:https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RB820.mp3
+    attempt_key: risky-business:risky-business-RB820:20260114:https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RB820.mp3:mimo:2026-12-23T18:22:38.802Z
+    provider: mimo
+    id: risky-business-RB820
+    source: risky-business
+    title: "Risky Business #820 -- Asian fraud kingpin will face Chinese justice (pew pew!)"
+    audio_url: https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RB820.mp3
+    task_id: 4982d37a-441f-40ad-b7cc-7efdc928fc87_2rzjptg85z3s9k0npc_02396f870be7463b9fce4902c8a4a74b
+    submission_mode: data_uri
+    chunk_index: 0
+    chunk_count: 4
+    status: succeeded
+    retries: 0
+    submitted_at: 2026-12-23T18:22:38.802Z
+    updated_at: 2026-12-23T18:24:10.930Z
+    completed_at: 2026-12-23T18:24:10.930Z
+  - key: risky-business:risky-business-RB820:20260114:https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RB820.mp3:mimo:2026-12-23T18:22:38.802Z:chunk:1
+    parent_key: risky-business:risky-business-RB820:20260114:https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RB820.mp3
+    attempt_key: risky-business:risky-business-RB820:20260114:https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RB820.mp3:mimo:2026-12-23T18:22:38.802Z
+    provider: mimo
+    id: risky-business-RB820
+    source: risky-business
+    title: "Risky Business #820 -- Asian fraud kingpin will face Chinese justice (pew pew!)"
+    audio_url: https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RB820.mp3
+    task_id: mimo:risky-business-RB820:1:2026-12-23T18:22:38.802Z
+    submission_mode: data_uri
+    chunk_index: 1
+    chunk_count: 4
+    status: succeeded
+    retries: 0
+    submitted_at: 2026-12-23T18:22:38.802Z
+    updated_at: 2026-12-23T18:24:28.090Z
+    completed_at: 2026-12-23T18:24:28.090Z
+  - key: risky-business:risky-business-RB820:20260114:https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RB820.mp3:mimo:2026-12-23T18:22:38.802Z:chunk:2
+    parent_key: risky-business:risky-business-RB820:20260114:https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RB820.mp3
+    attempt_key: risky-business:risky-business-RB820:20260114:https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RB820.mp3:mimo:2026-12-23T18:22:38.802Z
+    provider: mimo
+    id: risky-business-RB820
+    source: risky-business
+    title: "Risky Business #820 -- Asian fraud kingpin will face Chinese justice (pew pew!)"
+    audio_url: https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RB820.mp3
+    task_id: 9705f09b-097f-450f-ad04-5d929f59e548_2twfkjg85z8r4k3hmo_331b22ab59ed4ebcba46178a83a8b31e
+    submission_mode: data_uri
+    chunk_index: 2
+    chunk_count: 4
+    status: succeeded
+    retries: 0
+    submitted_at: 2026-12-23T18:22:38.802Z
+    updated_at: 2026-12-23T18:26:26.351Z
+    completed_at: 2026-12-23T18:26:26.351Z
+  - key: risky-business:risky-business-RB820:20260114:https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RB820.mp3:mimo:2026-12-23T18:22:38.802Z:chunk:3
+    parent_key: risky-business:risky-business-RB820:20260114:https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RB820.mp3
+    attempt_key: risky-business:risky-business-RB820:20260114:https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RB820.mp3:mimo:2026-12-23T18:22:38.802Z
+    provider: mimo
+    id: risky-business-RB820
+    source: risky-business
+    title: "Risky Business #820 -- Asian fraud kingpin will face Chinese justice (pew pew!)"
+    audio_url: https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RB820.mp3
+    task_id: 64345d22-d28c-4d7e-b1b0-0f2801beeea3_2u54j5g85zf303hmo0_d74078e986ad4a45b1ab0370cc3fad00
+    submission_mode: data_uri
+    chunk_index: 3
+    chunk_count: 4
+    status: succeeded
+    retries: 0
+    submitted_at: 2026-12-23T18:22:38.802Z
+    updated_at: 2026-12-23T18:27:29.878Z
+    completed_at: 2026-12-23T18:27:29.878Z
