@@ -1,5 +1,5 @@
 source: risky-business
-refreshed_at: 2026-12-23T18:07:39.528Z
+refreshed_at: 2026-12-24T03:03:00.603Z
 min_duration: 900
 min_date: "20260101"
 total_candidates: 50
@@ -1600,8 +1600,8 @@ episodes:
     status: pending
     priority: 1
     transcript_provider: mimo
-    transcript_submitted_at: 2026-12-23T18:15:49.752Z
     transcript_job_id: a31896f7-39dc-42df-99b2-ebb0b15f0be3_2rzgw7g85yhyrdbz7k_54c9e5657aeb40c583fc5444feb03a29,2e022e5e-ee5e-4e20-a530-23624880976a_2twdp7g85yn0cnh2ww_45c955e4034b45dd811945430ffd79b2,12835097-0253-42df-91f8-72a229dfe452_2rzh2yg85yr9hyhse8_c73f5868081541388c41aa669d3ba5b1,b7f50fa6-e392-45dc-ae15-11f426d12c17_2twat5g85ywzq8im0w_ab4b2fe5e0bf48f3a472255ef75e2c84,296e0c50-2e15-4cc5-9dd7-b39ee612e025_2twb90g85z1sy7ol4w_8fe0d55a33054b8e8ca6b875c2e8a82e
+    transcript_submitted_at: 2026-12-23T18:15:49.752Z
     transcript_completed_at: 2026-12-23T18:22:38.036Z
   - id: risky-business-RB820
     guid: https://risky.biz/RB820/
@@ -1633,6 +1633,6 @@ episodes:
     status: pending
     priority: 1
     transcript_provider: mimo
-    transcript_submitted_at: 2026-12-23T18:22:38.802Z
     transcript_job_id: 4982d37a-441f-40ad-b7cc-7efdc928fc87_2rzjptg85z3s9k0npc_02396f870be7463b9fce4902c8a4a74b,mimo:risky-business-RB820:1:2026-12-23T18:22:38.802Z,9705f09b-097f-450f-ad04-5d929f59e548_2twfkjg85z8r4k3hmo_331b22ab59ed4ebcba46178a83a8b31e,64345d22-d28c-4d7e-b1b0-0f2801beeea3_2u54j5g85zf303hmo0_d74078e986ad4a45b1ab0370cc3fad00
+    transcript_submitted_at: 2026-12-23T18:22:38.802Z
     transcript_completed_at: 2026-12-23T18:27:29.878Z

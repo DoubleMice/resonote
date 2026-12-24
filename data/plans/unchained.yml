@@ -1,9 +1,9 @@
 source: unchained
-refreshed_at: 2026-12-23T18:07:39.502Z
+refreshed_at: 2026-12-24T03:03:00.569Z
 min_duration: 3300
-min_date: "20261202"
-total_candidates: 8
-done: 7
+min_date: "20261203"
+total_candidates: 7
+done: 6
 pending: 0
 needs_transcript: 0
 transcribing: 0
@@ -114,8 +114,8 @@ episodes:
     status: failed
     priority: 1
     transcript_provider: mimo
-    transcript_submitted_at: 2026-12-23T18:07:41.259Z
     transcript_job_id: 485ea604-9bcb-4f24-8a0b-84de829c955d_2u54bcg85xs1b0d3pc_10dec20e6d9f411a82a22981e073da8f,025223b3-f334-4f39-9564-f70d62259935_2twmszg85xwz5wvugw_a0ed68174b5b4ab9aeb0656124f810be,f9127a92-af94-4f3a-bd2a-d6975eb2051c_2sn21eg85y1r9c5vr4_6bb129065bfb4d4187d93ea94ae37a2c,e27ed648-3893-4cfb-b024-db2c3700f9e6_2rzh5qg85y737nzmkg_54909adea6ba4477ad7162651ddd5f27,0538c372-6da8-4a3b-a018-b2d3337cb774_2twmszg85yc0ssrl6o_3dd6e4dd317148a882638075a2d23b3c,3ae0dd97-789d-4fa2-a2e8-dc1ee16531cc_2rzh5qg85ygkdk8k5c_40ce811d66b145febec23deaa8fff145
+    transcript_submitted_at: 2026-12-23T18:07:41.259Z
     transcript_completed_at: 2026-12-23T18:15:49.063Z
   - id: e7b0a1f4-faab-11f1-a9e3-7b3062a1a8e7
     guid: e7b0a1f4-faab-11f1-a9e3-7b3062a1a8e7
@@ -778,103 +778,3 @@ episodes:
     transcript_job_id: d90ed0a4-d1b4-4c45-b186-b82b7935d6eb_2rzjykg6a6jt1kcf7k_38b3fe2fac16464283d9b1683f004df8,7f804380-4e29-49cf-98d4-794afd6f29f7_2rzjawg6a6o2y66f40_e59393b95f8c432ba76c9582a46ffd85,7049bedd-daab-41c6-b240-b2f8b9894e42_2sn0ugg6a6t43bjw1s_5634042c636f4e60a92500e50b2159d8,a93def3a-56c6-4420-a7f3-30a7e2e4061b_2rzkceg6a6yugfhkao_7dbd63420f714e75b77a2527bc531462,bc88f32f-0e98-4f58-a5e5-d56eda6a332f_2twgs5g6a75ol5ne2o_6ab79e23b8d241a79b1bda068586dc17
     transcript_submitted_at: 2026-12-04T18:23:50.617Z
     transcript_completed_at: 2026-12-04T18:31:20.901Z
-  - id: 295bdb2e-ee80-11f1-bfb0-e3de170315bd
-    guid: 295bdb2e-ee80-11f1-bfb0-e3de170315bd
-    title: How Anthropic's New Lattice Attack Will Spur the Internet to Become More Like Blockchains
-    duration: 3963
-    published: Wed, 02 Dec 2026 21:11:23 -0000
-    published_sort: "20261202"
-    first_seen_at: 2026-12-03T03:04:08.557Z
-    url: https://pdrl.fm/98e0b1/traffic.megaphone.fm/LSHML1517622445.mp3
-    audio_url: https://pdrl.fm/98e0b1/traffic.megaphone.fm/LSHML1517622445.mp3
-    image: https://megaphone-images.spotifycdn.com/podcasts/295bdb2e-ee80-11f1-bfb0-e3de170315bd/image/bba780fc69c16e27168989b9ff35a2f9.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress
-    summary: >-
-      An unreleased Anthropic model found a quantum attack on the math behind NIST's post-quantum standards. Justin
-      Drake on why its "galactic" numbers may not stay that way.
-
-
-      ========================================================
-
-
-      Thank you to our sponsor!
-
-        Already Have a Crypto-Backed Loan? Get a Better Rate with Arch Lending.
-
-      Arch Lending can beat your current crypto-backed loan interest rate by up to 2%, subject to eligibility. Plus,
-      refinance an eligible third-party loan by November 30 and pay no Arch origination fee. Use code SwitchToArch to
-      explore refinancing. Terms and eligibility apply.
-
-
-      Explore Refinancing
-
-
-      ========================================================
-
-
-      An unreleased Anthropic model has produced a quantum attack on MLWE, the assumption behind ML-KEM and ML-DSA, the
-      post-quantum standards NIST spent a decade building and much of the internet already uses. The attack cannot be
-      executed today, but Anthropic has already cut its runtime from roughly 2^10,000 to 2^1,000.
-
-
-      Justin Drake, researcher at the Ethereum Foundation, tells Laura Shin why those numbers may not stay galactic, why
-      "harvest now, decrypt later" puts encrypted traffic on the clock, and why he now calls hash-based signatures a
-      no-brainer.
-
-
-      He also lays out why Ethereum renamed its post-quantum work PQAI and pulled it forward to the I* fork, which is
-      scheduled for mid-2028, what went wrong inside the CIRG disclosure group, and why AI labs should publish
-      zero-knowledge proofs of catastrophic breaks. The next threat to crypto's cryptography may come from a model, not
-      a quantum computer.
-
-
-      Host:
-
-        Laura Shin - Founder, CEO and Host of Unchained
-
-      Guest:
-
-        Justin Drake - Researcher at the Ethereum Foundation
-
-      Timestamps
-
-
-      🎬 00:00 Intro
-
-
-      🧠 01:18 Why Justin says Anthropic's MLWE attack opens a new era of AI cryptanalysis
-
-
-      🌐 05:38 Who relies on ML-KEM and ML-DSA, and what 'harvest now, decrypt later' means
-
-
-      🧮 13:18 Why a 'galactic' attack could turn practical as Anthropic trims the constants
-
-
-      📣 20:52 Arch Lending: Refinance your crypto-backed loan and use code SwitchToArch at
-      https://unchainedcrypto.com/go/arch-podcast-sn
-
-
-      🔐 22:22 How lattice cryptography works and why Ethereum bet on hash functions instead
-
-
-      ⛓️ 34:20 Why Justin calls hash-based signatures a 'no-brainer' after the lattice attack
-
-
-      🤖 39:52 Why Ethereum now plans for an AI-found classical break before Q-Day
-
-
-      🔑 50:38 Why Justin hopes every blockchain converges on one hash-based signature standard
-
-
-      🚨 56:21 Inside CIRG: how Anthropic's lattice disclosure happened and why rumors spread
-
-
-      🔍 01:01:59 Why Justin wants AI labs to publish zero-knowledge proofs of major breaks
-
-      Learn more about your ad choices. Visit megaphone.fm/adchoices
-    status: generated
-    priority: 1
-    transcript_provider: mimo
-    transcript_job_id: 5ed743cb-bc4a-42fb-bd2c-d2d2e60edd85_2twpyxg66nrag8g3y8_43cd4448fd3049869fc5400a6cfa655d,f22b8891-ca97-4deb-a92c-183991050816_2tvtwng66nuiwqb9q8_a83d1f70121749dba33d6f22dfabafe0,cbad4e50-0ff5-4ee4-bb44-b6dac46d3108_2twr8zg66nyv7t7bpc_08d1cd44ad18443e84110653dfef43bc,1c72350b-932f-4fe0-9c27-25559d38168b_2twgztg66o3ceib3eo_7c27a0992a024e65a7cf4c3878e7beca,0eee1b28-5cfc-478a-ba4e-4ce539383136_2twk4tg66o63fs1ssg_73b098e0b47f450c8567b56a8fce2e18
-    transcript_submitted_at: 2026-12-03T18:42:24.774Z
-    transcript_completed_at: 2026-12-03T18:47:53.548Z
