@@ -1,9 +1,9 @@
 source: unchained
-refreshed_at: 2026-12-24T18:07:23.733Z
+refreshed_at: 2026-12-25T03:03:15.093Z
 min_duration: 3300
-min_date: "20261203"
-total_candidates: 7
-done: 6
+min_date: "20261204"
+total_candidates: 6
+done: 5
 pending: 0
 needs_transcript: 0
 transcribing: 0
@@ -680,101 +680,3 @@ episodes:
     transcript_job_id: 2bc3709d-0b01-481e-b6b0-dd4fdde56049_2rzj8ag6a57p1uv8qo_2bc6d1ffcea3463eb8a6c51aa2557edd,1952ab8a-6ee5-4f08-b1a3-ddb599356d70_2u539wg6a5avf5fcw0_387e0848ef09492ab7cc078583f34114,ee1ee3d6-58a4-4142-90ee-c2636adbc796_2rzkihg6a5pb4skh6o_0904605871cb4bbf8aac06ced76bf1d0,3dc0cfda-91f3-438d-abc6-29aafad3afe1_2tvod0g6a64r9xe3uo_70f118c6aa174252bad10b31fe36aedb,12dbea7e-00ce-4a31-8475-a179f90fad20_2twugmg6a6iiphpvcw_37fdbec01f4e4a098ed339d99ebcdcea
     transcript_submitted_at: 2026-12-04T18:08:52.623Z
     transcript_completed_at: 2026-12-04T18:23:50.201Z
-  - id: a2374688-ef60-11f1-ad49-eb5adeaca9a0
-    guid: a2374688-ef60-11f1-ad49-eb5adeaca9a0
-    title: "Uneasy Money: Why AI Has Turned Cryptography's Solid Ground Into 'Sand'"
-    duration: 3773
-    published: Thu, 03 Dec 2026 22:05:11 -0000
-    published_sort: "20261203"
-    first_seen_at: 2026-12-04T03:03:33.219Z
-    url: https://pdrl.fm/98e0b1/traffic.megaphone.fm/LSHML1558975581.mp3
-    audio_url: https://pdrl.fm/98e0b1/traffic.megaphone.fm/LSHML1558975581.mp3
-    image: https://megaphone-images.spotifycdn.com/podcasts/a2374688-ef60-11f1-ad49-eb5adeaca9a0/image/9b4e8dbbb8989fbcde0f212844dec7c9.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress
-    summary: >-
-      StarkWare's Eli Ben-Sasson says AI has turned cryptography's ground into "sand" and lays out which post-quantum
-      options still hold up.
-
-
-      ========================================================
-
-
-      Thank you to our sponsor!
-
-
-      Your personal information may be more exposed than you think. Cape is a privacy-first mobile carrier built to help
-      protect your data and reduce unwanted tracking. Get 33% off your first 6 months with code UNCHAINED.
-
-
-      ========================================================
-
-
-      An AI-found quantum attack on the lattice math behind ML-KEM and ML-DSA is still "galactic," beating classical
-      methods only on inputs larger than the number of particles in the observable universe. It still shook confidence
-      in the internet's main post-quantum fallback.
-
-
-      Eli Ben-Sasson, CEO of StarkWare, joins Kain Warwick, Taylor Monahan, and Austin Griffith to argue that AI has
-      turned cryptography's Lindy foundations into sand. Ben-Sasson explains why lattices are TLS 1.3's quantum backup,
-      why hash functions like SHA-2 and Keccak sit on higher ground, and why AI proving lower bounds could one day make
-      cryptography trustworthy again.
-
-
-      The panel also weighs Dario Amodei and Sam Altman's talk of slowing down, whether math becomes a field like the
-      classics, and Galaxy's bailout of Sky. Ben-Sasson issues a warning for Bitcoin: start the soft-fork conversation
-      now, or risk going the way of the dinosaurs.
-
-
-      Hosts:
-
-        Kain Warwick - Host of Uneasy Money and Founder of Infinex and Synthetix
-
-        Taylor Monahan - Co-host of Uneasy Money and Security Expert
-
-        Austin Griffith - Co-host of Uneasy Money and Builder Enablement at the Ethereum Foundation
-
-      Guest:
-
-        Eli Ben-Sasson - CEO of StarkWare
-
-      Timestamps
-
-
-      🎬 00:00 Intro
-
-
-      🧮 01:06 Anthropic's 'galactic' quantum attack on the math behind ML-KEM and ML-DSA
-
-
-      🏜️ 07:53 Why Eli says AI has turned cryptography's Lindy ground into sand
-
-
-      🔐 17:10 Are hash-based signatures the safe high ground in a post-quantum world?
-
-
-      🧠 22:56 Could AI one day prove cryptography is hard enough to trust?
-
-
-      🪙 29:01 What normies should do, and why Eli says Bitcoin must talk soft forks
-
-
-      📱 37:27 Cape: Use code UNCHAINED for 33% off your first 6 months at https://unchainedcrypto.com/go/cape-sn
-
-
-      🐢 38:25 Dario and Sam talk of slowing down: can anyone actually pause AI now?
-
-
-      🏛️ 48:30 Will math professors end up like professors of the classics?
-
-
-      🛟 55:19 Galaxy's Sky bailout, WLFI's Dolomite loan, and Justin Sun's accusations
-
-
-      🚪 01:00:36 Is Starknet leaving Ethereum? Eli says ask again in one week
-
-      Learn more about your ad choices. Visit megaphone.fm/adchoices
-    status: generated
-    priority: 1
-    transcript_provider: mimo
-    transcript_job_id: d90ed0a4-d1b4-4c45-b186-b82b7935d6eb_2rzjykg6a6jt1kcf7k_38b3fe2fac16464283d9b1683f004df8,7f804380-4e29-49cf-98d4-794afd6f29f7_2rzjawg6a6o2y66f40_e59393b95f8c432ba76c9582a46ffd85,7049bedd-daab-41c6-b240-b2f8b9894e42_2sn0ugg6a6t43bjw1s_5634042c636f4e60a92500e50b2159d8,a93def3a-56c6-4420-a7f3-30a7e2e4061b_2rzkceg6a6yugfhkao_7dbd63420f714e75b77a2527bc531462,bc88f32f-0e98-4f58-a5e5-d56eda6a332f_2twgs5g6a75ol5ne2o_6ab79e23b8d241a79b1bda068586dc17
-    transcript_submitted_at: 2026-12-04T18:23:50.617Z
-    transcript_completed_at: 2026-12-04T18:31:20.901Z
