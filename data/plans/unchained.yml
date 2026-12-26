@@ -1,15 +1,130 @@
 source: unchained
-refreshed_at: 2026-12-25T18:07:40.232Z
+refreshed_at: 2026-12-26T03:02:47.935Z
 min_duration: 3300
-min_date: "20261204"
+min_date: "20261205"
 total_candidates: 6
-done: 5
+done: 4
 pending: 0
-needs_transcript: 0
+needs_transcript: 1
 transcribing: 0
 transcribe_failed: 0
 downloaded: 0
 episodes:
+  - id: 00e9abbc-0055-11f2-851c-a778bd4968bc
+    guid: 00e9abbc-0055-11f2-851c-a778bd4968bc
+    title: "The Uneasys: Uneasy Money EOY Awards 2026"
+    duration: 5062
+    published: Fri, 25 Dec 2026 23:15:00 -0000
+    published_sort: "20261225"
+    first_seen_at: 2026-12-26T03:02:47.927Z
+    url: https://pdrl.fm/98e0b1/traffic.megaphone.fm/LSHML7321761136.mp3
+    audio_url: https://pdrl.fm/98e0b1/traffic.megaphone.fm/LSHML7321761136.mp3
+    image: https://megaphone-images.spotifycdn.com/podcasts/00e9abbc-0055-11f2-851c-a778bd4968bc/image/6b9bf9efd3a20dda12db1b07db8d5dce.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress
+    summary: >-
+      A Morse code tweet, a deleted database, and $71 million frozen on Arbitrum: the Uneasy Money hosts hand out their
+      awards for 2026.
+
+
+      ========================================================
+
+
+      Thank you to our sponsors!
+
+        Already Have a Crypto-Backed Loan? Get a Better Rate with Arch Lending.
+
+      Arch Lending can beat your current crypto-backed loan interest rate by up to 2%, subject to eligibility. Plus,
+      refinance an eligible third-party loan by December 31 and pay no Arch origination fee. Use code SwitchToArch to
+      explore refinancing. Terms and eligibility apply.
+
+
+      Explore Refinancing
+
+
+      Your personal information may be more exposed than you think. Cape is a privacy-first mobile carrier built to help
+      protect your data and reduce unwanted tracking. Get 33% off your first 6 months with code UNCHAINED.
+
+
+      ========================================================
+
+
+      Hackers courted Drift's team in person for months, put up $1 million of their own money, and then took $285
+      million. Taylor Monahan calls it the heist of the year, and doesn't know how anyone will defend against the next
+      one.
+
+
+      On their last show of 2026, Taylor, Infinex and Synthetix founder Kain Warwick, and Austin Griffith of the
+      Ethereum Foundation hand out the Uneasys, their awards for the year's best and worst moments. Contenders include
+      Arbitrum's $71 million freeze, OpenAI's agent swarm at Hugging Face, and a Morse code tweet that got Grok's wallet
+      to send 3 billion DRB. Kain argues the L2 thesis is dead, Taylor says a security audit won't save anyone, and each
+      host owns up to a mistake, including Kain's failed plan to fix sUSD.
+
+
+      The grand prize goes to what worries them most about 2027. All three answers involve AI, and Kain ends on the
+      power gap between the labs and everyone else.
+
+
+      Hosts:
+
+        Kain Warwick - Host of Uneasy Money and Founder of Infinex and Synthetix
+
+        Taylor Monahan - Co-host of Uneasy Money and Security Expert
+
+        Austin Griffith - Co-host of Uneasy Money and Builder Enablement at the Ethereum Foundation
+
+      Timestamps
+
+
+      Timestamps may shift slightly because of ads.
+
+
+      🎬 00:00 Intro
+
+
+      🏎️ 03:56 Why Kain predicts a 2027 race to make AI agents respond instantly
+
+
+      🏆 10:03 Heist of the Year: how Drift's attackers spent months building trust
+
+
+      🧮 14:52 Did AI steal math? Why Austin gives the heist award to superintelligence
+
+
+      🤦 18:46 Dumbest Failure: a private key of 4 and a rough year for hardware wallets
+
+
+      💳 25:34 Arch Lending: Beat your current crypto-backed loan rate by up to 2% with code SwitchToArch at
+      https://unchainedcrypto.com/go/arch-podcast-sn
+
+
+      📱 26:24 Cape: Get 33% off 6 months with code UNCHAINED at https://unchainedcrypto.com/go/cape-sn
+
+
+      🧊 27:18 Best Save: how Arbitrum's $71M freeze changed the fight against hackers
+
+
+      ⚖️ 36:40 Technically Legal: how voters handed themselves dead DAOs' treasuries
+
+
+      🤖 42:40 Agent of Chaos: OpenAI's agent swarm, Morse code, and a lost database
+
+
+      🪦 50:28 RIP 2026: why Taylor says a security audit 'is not gonna save you'
+
+
+      🔗 57:29 Why Kain says the L2 thesis is dead and Ethereum no longer needs it
+
+
+      🥅 59:57 Own Goal: Kain's failed sUSD plan and the AI agents Austin yelled at
+
+
+      🌱 01:05:10 Faith Restored: why Kain and Austin are bullish on Ethereum's builders
+
+
+      😬 01:12:05 The Uneasy: why the AI labs' incentives worry Kain most for 2027
+
+      Learn more about your ad choices. Visit megaphone.fm/adchoices
+    status: needs_transcript
+    priority: 1
   - id: 91987372-fe8a-11f1-a449-4bfb16a33632
     guid: 91987372-fe8a-11f1-a449-4bfb16a33632
     title: Bitcoin Has Competing Plans to Defend Against AI and Quantum Attacks. Which Is Best?
@@ -578,105 +693,3 @@ episodes:
     transcript_job_id: 53774c84-e40f-451e-901a-3d31673acaa8_2tvlj1g6rzmvfkujuo_028c8f734d374edc964d588a58c24fff,28c6e8ac-6459-4df8-919e-d15c04c835dd_2tvqqpg6rzr285yark_2ede2c6dee4c41ce9e0057675d7afd64,b09a91f7-f03e-4869-b9c0-dc95a2290207_2u542ag6rzu6k5vu9s_d77697be1b4d4654840bf5d5d4cccb9a,9bdc44d0-aaea-4c89-8782-435c7a1bd642_2twu75g6rzx7q31lvk_90279f738646443989ea07919aa34268,e01ad8de-41b7-4044-8a31-db5644a36205_2twl07g6s01o0v1l34_1f69d857962140fba644d82ff832a659
     transcript_submitted_at: 2026-12-09T18:10:29.286Z
     transcript_completed_at: 2026-12-09T18:16:29.095Z
-  - id: 6a9675e2-f004-11f1-9d95-fbc26d313d93
-    guid: 6a9675e2-f004-11f1-9d95-fbc26d313d93
-    title: Why All Blockchains Must Become Post-AI and Post-Quantum Secure ASAP
-    duration: 3626
-    published: Fri, 04 Dec 2026 17:11:30 -0000
-    published_sort: "20261204"
-    first_seen_at: 2026-12-04T18:08:51.396Z
-    url: https://pdrl.fm/98e0b1/traffic.megaphone.fm/LSHML1485038284.mp3
-    audio_url: https://pdrl.fm/98e0b1/traffic.megaphone.fm/LSHML1485038284.mp3
-    image: https://megaphone-images.spotifycdn.com/podcasts/6a9675e2-f004-11f1-9d95-fbc26d313d93/image/d0c8820cde0c469b79ddf4b27342866e.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress
-    summary: >-
-      The NSA said migrate now, CISA said there's no immediate threat, and bitcoin fell about 15%. Justin Drake and Alex
-      Pruden on what the AI cryptography scare means.
-
-
-      ========================================================
-
-
-      Thank you to our sponsor!
-
-        Already Have a Crypto-Backed Loan? Get a Better Rate with Arch Lending.
-
-      Arch Lending can beat your current crypto-backed loan interest rate by up to 2%, subject to eligibility. Plus,
-      refinance an eligible third-party crypto loan by December 31 and pay no Arch origination fee. Use code
-      SwitchToArch to explore refinancing. Terms and eligibility apply.
-
-
-      Explore Refinancing
-
-
-      ========================================================
-
-
-      The NSA told industry to begin migrating to post-quantum cryptography immediately, Cloudflare CEO Matthew Prince
-      warned that anything using RSA or elliptic curve cryptography could be at risk, and bitcoin fell roughly 15%
-      overnight.
-
-
-      Justin Drake, researcher at the Ethereum Foundation, says crypto's cherished secp256k1 curve can no longer be
-      considered unconditionally safe after frontier AI found an improved classical attack, no quantum computer
-      required. He makes the case for big custodians entering "bunker mode" within 8 to 12 weeks, says the FOCIL upgrade
-      was pulled to make room for post-quantum work, and maps why Zcash's privacy pools could be an early target.
-
-
-      Alex Pruden, CEO of Project Eleven, then untangles the NSA's mixed signals, lays out what every chain should
-      prioritize, and argues Bitcoin is "intellectually very confused" about where its value comes from. The open
-      question: can crypto finish years of upgrades in months?
-
-
-      Host:
-
-        Laura Shin - Founder, CEO and Host of Unchained
-
-      Guests:
-
-        Justin Drake - Researcher at the Ethereum Foundation
-
-        Alex Pruden - CEO of Project Eleven
-
-      Timestamps
-
-
-      🎬 00:00 Intro
-
-
-      🧠 00:19 Why Justin says superintelligent AI forced a 'Lindy reset' on cryptography
-
-
-      🛡️ 12:04 Why most holders can wait while ultra-high-value addresses face real risk
-
-
-      🔐 21:25 Justin on Zcash's Tachyon pivot and why stealth minting makes it a target
-
-
-      💳 28:36 Arch Lending: Refinance an eligible crypto loan by December 31 and Arch will waive your origination fee
-      at https://unchainedcrypto.com/go/arch-podcast-sn
-
-
-      📉 29:26 Bitcoin's 15% drop and what the AI cryptography scare means for bags
-
-
-      🚨 33:20 Why Alex says the NSA set off a fire alarm, then said don't leave
-
-
-      ☁️ 37:57 Did Matthew Prince's RSA and elliptic curve warning sink crypto prices?
-
-
-      ⛓️ 41:37 Why Alex says a broken elliptic curve would mean 'ownership is gone'
-
-
-      🧭 46:24 Alex's four rules for every chain's post-quantum and post-AI upgrade
-
-
-      🟠 50:41 Why Alex says Bitcoin is 'intellectually very confused' about its value
-
-      Learn more about your ad choices. Visit megaphone.fm/adchoices
-    status: generated
-    priority: 1
-    transcript_provider: mimo
-    transcript_job_id: 2bc3709d-0b01-481e-b6b0-dd4fdde56049_2rzj8ag6a57p1uv8qo_2bc6d1ffcea3463eb8a6c51aa2557edd,1952ab8a-6ee5-4f08-b1a3-ddb599356d70_2u539wg6a5avf5fcw0_387e0848ef09492ab7cc078583f34114,ee1ee3d6-58a4-4142-90ee-c2636adbc796_2rzkihg6a5pb4skh6o_0904605871cb4bbf8aac06ced76bf1d0,3dc0cfda-91f3-438d-abc6-29aafad3afe1_2tvod0g6a64r9xe3uo_70f118c6aa174252bad10b31fe36aedb,12dbea7e-00ce-4a31-8475-a179f90fad20_2twugmg6a6iiphpvcw_37fdbec01f4e4a098ed339d99ebcdcea
-    transcript_submitted_at: 2026-12-04T18:08:52.623Z
-    transcript_completed_at: 2026-12-04T18:23:50.201Z

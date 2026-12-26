@@ -1,5 +1,5 @@
 source: taixian-zhihuo
-refreshed_at: 2026-12-25T18:07:40.319Z
+refreshed_at: 2026-12-26T03:02:48.056Z
 min_duration: 1800
 min_date: "20260101"
 total_candidates: 8
@@ -57,8 +57,8 @@ episodes:
     status: failed
     priority: 1
     transcript_provider: mimo
-    transcript_submitted_at: 2026-12-25T18:07:41.638Z
     transcript_job_id: fb4899a0-3f98-450c-b669-45f3005ced40_2u6aphg8d2opg7cfeo_2efe58b16b7e47e58b7f38b445c7c246,ef32c4fa-a982-47f0-b69e-1ff49f1afbf8_2rzh4kg8d2um9ffp4w_89cb422a2d4343738e021d8cf4016a65,b287c994-00e4-4bfa-a04f-c6d80b002c0b_2twaiig8d30n11hyww_35de55dce57e4389aa1393c7ffd11b8e,ca524aec-4b06-4b9a-bf3c-b6655402facf_2twi64g8d35zksd3pc_40a9660254b1410fa14f7dfb61e25265,23855d2f-1c69-4030-8565-cb1dc7dfb651_2two4ag8d3bx8xxm9s_fec3c8a762784392ad5274f43f08fc5c,6bb2a90d-370d-4170-8edc-f670be3e33a7_2twn9jg8d3gv8psu0w_a82bfac938184879b29fa274825a9030
+    transcript_submitted_at: 2026-12-25T18:07:41.638Z
     transcript_completed_at: 2026-12-25T18:17:22.179Z
   - id: 6b24dc47b9db55f80b2a8ca9
     guid: 6b24dc47b9db55f80b2a8ca9
