@@ -1,0 +1,30 @@
+title: AI模型的进化：能力、成本与安全
+guest: 敏浩
+guest_role: 播客主播
+tags:
+  - ai-research
+  - ai-safety
+  - ai-products
+  - monologue
+  - strategic
+summary: |
+  敏浩以孔雀、食物和天敌为比喻，讨论AI模型的能力、成本与安全。节目从评测和AI参与研发谈到企业支出、模型选型及安全风险，并区分已有观察和对未来的预期。
+core_ideas:
+  - 领先模型在公开测试中的高分，使新旧模型的能力差异更难衡量，精彩演示也不能替代全面评估。
+  - AI参与模型研发可能加快改进，但研发参与比例的未来预测仍存在不确定性。
+  - 敏浩引用Ramp覆盖企业的数据称，近期token用量增长，AI支出却似乎没有同步增长。
+  - 模型选型需要同时考虑能力、价格和使用场景；年度用量增长与月度支出变化也可能呈现不同趋势。
+  - AI安全涉及网络、数据和危险知识等多个方面，善于发现与修复漏洞的模型也可能带来攻击风险。
+id: 6b15ac0b1cf81347ed84ce50
+source: tulong-zhishu
+source_title: AI模型“进化论”---孔雀、食物与天敌---40页PPT solo
+published: 2026-12
+published_sort: "20261206"
+duration: 34m
+url: https://www.xiaoyuzhoufm.com/episode/6b15ac0b1cf81347ed84ce50
+status: generated
+article_path: episodes/6b15ac0b1cf81347ed84ce50/article.html
+base: /episodes/6b15ac0b1cf81347ed84ce50/
+visual_notes: false
+thumbnail: https://image.xyzcdn.net/FvvPM3sEvVQkdruogqL50XgNhZHi.jpg
+generated_at: 2026-12-26T18:55:48.616Z

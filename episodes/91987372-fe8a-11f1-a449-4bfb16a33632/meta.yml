@@ -1,0 +1,28 @@
+title: 比特币如何应对 AI 与量子计算风险：三种升级方案的分歧
+guest: Cory、Samson Mow
+guest_role: Swan 创始人兼首席执行官；Jan3 首席执行官
+tags:
+  - panel
+  - strategic
+  - technical
+summary: |
+  Cory 和 Samson Mow 讨论比特币如何为 AI 与量子计算可能带来的密码学风险做准备。围绕新地址是否保留现有签名方式，他们与主持人比较了用户选择、迁移成本、协议安全预期和治理风险。
+core_ideas:
+  - 威胁是否会出现、何时出现以及攻击成本多高，节目参与者存在不同判断。
+  - Wastestone、Hashstone 与 Stonecover 对新地址中保留旧签名的选择作出不同安排。
+  - 推迟迁移可能造成拥堵，新的签名方式也可能增加交易成本并改变钱包体验。
+  - 冻结旧资金和区分地址类型牵涉财产权与治理，嘉宾和主持人对此没有达成一致。
+  - 方案要落地还需要客户端采用和网络激活；节目所述一月底是草案计划时间。
+id: 91987372-fe8a-11f1-a449-4bfb16a33632
+source: unchained
+source_title: Bitcoin Has Competing Plans to Defend Against AI and Quantum Attacks. Which Is Best?
+published: 2026-12
+published_sort: "20261223"
+duration: 1h17m
+url: https://pdrl.fm/98e0b1/traffic.megaphone.fm/LSHML6915211715.mp3
+status: generated
+article_path: episodes/91987372-fe8a-11f1-a449-4bfb16a33632/article.html
+base: /episodes/91987372-fe8a-11f1-a449-4bfb16a33632/
+visual_notes: false
+thumbnail: https://megaphone-images.spotifycdn.com/podcasts/91987372-fe8a-11f1-a449-4bfb16a33632/image/7c9dab8453d3bf91d07ac16eea32952f.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress
+generated_at: 2026-12-26T18:48:25.582Z

@@ -1,0 +1,31 @@
+title: AI 十倍速的一周：Skydive、Astra 6.3 与垂直模型的处境
+guest: 黄东旭、Henry Yin
+guest_role: Llama Ventures 合伙人、MOE Capital 创始合伙人
+tags:
+  - ai-products
+  - ai-research
+  - robotics
+  - coding-agents
+  - strategic
+  - panel
+summary: |
+  黄红军与黄东旭、Henry Yin 从电脑操作智能体和多模态模型的体验出发，讨论 AI 如何改变软件使用、机器人控制与视频制作。嘉宾也分析专用模型的角色、工程验证、收入增长、就业及开源生态，并保留对实际部署条件和未来路径的分歧。
+core_ideas:
+  - 实时电脑操作让语音指令和屏幕动作衔接更快，但不同任务仍需要在人工操作、编程和实时智能体之间选择。
+  - 通用模型可能承担更多机器人任务，快速底层控制、物理反馈和真实部署仍有难题。
+  - 代码生成动画强调可调性，生成式视频模型和专用三维工具在特定场景仍有作用。
+  - 专业设计和科研需要可编辑、可测试的结果，模型能力提高不等于验证成本消失。
+  - 嘉宾看好企业应用和开源生态，同时对收入兑现、就业影响及开放模型的未来保留不同判断。
+id: 828bcc52-5523-4473-81b9-b35074967be7
+source: sv101
+source_title: E265｜AI十倍速的一周：聊聊Skydive、Astra6.3和被吃掉的垂直模型
+published: 2026-12
+published_sort: "20261220"
+duration: 1h31m
+url: https://sv101.fireside.fm/279
+status: generated
+article_path: episodes/828bcc52-5523-4473-81b9-b35074967be7/article.html
+base: /episodes/828bcc52-5523-4473-81b9-b35074967be7/
+visual_notes: false
+thumbnail: https://cdn.fireside.fm/file/fireside-images-2024/podcasts/images/f/f0f20376-8faf-4940-b920-84af6c734e2d/cover.jpg?v=6
+generated_at: 2026-12-26T18:47:40.548Z

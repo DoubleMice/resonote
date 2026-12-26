@@ -1,0 +1,31 @@
+title: Anthropic、Claude Code 与编程的未来
+guest: Boris Cherny、Katelyn Lesse
+guest_role: Anthropic 工程负责人
+tags:
+  - ai-products
+  - coding-agents
+  - ai-safety
+  - engineer
+  - interview
+  - deep-dive
+summary: |
+  Boris Cherny 和 Katelyn Lesse 介绍智能体如何改变编程、代码审查与工程协作，并讨论多智能体系统的适用条件。两人也谈到安全防护、基础设施迁移、工程师的专业判断，以及非工程师使用 AI 制作软件的前景。
+core_ideas:
+  - 持续运行的智能体可以承接较长任务，但工程师仍需决定目标、处理例外并协调团队。
+  - 多智能体适合可并行或需要不同上下文的问题，增加数量本身不保证结果更好。
+  - 自动审查和安全防护需要多层系统；嘉宾强调复杂工程问题仍依赖领域专家。
+  - 嘉宾分享 Rust 和 TypeScript 迁移实例，说明性能取决于具体系统和接口成本。
+  - 软件制作门槛可能降低，但推广速度和工程职业的长期变化仍有不确定性。
+id: p-7849
+source: lex-fridman
+source_title: "#507 – Anthropic, Claude, Claude Code, AI Agents &#038; the Future of Programming"
+published: 2026-12
+published_sort: "20261220"
+duration: 2h40m
+url: https://lexfridman.com/boris-cherny-katelyn-lesse/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=boris-cherny-katelyn-lesse
+status: generated
+article_path: episodes/p-7849/article.html
+base: /episodes/p-7849/
+visual_notes: false
+thumbnail: https://lexfridman.com/wordpress/wp-content/uploads/powerpress/lex_fridman_podcast_cover_3000.jpg
+generated_at: 2026-12-26T18:48:23.198Z

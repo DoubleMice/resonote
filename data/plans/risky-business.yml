@@ -1,9 +1,9 @@
 source: risky-business
-refreshed_at: 2026-12-26T03:02:47.967Z
+refreshed_at: 2026-12-26T18:07:30.733Z
 min_duration: 900
 min_date: "20260101"
 total_candidates: 50
-done: 5
+done: 7
 pending: 41
 needs_transcript: 0
 transcribing: 0
@@ -42,7 +42,7 @@ episodes:
 
 
       This podcast series is produced in partnership with SentinelOne.
-    status: failed
+    status: generated
     priority: 1
     transcript_provider: mimo
     transcript_job_id: 82161e47-dd55-4052-9957-dbaf5e5f3164_2tvup9g82eoalakwlc_f87327e4bb1a4252a2e3d389a853e8b6,eca628b8-eb97-464f-9c97-9193f74b0ad0_2twegrg82es8jhs0sg_c2fb632329ac4a0688ee1fd64b4896d2,86b256ee-dd19-47e6-9c11-32d3f4148946_2rzk16g82ex10u65mo_477b9af67fe1466dafb218bcef17e870,39792945-7647-4172-8efa-9085b5c38518_2rzk16g82f0oz62mf4_fc9dc1e2891343fb904fc4f2ef28ed32
@@ -109,7 +109,7 @@ episodes:
 
 
       This episode is also available on YouTube
-    status: failed
+    status: generated
     priority: 1
     transcript_provider: mimo
     transcript_job_id: e21bf109-f02b-4c48-80ab-60e6c6e17c19_2sn1r6g7pxjf800vls_c226da071f8e4974a8ec8b1c1ad8e647,a270e690-42a8-476a-befd-4fc181485ca7_2u54ocg7pxnqref7y8_6606e55bf1254260ac1e5f188d091fb3,d3de5893-2f21-411d-b659-692df616be8b_2rzkz5g7pxs6ifzfgg_65fa0621ce604b518910830a960be327,53940e72-1f33-4f2f-a052-871600771313_2u54ocg7pxyeucv56o_f48eb0f92ef645f19e19701e1d2a20f7,241e29cd-b539-4dad-993d-8e72eec54125_2sn1mvg7py2rqjypds_70bca50b0a6247cfa1617e231dc23aec

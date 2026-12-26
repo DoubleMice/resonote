@@ -1,11 +1,11 @@
 source: unchained
-refreshed_at: 2026-12-26T03:02:47.935Z
+refreshed_at: 2026-12-26T18:07:30.703Z
 min_duration: 3300
 min_date: "20261205"
 total_candidates: 6
-done: 4
+done: 6
 pending: 0
-needs_transcript: 1
+needs_transcript: 0
 transcribing: 0
 transcribe_failed: 0
 downloaded: 0
@@ -123,8 +123,12 @@ episodes:
       😬 01:12:05 The Uneasy: why the AI labs' incentives worry Kain most for 2027
 
       Learn more about your ad choices. Visit megaphone.fm/adchoices
-    status: needs_transcript
+    status: generated
     priority: 1
+    transcript_provider: mimo
+    transcript_submitted_at: 2026-12-26T18:27:13.363Z
+    transcript_job_id: 92e6a2b4-4812-4e36-8512-3ea2feaea9f7_2twbv4g8gow3yh105c_25d02e135c3844e6a8b82c29760324de,52dbae2b-4f24-42c7-8bb2-bff8ccb5c347_2u6anmg8gp1mpu3280_9d547460e9a945f68bcda0b7c271bc98,730a9635-c9f6-40ac-8d70-aac24cf071da_2twi60g8gp6sxk49a8_91b51a2582a54fe28725d0d0f196dc60,402c1e10-9bad-4156-a1cd-e98a4af83304_2rzgfhg8gpcgl9pngg_e28db839585b4c1d99acb8a914e6e91c,1792fd33-c352-44b2-8028-cc66437f30bd_2twkh0g8gphfsd2ww0_00ffced977984010befdc27d3c5d8668,a36ab62e-bfa5-4852-bfdb-b7e1f4dd6904_2twxcqg8gpm45ta03k_e8b26e1056294dd6bd1e83c11e1da95c
+    transcript_completed_at: 2026-12-26T18:36:33.832Z
   - id: 91987372-fe8a-11f1-a449-4bfb16a33632
     guid: 91987372-fe8a-11f1-a449-4bfb16a33632
     title: Bitcoin Has Competing Plans to Defend Against AI and Quantum Attacks. Which Is Best?
@@ -226,7 +230,7 @@ episodes:
       🎯 01:09:23 What would change Cory's and Samson's minds about the upgrade?
 
       Learn more about your ad choices. Visit megaphone.fm/adchoices
-    status: failed
+    status: generated
     priority: 1
     transcript_provider: mimo
     transcript_job_id: 485ea604-9bcb-4f24-8a0b-84de829c955d_2u54bcg85xs1b0d3pc_10dec20e6d9f411a82a22981e073da8f,025223b3-f334-4f39-9564-f70d62259935_2twmszg85xwz5wvugw_a0ed68174b5b4ab9aeb0656124f810be,f9127a92-af94-4f3a-bd2a-d6975eb2051c_2sn21eg85y1r9c5vr4_6bb129065bfb4d4187d93ea94ae37a2c,e27ed648-3893-4cfb-b024-db2c3700f9e6_2rzh5qg85y737nzmkg_54909adea6ba4477ad7162651ddd5f27,0538c372-6da8-4a3b-a018-b2d3337cb774_2twmszg85yc0ssrl6o_3dd6e4dd317148a882638075a2d23b3c,3ae0dd97-789d-4fa2-a2e8-dc1ee16531cc_2rzh5qg85ygkdk8k5c_40ce811d66b145febec23deaa8fff145

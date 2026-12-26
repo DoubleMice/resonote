@@ -1,0 +1,29 @@
+title: IIS 漏洞频遭利用，AI 攻防与钓鱼工具如何变化
+guest: James Wilson、Mark El-Khoury、John Cave
+guest_role: 安全新闻评论员与 Push Security 首席安全研究员
+tags:
+  - technical
+  - panel
+  - ai-safety
+summary: >
+  Patrick Gray 与嘉宾讨论影响 ASP.NET 的严重漏洞、自动化攻击对防守的压力，以及澳大利亚网络事件和美国安全政策争议。赞助访谈中，Push Security 的 John Cave 介绍浏览器攻击突破率、钓鱼工具的变化和
+  DOM 镜像。
+core_ideas:
+  - 影响默认配置的 ASP.NET 漏洞遭到广泛利用，后续例外更新和重启要求增加了修补工作的复杂度。
+  - 嘉宾讨论更快的补丁部署、限制系统暴露面和诱饵告警，同时承认各自的风险与局限。
+  - 网络安全模型的跨版本比较受基准差异限制，防守人员还面临模型拒答和任务持续性问题。
+  - 对儿童性虐待材料的服务商责任与端到端加密保护，节目嘉宾提出不同侧重点和未解决的问题。
+  - Push Security 用浏览器端数据观察攻击到达用户的情况；工具排名和攻击方法会随时间变化。
+id: risky-business-RB864
+source: risky-business
+source_title: "Risky Business #864 -- IIS had a bad week"
+published: 2026-12
+published_sort: "20261216"
+duration: 1h4m
+url: https://risky.biz/RB864/
+status: generated
+article_path: episodes/risky-business-RB864/article.html
+base: /episodes/risky-business-RB864/
+visual_notes: false
+thumbnail: https://risky.biz/static/img/rb-feed-main.png
+generated_at: 2026-12-26T18:52:15.151Z

@@ -1,0 +1,26 @@
+title: 世界如何被攻陷：1990年代，下篇
+guest: Kevin Mitnick、Elias Levy、Jeff Moss、Chris Wysopal、Steve Stone
+guest_role: 黑客、安全研究者及行业从业者
+tags:
+  - interview
+  - technical
+summary: |
+  本期回顾 Kevin Mitnick 的入侵与逃亡，以及1990年代公开漏洞引发的安全研究争议。研究者、会议组织者和咨询从业者讲述黑客社区如何与厂商、政府互动，逐渐形成安全行业的部分工作方式。
+core_ideas:
+  - Mitnick 讲述入侵、单独关押和逃亡经历；节目同时保留他对执法过程的个人说法。
+  - Elias Levy 认为公开漏洞可以帮助用户防御并督促厂商修复，但研究细节也能被用于攻击。
+  - Black Hat 和 L0pht 的经历显示，黑客研究逐渐与企业安全需求相遇，也引发社区内部的分歧。
+  - 研究者与厂商开始尝试在公开漏洞前预留修补时间，并记录通知与修复日期。
+id: HTWGO03
+source: risky-business
+source_title: "How the World Got Owned: The 1990s, Part Two"
+published: 2026-12
+published_sort: "20261221"
+duration: 46m
+url: https://risky.biz/HTWGO03/
+status: generated
+article_path: episodes/HTWGO03/article.html
+base: /episodes/HTWGO03/
+visual_notes: false
+thumbnail: https://risky.biz/static/img/rb-feed-main.png
+generated_at: 2026-12-26T18:45:11.413Z

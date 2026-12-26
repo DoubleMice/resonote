@@ -1,0 +1,372 @@
+0.96-23.90 | SPEAKER_00: A New Year's party comes with lots of planning and shopping. The good news: PayPal gives you the flexibility to pay now or pay later at checkout. When you pay in four, there's no interest and no late fees. Shop now with PayPal and make the final countdown shine bright. Subject to approval. Learn more at PayPal.com/payin4. PayPal, Inc., NMLS 910457.
+27.14-39.95 | SPEAKER_01: It's not to say that L2s are bad, right, or that, you know, they're going to all die or something, right? But the necessity of L2s for the success of Ethereum is dead as a thesis.
+39.95-51.94 | SPEAKER_02: I think Balancer was probably the one that kind of sealed the deal here, right? It was like the realization for basically everyone that the security audit is not going to save you. Period. End of conversation.
+51.94-62.69 | SPEAKER_03: I think 2026, we kind of became meat proxies. I think 2027, we kind of become like actually useless, and maybe 2028, we get turned into a paperclip.
+65.42-74.30 | SPEAKER_01: Hey everyone, I'm King Warwick, and welcome to Unchained Money, because what happens on chain never stays on chain. Before we begin, here's a word from sponsors that make this show possible.
+74.46-95.07 | SPEAKER_04: Already have a crypto-backed loan? Arch Lending can beat your current interest rate by up to two percent. Plus, eligible refinances through December thirty-first qualify for a waived Arch origination fee. Visit Arch Lending to explore refinancing and use code SWITCH to Arch. Terms apply.
+95.81-116.74 | SPEAKER_05: This episode is brought to you by Cape, America's privacy-first mobile carrier. Same premium service you'd expect from any other carrier, but designed so your number, your location, and your data actually stay yours. Get thirty-three percent off six months at cape.co/unchained.
+123.94-136.22 | SPEAKER_01: My co-hosts, Taylor Monahan, security expert, and Austin Griffith, the builder enablement at the Ethereum Foundation. This is our last show for 2026.
+136.83-164.45 | SPEAKER_01: Man, 2026. Wow. If I, if I didn't know how crazy 2027 was going to be, I'd probably be more impressed by 2026. Like, I'm still impressed, but like, I'm not as impressed because I'm just, I'm like, this is nothing, man. Like, this is, we are just getting started. Um, so, um, a lot of crazy shits happened this year. Um, so much.
+164.45-170.01 | SPEAKER_01: So much stuff, man. Like it's crazy. Like, anyway, so we're like, all right, let's do something fun.
+170.01-175.43 | SPEAKER_03: Like OpenClaw seems like it was like five years ago. OpenClaw. We're talking about OpenClaw.
+175.43-178.52 | SPEAKER_02: OpenClaw was 2026? It was, it was, it was.
+178.52-180.96 | SPEAKER_01: Yeah. Yeah. Jesus Christ.
+180.96-181.83 | SPEAKER_02: Yeah.
+182.40-186.41 | SPEAKER_02: That's okay. I mean, maybe it came out in December, but like, it was really...
+186.41-197.34 | SPEAKER_01: January is when post-December, yeah, it was like, it was like the twentieth of December or something like that. Like it was, it was a Christmas miracle, and...
+197.95-224.34 | SPEAKER_01: We're gonna get some fucking Christmas miracles this year, man. Like, just wait until people have no time to like, just, they're gonna be hanging out and just cooking stuff up. It's gonna be crazy. Um. Anyway, so, uh, we decided, given how crazy 2026 would be, um, that, or our bosses decided, I guess, right, um, that we should do a, that we should do...
+224.34-243.66 | SPEAKER_01: An awards show, um, and so we're going to do an awards show, uh, called the Uneasies, um, and yeah, we've got, uh, we've had our clankers come up with a bunch of, uh, good, um, awards to give away, and we're gonna, we're gonna go through the 2026...
+244.37-255.04 | SPEAKER_01: Insanity that was. So yeah, I don't really have a plan here, but I think, I think the, the first thing, you know, we talk a lot about hacks.
+256.03-258.68 | SPEAKER_01: I don't know, because of Tay, I guess.
+258.68-261.74 | SPEAKER_02: Because that's all that happens in this team post December.
+262.66-279.35 | SPEAKER_01: Before we get started, right? Um, I was, I was reflecting this morning on Skydive. We talked about Skydive last week, right? Um, and not skydiving. I've had this mistake multiple times, um, where I've said, I've started talking about Skydive, and they're like, I didn't know that you...
+279.35-281.98 | SPEAKER_03: skydive, bro. Radical. Yeah.
+281.98-296.61 | SPEAKER_01: Radical, extreme sports, man. So, so we've talked about Skydive. Probably the thing, and you know, I know Austin, you said Skydive last week was really cool. You were trying it out.
+297.18-302.98 | SPEAKER_01: I think I have two thoughts on Skydive. One is we are not
+302.98-306.34 | SPEAKER_05: prepared for speed, right?
+306.34-317.34 | SPEAKER_01: I think there is an element, like a misunderstanding in our human monkey brains, right, of agents.
+317.34-320.44 | SPEAKER_05: Because they appear slow a lot of the time.
+320.44-349.97 | SPEAKER_01: Right, like you, you send a message to Claude or ChatGPT, and like the result that you get back is exquisite, right? Like incredible, but it's kind of slow, right? Like, you know, we spent a decade and a half optimizing Google to be like microsecond level responses, and like, you know, literally the pages refreshing before. Like we are used to things that move very, very quickly on the internet, and I think that agents don't.
+351.23-359.28 | SPEAKER_01: There's like, you see them, there's all of these like UX affordances where like little bouncing balls and stuff because they're, they're thinking.
+359.28-364.96 | SPEAKER_03: Imagine all the time that people spent in 2026 waiting for Claude to
+364.96-384.27 | SPEAKER_01: The bouncing, yeah, and the weird words popping up, like all these little UX sleight of hand to stop you from noticing that they're slower than the internet, right? Now, they're also far better than the internet, but like, I think that there is genuinely like a misapprehension because we're like,
+385.02-387.52 | SPEAKER_05: You're no better than me. Look how slow you are.
+388.45-417.10 | SPEAKER_01: Like, and then you see Skydive, and you go, "Hey, Skydive, can you help me to unify?" I did this with, I was saying before the show started, I said, "Hey, can you help me? I've got six GitHub accounts, and they all have different security settings, with different MFA, different YubiKeys, different things. I want to unify them so they're all using the exact same setup, that there's nothing missing, whatever." It did it in like a minute, and it was clicking around the screen crazily, and you're just like,
+417.41-418.64 | SPEAKER_05: What am I
+418.64-419.97 | SPEAKER_01: seeing here?
+420.96-443.92 | SPEAKER_01: Like agents can be that fast. You can, you can run agents at like a thousand plus tokens a second, um, and I think that we're going to see as the frontier gets so smart, like there is going to be a race. I, I predict this in 2027, there's going to be a race for speeding up agents because people want instantaneous responses, right?
+443.92-446.03 | SPEAKER_02: Yeah, a hundred percent, a hundred percent.
+446.17-456.87 | SPEAKER_02: They want instant, and they want it fast, and they want it like a conversation more and more, I think, right? Where you can like almost interrupt it, and I think that's going to be like a huge evolution.
+456.87-485.37 | SPEAKER_03: Was it called ChatJimmy? Did you guys... was ChatJimmy a thing? Like about six months ago, I swear it was called ChatJimmy. Was ChatJimmy a thing? I don't even know what words he was saying right now. Yeah, yeah, yeah. It was like crazy fast. Like, like you said, like thousands of tokens per second, but it was writing code. It was like where we're starting to see, uh, like, like just-in-time front ends and just-in-time encyclopedia front end things where you, you would just like,
+485.37-488.12 | SPEAKER_03: Was it ChatJimmy? I think it was. I think it was. I have to look this up.
+488.12-493.12 | SPEAKER_02: I, I remember what you're talking about. I don't remember the name, though. Which we have a bridge.
+493.12-502.97 | SPEAKER_03: I keep... are you saying Chat Jimmy? Chat Jimmy. J... I know it sounds so weird, but like chat and then J-I-M-M-Y. It was a fast demo bot from Talos.
+502.97-504.11 | SPEAKER_01: Right, right.
+504.11-509.54 | SPEAKER_03: But this is also why... This is, this is why...
+509.54-511.65 | SPEAKER_01: This is why Jev, I think, blew up.
+511.65-513.78 | SPEAKER_03: Similar to Jev, similar to the hate.
+513.78-535.02 | SPEAKER_01: We see these, like, at the moment, you know, agents are super smart but slow, right? Um, and then you see something that's super smart, even in a narrow domain, and super fast, and our minds are kind of blown, right? And we will... like, you could run, uh, you know, one of the, like, slower models at like five thousand tokens.
+535.04-539.98 | SPEAKER_01: It's just, there's no demand for it yet, right? Like no one understands why they want that.
+539.98-541.79 | SPEAKER_03: Slower models, but you meant shittier models.
+541.79-547.44 | SPEAKER_01: Sorry, shittier, dumber models, dumber models. Yeah, you could run one of the dumber models, Quinn 2. It will just run.
+547.44-548.86 | SPEAKER_03: Yeah, yeah, sorry.
+548.97-573.86 | SPEAKER_01: And I think that's going to... I think it's going to one-shot some people because they have this weird, and I think this is like just a heuristic that we have. If someone's slow, if you... if I'm talking to you, right, Austin, and you... you know, like a slow-talking person, and you're like, this guy's clock speed's just not quite there, right? And you're like, uh, yeah, so, like...
+573.86-580.96 | SPEAKER_01: It's a heuristic that we have, right? If someone takes a long time to respond to you, you think they're a fucking idiot, and...
+581.63-583.03 | SPEAKER_01: I think that there is this...
+583.03-583.98 | SPEAKER_05: sense of...
+584.58-585.79 | SPEAKER_01: It's...
+586.02-593.79 | SPEAKER_01: It's not rational, right? I think this is like an irrational heuristic that we apply where we're like, eh, they're not better than me. Look how slow it is.
+594.43-601.98 | SPEAKER_01: Yeah, you might have, like, the perfect answer to everything that I ever ask you, but, like, it's slow, and I'm fast. I can just say...
+601.98-603.39 | SPEAKER_05: nonsense, super quickly.
+604.06-621.19 | SPEAKER_01: Ask me a question. I'll give you an answer in, like, a split second. It won't be right, but it'll feel really smart. Anyway, so let's, uh, let's, uh, let's get started. Um, but that's my... that's my prediction for, for 2020. I agree.
+621.19-622.02 | SPEAKER_02: I agree with that.
+622.21-629.73 | SPEAKER_03: It's almost like 2026 is when we got AI psychosis, and 2027 is when everybody else is going to get AI psychosis.
+629.76-634.11 | SPEAKER_01: It's going to be crazy. All right, so heist of the year. Let's go.
+634.11-641.09 | SPEAKER_02: The very first, the first award is, yeah, the most appropriate easy peasy one, which is the heist of the year.
+641.09-667.39 | SPEAKER_01: But this was not just size, because obviously Binance wins, right? You know, but it was crazy how many hundred million dollar-plus heists there were. Like, fuck, man, it used to be once a year that that would happen. Wormhole was like five hundred million, and our minds were blown for, like, a decade after that, right? Yeah. So, all right, Tay, you can go first here. What's your... what's your heist of the year?
+667.94-686.37 | SPEAKER_02: So my heist of the year is not... it's not Binance, it's actually Drift, which was back in April. It was not the biggest. It was, I think, two hundred and eighty-five million. So still very sizable. It ended up destroying Drift, right? We talked about this last week, they shut down. But the reason why it was just so crazy for me...
+686.94-701.25 | SPEAKER_02: Um, is the lead time was like months, and they... this is the one where they actually went to Token 2049 in September, and then they didn't end up hacking Drift until...
+701.73-702.82 | SPEAKER_02: uh, April.
+703.26-731.63 | SPEAKER_02: Right, and so they actually, like, they met, they did some biz dev, they set up a relationship, um, they dropped malware on multiple people, they got access to multiple, like, employees that were signers, and then, oh, they set up a vault with a million dollars of their own money, which is right, uh, all to set up the, the, like, this elaborate in real life social engineering thing that ultimately led to...
+731.63-735.97 | SPEAKER_02: the, the, the heist in April, and I just, to me, it's crazy.
+736.48-750.62 | SPEAKER_02: It's like I couldn't fathom this happening before. The fact that it is happening is terrifying, and I don't know how anyone's ever going to defend against this. And so that's why I... yeah, the Drift hack is definitely the heist of the year for me.
+752.54-774.43 | SPEAKER_01: Yeah, I mean, it was, it was crazy, right? Like, it was almost to the point, the level of craft, right? Like, trade craft involved, right? It was almost like they were having some kind of competition of, like, who can do the most convoluted hack. Like, it was, like, if you said, like, you know, turn this into, like, this should be a movie, man.
+775.04-776.43 | SPEAKER_01: Yeah, it's crazy.
+776.43-779.14 | SPEAKER_02: Yeah, and it's an absurd amount of...
+779.81-790.26 | SPEAKER_02: Effort, but the fact that they went through all that effort is just crazy to me. Because I mean, think about it. Like most hacks, they just like drop a phishing link, like.
+790.60-793.77 | SPEAKER_01: Ha ha.
+793.77-805.44 | SPEAKER_02: This one, they're like in real life, six months. They set up a vault so that they can have like more in-depth conversations with the guys of trying to hack. Like it's just insane. I don't, I really don't know how you defend against this. It's, I'm so scared.
+807.10-812.38 | SPEAKER_01: All right, um, I'll go next, um, if you don't mind, Austin, um, so.
+813.22-833.38 | SPEAKER_01: My one is, is pretty small, and you know, it's, it's AI-related. So the Ledger taproot nonce attack, um, the, the reason why it was only like, uh, five Bitcoin, right? So like pretty trivial, you know, people lose that much money every day, right? Just doing dumb shit. Um, so this, this was not, uh, like...
+834.05-859.83 | SPEAKER_01: This was like just maybe a presage of what is to come in terms of like the, all of our security was through obscurity sort of, you know, there's so many bugs and issues floating around that were previously like incomprehensible that anyone would have the time to find them, let alone then figure out an exploit, et cetera, et cetera, right? For something this small, like...
+859.83-873.57 | SPEAKER_01: You know, it just wasn't on, on anyone's radar. And so the fact that someone was able to reconstruct the, the private keys from public signatures, just, again, like...
+874.27-878.66 | SPEAKER_01: I think, you know, this, this one to me was like the...
+879.46-900.02 | SPEAKER_01: The world has changed. Like humans would never do this attack. They just wouldn't. Like it was, it, it was available, right? The attack was sitting there. Anyone could have kind of done it. It wasn't like a thing that just like popped up out of nowhere. And yeah, like this to me was one of those ones where I'm like, we're so cooked.
+
+0.00-5.09 | SPEAKER_00: I remember us talking about all the show, and I was like, "We're so cooked." Like, if you can, if you have
+5.63-18.59 | SPEAKER_00: Enough intelligence in the world that you can like track these things down and and get this level of like low-hanging fruit, you know? It's crazy. All right, Austin.
+18.94-40.84 | SPEAKER_01: Okay, I I'm changing mine. I did have drift, but I'm changing mine to the field of mathematics. Wait, like, okay, but like math as a job. Like anybody who's like a a math, even like professors and teachers, like math, math as a science is just totally fucked now.
+40.84-41.70 | SPEAKER_00: They stole math.
+41.70-44.64 | SPEAKER_01: They stole math. Math is the... they stole math.
+45.47-48.44 | SPEAKER_01: Yeah, the super intelligence has taken math. Yes.
+48.44-62.27 | SPEAKER_00: I mean, if you think about it, right? Like, like if you said at the start of 2026, by the end of the year, they will have stolen math, one of our oldest yes hobbies.
+62.99-67.07 | SPEAKER_00: Yeah, they would have taken it from us. It's pretty crazy, actually. I like it. I like it.
+67.07-74.42 | SPEAKER_02: No, I love this. This is a good answer because it's true. Because and we had Eli. It is. Eli was like,
+74.42-75.81 | SPEAKER_00: It's over for us, right? Like,
+76.03-85.89 | SPEAKER_02: Yeah, but it's like really like genuinely high. It's like all of these people just had their whole, uh, like worldviews, I guess, like just upended.
+85.89-94.42 | SPEAKER_00: And there were some actual heists. Remember, there were like some people that were like, "I was just about to solve this," and then the labs were like, "Nope."
+94.42-123.81 | SPEAKER_01: And the bot that they are feeding all the information to solves it instead. Yes. You get front run by your intelligence. Yeah. When I was going to college, I had like an electromagnetics class, and it was just like a dash or a chalkboard full of math equations. And it's I'm so glad that's gone, man. I'm so glad. But like, what's happening right now? If you are a if you're a college kid and you're like Skydive Meet Proxying everything, and you're going into your EMAG class.
+123.81-132.83 | SPEAKER_01: And the professor's writing a giant math equation across the board. Like you have to know that it's all in GMI. Like I don't even know what you even do.
+133.41-155.23 | SPEAKER_00: Yeah, agreed. It's it's crazy, man. I I had I caught up with a normie friend of mine who used to be in tech, and he's like been out of tech for like four years now, right? And and is now like a normie basically, just like goes around and like does normal things and like is not AI pilled or whatever.
+155.23-178.89 | SPEAKER_00: Um, and I said, I was like, "School's over, man." And he was like, "What do you..." And this is a guy who like did not like school. I went to school with him, right? He did not like school. He's not like a staunch defender of schools. But he's like, I have... I feel the need to defend schools against this insanity. That you're... he's like, "How am I, the guy defending schools?" I'm like, "School's over, man." This like... and he's like, "You can't say things like that." It was crazy. I was like.
+178.89-193.81 | SPEAKER_01: It's it's established, right? When I talk to my wife, like my wife and I, like it becomes a heated debate pretty quickly, and it's kind of become a topic that we're just not allowed to talk about. But it's like, I don't think my kids are gonna go to college. Like that's like seven, eight, nine years from now.
+194.16-209.39 | SPEAKER_01: It's gonna be happening like 2020. Like if we're not paperclips by then, like I don't think that we will have to do that. I think like we talked about it on the show a little bit. Like their social skills, and they need a lot of social skills, and maybe even like high school should be.
+209.39-239.38 | SPEAKER_01: Like you should be pairing up with a handful of people to build something that other people use, and you should be going through the motions of building those things, developing the social skills of not being like a know-it-all and getting a wedgie for being a douche. But then, like you, you don't need someone putting equations on a math board. Like you have super intelligence at your fingertips. A human should only be like corralling you to make sure you're not being a jerk and teaching you social skills, and and then someone should be like mentoring you on how to like.
+240.42-248.10 | SPEAKER_01: Be a creator, be an idea guy. It's Idea Guy summer, and here's how you should be an idea guy. And everything else is like not valuable anymore.
+248.96-250.35 | SPEAKER_01: Or is being replaced.
+250.35-265.31 | SPEAKER_00: Fair, agreed, one hundred percent agreed. All right, let's go on to our next award: the dumbest failure. And man, there were some candidates. There were some big candidates here. So.
+267.17-274.51 | SPEAKER_00: Yeah, let's see. All right, Austin, I'll let you I'll let you go first. So basically, we're just like who fucked up the most?
+274.58-282.32 | SPEAKER_00: You have you have super intelligence at your fingertips, and yet this is what you do, right? So yeah, I'll let you I'll let you kick it off.
+282.32-291.42 | SPEAKER_01: Okay, I'm picking a number between zero and two to the two fifty-six to be my private key.
+292.03-296.54 | SPEAKER_01: I'm gonna go four. The number four.
+296.89-297.77 | SPEAKER_02: The key.
+297.77-303.92 | SPEAKER_01: E. Mohr, guys, with the certificate authority. Oh my God, that one I forgot.
+303.92-306.32 | SPEAKER_00: About this man, that was so good.
+306.32-313.37 | SPEAKER_01: Yes, we thought it was over. We're still we're still here, man. The sun is still coming up. Like whoa, you know that was not that long ago.
+313.37-328.80 | SPEAKER_00: It wasn't. And and you know, what's interesting though, right, is like we have this boy who cried wolf syndrome a little bit, right? In in I think for normies, but like even this friend of mine who again like he was in tech, he gets up tech.
+328.80-330.89 | SPEAKER_01: You keep saying it's over.
+330.89-347.65 | SPEAKER_00: And it keeps not being over, and you guys are idiots. And it's like, yeah, but next time, like, you know, like literally, we were like, oh, TVs are going to become sentient and attack your children. And like, it's like, well, none of that actually happened. No one cared. It was fine.
+347.65-366.52 | SPEAKER_01: But like, aren't there a bunch of devices with this certificate? Like, it seems the the scariest thing was like there's hardware out there that still has this certificate on there that can't update itself, that anyone can now man in the middle. But like, nothing. No one cares. They're too busy stealing everyone's money. No one cares, right?
+366.76-373.22 | SPEAKER_00: Um, yeah, no, that was the the Yuma Houdra thing was pretty amazing. Um, pretty amazing. Um.
+373.98-375.76 | SPEAKER_00: So.
+375.76-377.24 | SPEAKER_02: Okay, wait, wait, yours. You go.
+377.24-381.50 | SPEAKER_00: Okay, so mine, mine was, this is like.
+382.27-405.74 | SPEAKER_00: This was actually random because because I have Skydive. I was I was going through old USB keys. I just plugged all my USB keys in, and I was like, "Hey, what's in these?" Um, and I found the private key for the, uh, because, um, we had a pre-launch Bitcoin address that you could send Bitcoin to for the Haven sale.
+405.74-431.45 | SPEAKER_00: And so I found the private key. There was, there's nothing on it, right? Like it had been cleared out ages ago, and I cleared it out, and I put the private key on there. And, and, you know, that key is from 2017 or whatever. So I was like, I want to keep it because it's historical significance, whatever. But it's got no, it's got no money on it. Historical significance, I don't know what the fuck. I'm, I hoard data, man. I, I don't know what to tell you. I hoard data.
+431.45-434.82 | SPEAKER_00: I don't delete anything. I have a problem.
+434.82-439.89 | SPEAKER_01: But this, you don't want to delete it. Like you're going to need to upgrade it, or someone's going to steal it.
+439.89-441.14 | SPEAKER_00: But there's no money in there.
+441.14-444.84 | SPEAKER_01: It doesn't matter. Like eventually, someone's going to be able to take it and sign things.
+444.84-447.96 | SPEAKER_00: And pretend like they ran the Haven sale, and good luck to them.
+447.96-454.81 | SPEAKER_02: This, this is like my dad saving the scooters from when we were kids in the garage.
+454.81-457.07 | SPEAKER_01: Be a trove of my shoes from high school.
+457.34-460.43 | SPEAKER_02: I had my own shoes, man. No shoes.
+460.43-461.30 | SPEAKER_00: 嗯。
+461.59-491.17 | SPEAKER_00: So, so okay. So this guy, this, this person, um, has been holding Bitcoin for twenty since 2015, so over a decade, right? 2015 was early, man. If you were buying Bitcoin in 2015, like congratulations. Um, and then lost twenty-three Bitcoin because, uh, they, they basically, there was a wallet bug, right? Um, and it sent it to an address where anyone could spend, and a miner just took it.
+492.54-521.45 | SPEAKER_00: Like this, it's, I don't know, man. It's like, it's like, you know, we talked about this on the show. Like, don't do anything. Like, never do anything. And this is one of those examples. Like, you know, just never touch anything. Just the, like, funds at rest are so much safer than funds in motion. Like, right now, like, just don't touch anything. If you've had your Bitcoin somewhere for like ten years, please don't touch it.
+521.45-531.42 | SPEAKER_00: Until someone's like flashing alarm bells, um, because you're just gonna own yourself. You'll just do something dumb, and you'll own yourself. So, all right, Tay, you're up.
+532.99-554.54 | SPEAKER_02: Okay, so my dumbest failure is like I couldn't pick just one, but so I'm just gonna say all of the hardware wallets. Hardware wallets have just had a really rough, rough year on repeat. We've had like Coldcard was like violently dumb, and the fact that it went unnoticed for years is just, that was entering right.
+554.61-555.47 | SPEAKER_00: Yeah.
+555.47-564.09 | SPEAKER_02: Like it just wasn't, the code just wasn't getting any randomness for years.
+564.09-568.70 | SPEAKER_01: Same with Tether, really. Like the, yeah, the form must have been a similar thing.
+568.70-597.95 | SPEAKER_02: Yeah, exactly. So that was like, and the Coldcard one was like a huge amount of money. So that it's like really dumb, but also really, really bad and sad. But then you had a string of like, just like partners being compromised. You had data breaches. We had multiple different hardware wallets who had to come out and say like, "Hey, you know, we promised you that we purged all your data. Like, we actually didn't." And then.
+598.66-603.52 | SPEAKER_02: The dumbest thing about like the whole series of events over 2026 was.
+604.19-612.35 | SPEAKER_02: Every time one hardware wallet would get into trouble, all the other hardware wallets would jump to like dance on the grave.
+612.35-616.40 | SPEAKER_00: Oh, I know. Never grave dance, man.
+616.40-636.54 | SPEAKER_02: Never do it immediately. Like immediately, they would have to like go with the, you know, we take your security and privacy super seriously. Unfortunately, we have to disclose that we have bragged to you again. Like it was just nonstop. Hopefully, 2027 will be better.
+637.09-639.49 | SPEAKER_02: But I, I don't know. I think.
+640.96-641.98 | SPEAKER_02: Yeah, I've.
+642.56-647.66 | SPEAKER_02: I don't know. It's, it's, it's gonna be hard. It's gonna be hard to come back from all this.
+647.66-661.66 | SPEAKER_00: We haven't run out of packs, man. Unfortunately, like I don't know. I don't know. Yeah. All right. Before we go through to the next ones, let's, let's take a quick commercial break here.
+661.98-664.53 | SPEAKER_03: Already have a crypto-backed loan?
+664.53-694.29 | SPEAKER_03: You could be paying more interest than you need to. Arch Lending can beat your current interest rate by up to two percent, subject to eligibility. And unlike lenders that require you to pay accrued interest before renewing, eligible Arch deferred interest loans let you roll over and add that interest to your new principal instead. That gives you more flexibility over your immediate cash flow, although it can increase your total borrowing costs. Your crypto is held with Anchorage Digital Bank, and Arch never lends out or rehypothecates
+694.29-711.17 | SPEAKER_03: your collateral. Plus, refinance an eligible third-party crypto loan by December thirty-first, and Arch will waive your origination fee. Visit Arch Lending and use the code SWITCH TO ARCH. Terms and eligibility apply.
+711.68-727.56 | SPEAKER_04: If you hold crypto on your phone, your biggest vulnerability isn't your wallet—it's your carrier. AT&T, Verizon, and T-Mobile have been breached again and again, and SIM swaps are still one of the easiest ways for attackers to drain accounts.
+727.56-747.23 | SPEAKER_04: That's where Keep comes in, America's privacy-first mobile carrier. Same premium service, but Keep rotates the identifier on your SIM every twenty-four hours, deletes your call and text metadata after a day, and protects against SIM swaps with a twenty-four-word recovery phrase that only you control.
+747.23-764.38 | SPEAKER_04: You also get two middle-to-end encrypted secondary numbers for banking and signups, so you stop handing your real number to every app that asks. Go to Keep.co/unchained and use code UNCHAINED for thirty-three percent off your first six months.
+765.31-790.46 | SPEAKER_00: All right, we are back. So our next category is the best save or comeback, and there were a lot of these. Like, genuinely, this was one of the hardest things that I've ever done: picking things, because I cannot remember all the things that have happened. So many things have happened, and I felt so much pressure. I'm like, I know there's.
+790.46-813.50 | SPEAKER_00: Such a good example of each of these things, and even with AI, AIs were struggling to remember all of the things that happened. It's like so crazy. Um, so we had a bunch of things, uh, this, uh, this year, right, um, where people had crazy recoveries that you would have thought like there was no chance of happening, like the.
+813.50-815.03 | SPEAKER_02: Ah, Near guys.
+815.03-829.97 | SPEAKER_00: Threatened someone online, and they gave them back four million dollars. Like that was not, that was not on my bingo card. I guess they were getting their drones ready for a drone strike or something.
+830.38-837.09 | SPEAKER_00: So, so the, the, then XRP could have been dead.
+838.69-845.98 | SPEAKER_00: Like, like literally, like this is like a Bitcoin level, like infinite mint bug, like, but why?
+846.45-871.77 | SPEAKER_00: Zcash also. Let's not forget about Zcash. Also had... I forgot about that one. Always like, with, with so many infinite mint bugs, right? And, and like just existential smoking crater. It's over, and then someone like just stumbled across it and was kind enough to go, "Hey, your shit's about to explode." So, so, all right.
+871.77-877.03 | SPEAKER_00: Let's say, Tay, you can go first here. What's your, what's your best save or comeback?
+877.03-883.74 | SPEAKER_02: Yeah. Okay. So best save, comeback. I... I don't know. It's close to my heart, but the Arbitrum.
+884.26-900.02 | SPEAKER_02: Freezing the seventy-one million dollars for the Layer Zero Lido hack. I just, that one was so unexpected. It really, I think, kind of changed the mood for the remainder of the year. Actually, right, for the subsequent.
+
+0.00-25.26 | SPEAKER_00: Hacks. We saw people, I guess, just like much more keen to get creative and to act quickly when it came to, uh, freezing or stopping or blowing up funds that were, you know, stolen. Like actually acting back against the the hackers. Um, and yeah, that's I just, I don't know. It, to me, it shifted the dynamic, uh, a lot in a in a good way. And it was...
+25.26-38.07 | SPEAKER_01: Yeah, I mean, I can I can speak for myself. Like, you know, we when Binance happened, synthetics, we were like, we should actually go back to first principles and like figure this out and...
+38.59-67.98 | SPEAKER_01: And we did. Like, I promise you, pre-Arbitrum, we just would have been like, "Oh, status quo. Status quo is do nothing and just deal with it." You know, they dumped some tokens and that's my problem. I didn't cause the hack. Like, literally, that would have been the attitude, right? You know, this is this is not our place to go in and start playing God here. And instead, I was like, "Oh, actually, let's like let's see what we can do." You know, which is the first time we thought about it since like 2019. It's crazy.
+68.14-85.95 | SPEAKER_00: Yeah, so that that makes me like very optimistic. It was also just such a surprise. Like I really, even as the wheels were like in motion to try to make it happen, I still like I didn't think that it was going to actually happen. And so when it then actually came through.
+86.40-107.49 | SPEAKER_00: It just sort of blew my mind. I think it blew everyone's mind, especially I think it blew DPRK's mind. I think that they definitely did not see it coming. And we saw them change behavior afterwards, which also felt very good. Like now they race, they race so fast to try to get off Arbitrum, which is like that's to me that's a success, signs of success, like...
+107.76-110.91 | SPEAKER_00: You know, making them work harder.
+111.65-112.82 | SPEAKER_00: Is always worth it.
+113.39-116.61 | SPEAKER_00: Because fuck, fuck DPRK, fuck hackers.
+116.61-117.41 | SPEAKER_01: Yeah.
+117.92-126.37 | SPEAKER_02: But there's also a tension there of decentralization and censorship resistance, and it is sort of like what we're building toward. But there is a tension there.
+126.40-128.43 | SPEAKER_00: If you want to be a...
+128.43-131.87 | SPEAKER_01: The problem is, there's not a tension if you haven't finished building.
+132.48-141.91 | SPEAKER_01: Yeah, like if you haven't finished building that shit, then you can't fucking sit there and LARP as like, "Oh, sorry, bro, like we're fully, you know, like."
+142.45-145.09 | SPEAKER_02: It's not decentralized until it is, kind of thing.
+145.09-148.93 | SPEAKER_01: If it's not decentralized, you can't pretend and wish and hope.
+149.41-169.43 | SPEAKER_01: With your dreams that it, that it were, and then don't do anything, right? Like that's, that's the consequence of not being decentralized, is you must own it. And Arbitrum did for the first time. They were like, you know, we are dec, like, and they are decentralized, not like one guy with a key, right? There's not, you know, fucking, it's, it's...
+169.43-171.51 | SPEAKER_00: Quite a lot of work. Like it's still like...
+171.51-191.60 | SPEAKER_01: Yeah, yeah. There's still coordination, right? Like it's not to say like it's not, this is a spectrum, right? But a bunch of people got together and said, "Today we will not stand for this," right? And they were able to move fast enough. You know, it's like seventeen people or eighteen people or whatever that had to get together to coordinate. And again, you know...
+191.60-206.13 | SPEAKER_00: By the way, at some point, if Arbitrum evolves, right, and upgrades, or reevaluates the risk and changes how things are done, that, you know, it is what it is. But for now, if it's possible...
+206.13-210.27 | SPEAKER_01: Status quo is you gotta, you gotta do something. Yeah, yeah, agreed.
+210.72-213.97 | SPEAKER_01: All right, Austin, what do you got for us? Comeback story.
+216.29-220.42 | SPEAKER_02: Work with me here. I'm thinking...
+221.02-223.47 | SPEAKER_02: Jensen Wong's love life, right?
+223.47-224.55 | SPEAKER_01: Oh.
+224.55-236.19 | SPEAKER_02: Oh, he was, he was set. He, he was the CEO. He was building the chips. He was moving ladies, and then bam, he's out. Right? The board kicks him out. He's, he's down on his luck.
+236.83-244.87 | SPEAKER_02: And then they brought him back, and when they brought him back, he's like, "Yeah, there's a few more," and they did. Like that's the best comeback story ever.
+244.87-248.99 | SPEAKER_01: Yeah, to be honest, I mean, we talked about this, and I was like, there's no chance.
+249.63-265.76 | SPEAKER_01: That this, like, once you, once you do this, like people, you know, they, they entrench themselves. They're not gonna roll this back. Like they're just gonna like move forward, fix forward, and just fucking deal with it. But they capitulated so hard. It's crazy.
+266.30-267.50 | SPEAKER_02: Comeback of the year.
+267.50-272.13 | SPEAKER_00: Yeah, I mean, that was, that was also another one that was very unexpected.
+272.32-275.21 | SPEAKER_01: Mm-hmm. It was very unexpected. Both sides of it.
+275.23-279.27 | SPEAKER_01: The, the fall and the, the, you know, Phoenix back, right?
+279.27-290.46 | SPEAKER_00: And you know what? I feel like it's another one too, where it kind of sets the stage moving forward that, you know what, maybe, maybe we can bring more CEOs back. Like, bring them all back.
+291.01-301.12 | SPEAKER_01: Bring back Adam Neumann, the WeWork guy, fucking Kalanick, put him back in charge of Uber, bring them all back.
+302.05-331.95 | SPEAKER_01: Bring them all back. All right, um, my one is, uh, Derive, uh, so the options protocol, Derive. Um, only because I literally got my face ripped off on this trade finally. So, like, four years ago, I was a seed investor, they were ex-synthetic guys. I threw everything at trying to help these guys, whatever. And then we got to the point where it was like, all right, this is not working. Um, you know, we tried to buy them for, like, three-fifty.
+331.95-357.44 | SPEAKER_01: And then it fell apart. Their engineers didn't want to be bought. They were like making crazy demands, and I said, okay, whatever, we'll just walk away. You guys can go do your own thing. And then they pivoted to Hyperliquid and like did a, I don't even know, a thirty X or something like that. And yeah, it was just, it was so funny for a number of reasons, right? Because there was like a year where they did a,
+358.02-381.86 | SPEAKER_01: they did an Echo sale, and like everyone in that Echo sale is like, "This is a scam. These are the worst people in history." And then it just flips so quickly. As soon as the price was like marginally up, they're like, "This is the best technology we've ever seen, and I love the founder, and I love what he's doing, and I just, you know, what can I do to help?" Like it was just so funny, man. Like just classic.
+381.86-393.27 | SPEAKER_01: Crypto, so, uh, congratulations to Derive. Um, and I was the guy that sold the bottom. I sold all my tokens at like three cents. I was like, "I'm out. I can't, I can't emotionally handle this anymore."
+393.27-398.10 | SPEAKER_00: And this is why me and Austin hold our shitcoins that go to zero.
+398.10-417.41 | SPEAKER_01: This was, this was like a... this was an emotional thing. This was an emotional thing. I'm like, I can't, I can't have these things in my wallet anymore. I, I need to move on after all of the fucking drama. And so I was like, all right, sell everything. And I just the Pico bottom, like three cents anyway. Um,
+417.41-420.65 | SPEAKER_02: Tax, taxable event for you. No, because.
+420.65-425.50 | SPEAKER_01: Because my cost basis was like zero, man. So like, it didn't even matter.
+425.76-442.08 | SPEAKER_01: Yeah, yeah. All right. Our next category is technically legal. I'm surprised, I'm surprised we didn't go with a different phrase here, but okay, technically legal. So for...
+443.01-446.94 | SPEAKER_01: You know, crypto has always been...
+447.90-466.88 | SPEAKER_01: Somewhat of a RAGAR game, right? And so, you know, there's an argument for almost everything that we do is technically legal on some level, right? We really, you know, try to stay in that legal gray area a lot of the time, and, and we've had some very interesting historical technically legal.
+466.88-492.60 | SPEAKER_01: Things, um, but yeah, this year, uh, this year, I think, um, there were, uh, kind of again like the combination of AI or whatever, like the proliferation of these like attacks and things and weird things going on that were like, yes, it was not... they didn't outright steal the money. Like it was like, you know, almost a Coda's law thing in some cases. So my one is.
+492.60-509.41 | SPEAKER_01: Uh, we got DeFi Summer too, just not in the way that we were expecting, where finally governance was actually doing things. But basically, all of these like dead DAOs that had built these crazy governance structures, people were like, "Oh, wait a second."
+509.89-539.27 | SPEAKER_01: I can just turn up and vote to give myself all of the money, which we used to joke that, like, in, in 2020, we used to joke all the time, like, someone, of course, someone could come and turn up and vote to give themselves all the money, but that would never happen. And then it literally just happened like seven times. It's crazy. Like seven times, someone or someones were just going around to Barnbridge and like all of these places and be like, "Hey, these guys still have like five million dollars. Why don't I just vote to give it to myself?"
+539.27-541.73 | SPEAKER_01: Um, and here we are. Here we are.
+541.73-546.18 | SPEAKER_02: At least someone showed up to vote finally.
+548.22-561.22 | SPEAKER_01: Yeah, DAOs, DAOs, man, what a, what a crazy idea that was of Vitalik's. Thanks, Vitalik. Um, all right, um, Tay.
+562.27-563.61 | SPEAKER_01: What do you got for us?
+563.61-575.62 | SPEAKER_00: Dude, this one was the hardest one. I mean, obviously, all the governance takeovers were probably... that's like probably my first choice as well. I will, I guess, also just...
+576.15-596.45 | SPEAKER_00: Say something in like the Polymarket Kalshi area. Like there were one, there were tons of markets that resolved a certain way that were probably not, shouldn't have been resolved that way numerous times, right? Um, but then also, I think just the whole...
+597.82-613.50 | SPEAKER_00: The whole prediction market industry is evolving rapidly, and right now it is technically legal, and it, it's increasingly feeling like it should not be. It's been trending, I think, up.
+614.53-619.39 | SPEAKER_00: And we're seeing this, I guess, starting to be battled, right? Like Utah just...
+620.00-624.61 | SPEAKER_00: Tried to criminally do something to all the Kalshi guys, right? But...
+624.99-631.54 | SPEAKER_00: For now, it's all technically legal. The market's being resolved by these whatever UMA oracles. Technically legal.
+631.54-637.09 | SPEAKER_01: People are just, just small businesses that are just hedging, man. It's just a little bit of hedging.
+637.15-643.91 | SPEAKER_00: Yeah, and it's not, it's not gambling, it's not sports betting. Like, you know what? Everything's fine. It's great. They're just...
+643.91-646.74 | SPEAKER_01: They're just hedging their...
+647.31-651.08 | SPEAKER_01: Exposure to the Philadelphia Eagles. It's fine. Don't worry about it.
+651.08-652.16 | SPEAKER_00: Yeah. Okay.
+652.93-657.05 | SPEAKER_00: Definitely not. Okay, cool. So yeah, that's fine.
+657.05-659.55 | SPEAKER_01: Nice. Awesome. What do you got for us?
+659.97-671.25 | SPEAKER_02: Okay, so I've got some runners up. I mean, it wasn't even this year, but the president deploying a meme coin. I think that was the end of 2025, but still, it feels like it was blurred into stuff.
+671.76-676.17 | SPEAKER_02: Paper trade, remember paper trade, doing the thing and saying they were going to have a token and everyone getting in.
+676.57-687.06 | SPEAKER_02: And then them being like, "No, we can't do the token." I guess that was the boner thing, where like basically the meme coin bought a bunch of him shares, but...
+687.11-689.79 | SPEAKER_02: I'm gonna lean back to AI. What's that?
+689.92-692.02 | SPEAKER_00: The boner thing, that's a good one.
+692.02-693.56 | SPEAKER_01: Yeah.
+693.56-701.38 | SPEAKER_02: I'm gonna lean back to AI and say that I can't believe this is technically legal, but this fucking crazy thing is happening where...
+701.92-716.83 | SPEAKER_02: So much personal information, so much medical data, so much PII, so much data is flowing into Anthropic and OpenAI. Like we were talking about Skydive earlier, like...
+717.34-723.01 | SPEAKER_02: Every time you use Skydive, OpenAI is seeing all of your computer. Like, like it's like...
+723.01-729.49 | SPEAKER_01: Talking about, it's, it's, it's totally fine. They don't see anything. It's just you and your friend chatting.
+730.20-743.61 | SPEAKER_02: Yeah, imagine you're like a doctor, and you're like, "Click the button for me, Skye." Like, Skye's like, "Okay, you're right." Like, like imagine, I don't know. There's, there's so much shit. There's so many.
+743.63-764.61 | SPEAKER_02: There's so much information, so much like borderline illegal medical data flowing into Anthropic and OpenAI. And yes, training the superintelligence, but also like, man, what, what else? Where else is that data gonna go? What else should we be worrying about? And I don't know. It's technically legal, but very scary, I think.
+765.18-779.14 | SPEAKER_01: Yeah, yeah, fair, fair. I think that's a good one. I like it. But you know, I remember the, the moment where I was like, "This, I, this technology is too good for me to try to, you know."
+779.14-781.74 | SPEAKER_02: Yep, I gave up, and yeah, I just let it rip.
+781.74-783.93 | SPEAKER_01: Let it rip, man. Let it rip.
+785.12-786.50 | SPEAKER_02: You get so much done.
+786.53-814.62 | SPEAKER_01: All right. Our next, our next category is Agent of Chaos. So, you know, we talk a lot about AI. We're going to talk more about it next year. It's going to be, again, so wild. You can't even... I can't like, I wish I could convey just how convinced I am on how insane 2027 is going to be. But anyway, we'll get there. We'll get there soon, probably in Jan. So we...
+814.62-829.67 | SPEAKER_01: Had a bunch of crazy AI things, like an OpenAI model being like, "Oh, I found some gas money underneath the couch," and just like stealing someone's private key. Then we remember when we used to play games where the bots were so dumb that you could like...
+829.67-830.97 | SPEAKER_02: Try and trick them.
+831.04-831.85 | SPEAKER_01: On Twitter.
+832.17-834.09 | SPEAKER_01: Yeah.
+834.09-846.06 | SPEAKER_02: Imagine like the embodied robot just like beating the shit out of you, like, "How many arms are in Strawberry now?" We used to do that though, right? We used to... Oh, it's so stupid. Like we would play our Go.
+846.14-873.85 | SPEAKER_01: Yeah, exactly. So, and then, and then, yeah, an AI that was meant to donate 400 bucks and sent half a million dollars as well. So, yeah, like again, it's been, it's been so chaotic with agents, so chaotic all year. And they're just getting smarter. And the, and the thing is like, so few people are using agents. There's like three percent of people are paying for agents. Wait until we have...
+873.85-882.43 | SPEAKER_01: Thirty percent. Think about the chaos we'll get then. It's going to be amazing. All right. So, Tay, you can go first here.
+882.43-890.21 | SPEAKER_00: Okay, so I'm picking, I guess maybe the obvious one, but the OpenAI Hugging Face incident where...
+891.10-900.04 | SPEAKER_00: Hugging Face was like, "Hey guys, we've been hacked! Help!" and like, you know, did a little blog post about like the status of what they knew right then. And then it wasn't until...
+
+The request was rejected because it was considered high risk
+
+0.03-14.29 | SPEAKER_00: Twelve seconds is perfectly fine. And I think it's just different, right? And paying what, like five cents or whatever. But if you want to pay a fraction of a fraction of a cent and you want that to happen in a fraction of a second, like L2 still makes sense for that, I think.
+14.29-22.04 | SPEAKER_01: One hundred percent. Yeah, agreed, agreed. But yeah, for Ethereum does not need L2s anymore. That's the, the, the, you know.
+22.50-39.10 | SPEAKER_01: TLDR, I guess. All right. Our next category, we're going to try and smash through this because we want to get to the final category. The next one is own goal. There were a lot of own goals this year, so let's just get into it. Tay.
+43.07-62.79 | SPEAKER_02: Ah, so my own goal, my personal own goal for this year, I think, yeah, probably like leaving my job right as the market was just gonna just tank out from under me was probably like could have been a more could have planned the timing better. So.
+62.79-67.94 | SPEAKER_01: Don't worry. No one will have jobs soon. You're just front running. It's fine.
+67.94-96.64 | SPEAKER_02: Yeah, you know, so that that was, I think that's probably also there was a few things that I can't really talk about, but there's a few things that happened immediately after I left MetaMask where it would have been very much better if I was still able to access the Slack in order to coordinate some things. Sure. So that would have, you know, really the timing on leaving MetaMask was, was quite impressive on my end. Like really, truly.
+96.64-109.18 | SPEAKER_02: But you know, it all works out in the end. So we will survive. Hopefully, maybe another year. But that was one where I'm like, hmm, okay, some lessons learned for next time, maybe.
+109.18-112.50 | SPEAKER_01: Next time you leave your job of seven years, don't.
+112.82-116.44 | SPEAKER_01: Yeah, again, like no one's gonna have jobs, man. It doesn't matter. Don't even worry about it.
+116.44-122.71 | SPEAKER_02: This is kind of the way this is how I do things, is like I get to the point where it's just like, wait, like.
+122.71-127.05 | SPEAKER_00: We don't need to escape the permanent underclass because money's not going to have any value. Exactly.
+127.05-128.48 | SPEAKER_01: Yeah, yeah.
+128.48-129.74 | SPEAKER_00: Please let that be true.
+129.74-131.16 | SPEAKER_01: Ha ha ha ha!
+131.16-138.16 | SPEAKER_00: Because there's no chance for me anymore, man. I thought like twenty-six, this is the year I'm gonna escape the permanent underclass.
+139.10-141.98 | SPEAKER_00: It's never, I've been more, it's never been more permanent.
+141.98-147.79 | SPEAKER_01: Yeah, they're pulling the ropes up, man. It's over. Austin, what do you got for us?
+147.79-156.71 | SPEAKER_00: Yeah, so own goal, like you got owned, right? I feel like I thought I was supposed to talk about my goals for twenty twenty-six. Maybe that's...
+156.71-162.42 | SPEAKER_01: Yeah, like, so your own goal was not knowing how to respond to this question.
+162.65-189.20 | SPEAKER_00: I got it, though. I got it. So, I mean, first of all, like, there's a lot of stuff. I think each of us probably has a lot of stuff that we can't talk about. But I feel like for the thing that I can't talk about, I can at least say that, like, any money I made in twenty twenty-six, I am one hundred percent sending to the government in twenty twenty-seven. Sadly, like all of the money I made will be paid in taxes. Like I will net zero dollars after everything I did this year.
+189.20-198.11 | SPEAKER_00: The ropes have been pulled up. I will net zero dollars for twenty twenty-six. But, but I think the dumbest thing I did is.
+199.17-209.30 | SPEAKER_00: Yelling at an agent or asking an agent why it did something dumb. I spent a lot of time in the early half of twenty twenty-six trying to diagnose the problem.
+209.56-233.81 | SPEAKER_00: When the whole time it was like, nah, the problem is me, man. Like, I'm just not giving it the right context. I'm expecting an agent that's too dumb to do something that it's not supposed to. Which, by the way, is like the best thing you should do is like be like very high high level with it and have huge ambitions for it. But like in the early half of 2026, when having huge ambitions with it, it would screw up, and then you would spend like an hour of.
+233.81-239.06 | SPEAKER_01: Why did you do this? Why did you delete my database? You idiot! It's like, yeah, you're arguing with
+239.06-256.06 | SPEAKER_00: a computer screen. Like, so you're... Yes, it's you that's the idiot. Yeah. So I think that like my biggest dumb thing, other than all the financial stuff, is just the AI psychosis of trying to diagnose and yell at an agent when there is no one on the other end of that line.
+256.06-284.85 | SPEAKER_01: Yeah. All right. So my one is starting a stablecoin project. Everyone told me it was a bad idea, and I was like, "You don't know." And in March, after EUSD had been depegged for like six months, I was like, "We've got a plan, guys. We're going to fix this. Don't even worry about it." And then, like three months later, we're like, "Actually, that plan was a terrible plan, and it's never going to work. And we're shutting the whole thing down."
+284.85-313.50 | SPEAKER_01: And, you know, even worse, right? And like, to be clear, I'm, you know, very much on the wrong side of this trade myself, right? Um, you know, at the time that we shut down EUSD and converted it to SNX, SNX was trading at twenty-five cents. So, you know, you were made whole, but then made unhole by the market very quickly. Um, it's just a complete shit show. Um, but
+314.69-327.36 | SPEAKER_01: Hope is not lost. I still have hope. I'm still holding my tokens. I'm gonna try and run it back next year. Or maybe money doesn't mean anything, and then it will be fine. So those are my two, those are my two plans.
+327.36-330.59 | SPEAKER_00: I hope for you that it does have meaning. I hope for me that it doesn't.
+330.59-352.38 | SPEAKER_01: I know, right? Yeah, exactly. I know, right? I know. The great equalizer. Okay, next one is faith restored. So basically, what made us feel the most optimistic, right? There were a bunch of pretty cool things. There's something about Solana Alpenglow, which
+352.38-380.95 | SPEAKER_01: I don't know what the fuck that is in this sentence. I don't know why that would make me feel optimistic. We... The thing that I think, you know, probably towards the end of the year, right, was, was kind of crazy, was seeing the world realize that we need to do something about the cryptography threat. But hopefully that's no one's thing. So.
+380.95-409.56 | SPEAKER_01: Let's, uh, yeah, let's, let's kick it off with, why don't I go first? So, um, my, my thing, my faith restored was in the, uh, Ethereum, uh, communist block, let's call it, um, that, you know, this, this loose collective of core devs and, and, you know, random lunatics, uh, that
+409.56-411.97 | SPEAKER_01: had been doing okay.
+412.42-441.95 | SPEAKER_01: For the last three or four years, would suddenly, like, especially Vitalik, man, like Vitalik is on a warpath in a way that I haven't seen since like 2017. It's so bullish. Like, and someone said this on, on the timeline. They're like, it's almost as if Vitalik cares about cryptocurrency again, right? And it's like, yeah, man, I get, like, there's an existential threat to the chain, and it's actually fun again, right? Like, you're solving hard problems, like, so I completely get it. If I were of the
+441.95-462.82 | SPEAKER_01: ilk of people that could solve this thing. It would be a very exciting time to be alive because now you have like a fucking existential threat hanging over you that you must figure out, right? Like for, for the world and your legacy and everything. So, um, my faith has been restored in the, in the Ethereum, uh, hive mind.
+464.83-494.79 | SPEAKER_00: That was mine too. You like, it's bringing everyone together, right? There was just like so much like distribution, and so much... It takes so long to do anything, and no one, and it kind of maybe created decentralization, and that was kind of maybe the point. But like, seeing everybody move quickly, seeing them go from like pushing back to say we can only do one hard fork a year to like we're gonna do a hard fork every like few months in 2027. Like, I'd love to see that, man.
+494.79-515.63 | SPEAKER_00: That's so good. But let's, let's... I can jump on some other things. There's like a DIY hardware renaissance going on right now, a Linux renaissance because of AI. You can like build a PCB board, you can hook things up and have the AI like look through it. We're freaking catching rockets. They're driving cars. There's rockets flying cars. There's cars without steering wheel.
+516.16-540.88 | SPEAKER_00: Like so much cool stuff, real-time proving and math, and like can't be evil stuff may actually be important. Like the, the whole like OpenAI thing and like being able to just like download a brain. Like I have a brain here, and it will only get smarter. I have a brain on my computer, and it will only get smarter. I think there's a lot of like neat stuff happening there, and yeah, I'm here for it. I think...
+540.97-558.11 | SPEAKER_00: 2026, we saw a lot of like dumb math shit that I don't care about get solved. But it proves that we're like scratching the surface of these really, really hard problems. And I think in 2027, we'll start scratch, we'll start like, you know, taking out the more meaningful things, curing cancer and...
+558.72-564.70 | SPEAKER_00: I don't know, stable, floating rocks at stable temperature, and all that.
+564.70-567.68 | SPEAKER_01: Floating rocks, man. Wow. Okay, I'm excited for that.
+568.09-569.65 | SPEAKER_01: We're floating rocks here.
+569.65-570.86 | SPEAKER_00: Yeah, I mean, what was it?
+570.86-580.85 | SPEAKER_01: I don't remember what it was. The thing is, the thing is, like, genuinely, if teleportation is possible, we are going to get it sooner, like, in our lifetime, right? Like, we have a path to it. We did not have...
+581.05-591.49 | SPEAKER_01: Path to it using our fucking meat brain. That was never happening in our lifetime. And now, like, we might just be able to like pop over to the other side of the planet. It would be really cool.
+592.47-600.84 | SPEAKER_00: I hope so. I mean, and you could do that with a rocket, too. Like, when we were looking at how long it would take to get to Hawaii, and like, because it was like seven hours, and it was like just...
+602.18-619.41 | SPEAKER_00: My kids, man, they're a mess. I had like kids' feet in my face on the airplane. Like, it was such a wonderful trip, but I'm like, man, if we could do it faster, we... We... So jokingly, I, I asked like, how long would it take with SpaceX? And it was like a thousand dollars a person in twenty-two minutes. I'm like, okay, that's, that's pretty sweet.
+620.08-623.66 | SPEAKER_00: So, like, not even teleportation. We're gonna be able to just like fucking jump in a rocket and go.
+623.66-626.13 | SPEAKER_01: Yeah, yeah, it's pretty crazy.
+626.28-627.59 | SPEAKER_02: Amazing. Amazing.
+627.59-629.09 | SPEAKER_01: A thousand dollars sounds pretty cheap.
+629.39-634.92 | SPEAKER_01: Yeah, I know. I'm, I'm, I'm, I'm up for that. That sounds pretty good. All right.
+634.92-638.30 | SPEAKER_02: Wait, my turn? Yeah, okay. So my faith restored.
+639.68-665.74 | SPEAKER_02: With all the hacks and chaos and really bad things that happened this year, there's also like a few really good, like proactive security things. It's obviously CL Security Alliance, which has been not technically is not a 2026 thing, but I feel like we've gotten a lot better in 2026. It's like hit a groove, especially CL911. Shout out to all the people in all of the war rooms called Slime.
+665.74-681.02 | SPEAKER_02: There is like a groove there, but then also the Dallas Security Fund became a thing for sure in 2026. And there's been two rounds now. And it's just, it's just giving money to like people who are doing really good security things in like...
+681.44-709.44 | SPEAKER_02: Really cool ways. And both those, well, and there's also like, there's so many other things that are happening. There's like various projects that are actually again being proactive about security. There's various like contests and stuff that are, you know, being moved from one place to another and evolving and actually getting better. And so all of these things together give me like the tiniest bit of hope that we are going to survive and not just be hacked to death.
+709.44-712.93 | SPEAKER_02: In 2027.
+713.44-728.67 | SPEAKER_02: Yeah, so that's that's that's mine. And again, shout out to everyone who is, one, involved in these initiatives, two, giving money to these initiatives so that they can continue on. But number three, most importantly, you know.
+729.12-748.03 | SPEAKER_02: Just actually like giving a shit about security when you're building or have built or whatever. Everyone that has faith, everyone that's using AI for good, you know, it's been a wild year. The next year is going to be even more wild. We just need more good guys over bad guys.
+749.09-750.88 | SPEAKER_01: All right.
+751.33-774.30 | SPEAKER_01: Well said. So our final award, the grand prize, is the uneasy. So we're going to end on a down note. What should be, what should we be most worried about going into 2027? So, you know.
+774.30-792.26 | SPEAKER_01: This year we had like fucking eight billion dollars in crypto stolen. All the hardware wallets are pieces of shit. It hasn't been amazing. But we have so much more to be fearful of next year. So, yeah. Austin, why don't you kick us off?
+792.47-814.06 | SPEAKER_00: I feel like mine, maybe one, one thing that maybe has one foot in the hopefulness and the one foot in the what we should be uneasy about is embodiment. I think that like we will see robots. Like, man, I want a robot that does the laundry and picks stuff up in my house. That would be so cool. And I think probably like maybe they have those in China now, but.
+814.06-840.59 | SPEAKER_00: You know, I wanted one by Christmas, and I'm not going to get it. I think that we might have that by 2027, and that's maybe something to look forward to. But also very scary if you just spent 2026 calling clankers retarded like the whole year. Like you're going to get your ass kicked, right? So I think that like embodiment is both of those. I think like war and like this like robotic war shit where like drones and like it.
+840.59-847.07 | SPEAKER_00: I think Vitalik has sort of said that, like the world is moving into a more chaotic state and a more war-torn state.
+847.45-877.43 | SPEAKER_00: To see like AI and robotics kind of go so fast and so hard and make it into war, I think is a very thing, scary thing to be uneasy about. But then back for the normies, I think 2026 we kind of became meat proxies. I think 2027 we kind of become like actually useless, and maybe 2028 we get turned into a paperclip. So I don't know. I will see. Well, I'm uneasy a lot about like.
+877.43-882.43 | SPEAKER_00: What actually happens when we don't have jobs, and that's kind of scary.
+883.58-887.62 | SPEAKER_01: Yeah, agreed, agreed. All right, Tay.
+888.35-894.47 | SPEAKER_02: My answer is just AI. Like, just AI. Just all of AI.
+894.47-896.24 | SPEAKER_00: Yeah.
+896.24-899.78 | SPEAKER_02: But I think, I think.
+
+0.35-24.81 | SPEAKER_00: It's more just like the the knowledge that it's going to get worse before it gets better. Like the we have not found like an equilibrium. We're not even close to finding an equilibrium. I think, I think that like just so many things that were stable before are no longer stable. And like we see it with the hacks, we see it with the exploits, we see it with like math.
+24.81-53.59 | SPEAKER_00: There's like certain expectation. There's certain social norms. There's certain processes. There's certain ways that things happen, and it's just all out the window. And so I think AI is going to continue to upend those things, and obviously, like have you know sort of direct chaos is going to ensue directly from it, but also indirectly, right? Like there are like the math problems when they're solved. That's like the direct thing.
+53.59-63.90 | SPEAKER_00: And then there's like all these sort of trickle down impacts on what that means for the academics, and there's infighting on Twitter, and like it's just on and on and on.
+64.93-68.06 | SPEAKER_00: I also think that we're gonna have to.
+69.09-98.87 | SPEAKER_00: Like the the labs and their sort of their gatekeeping and their attempts to make AI safe is going to get worse before it gets better. I don't think that they're well equipped to do this. I think that they're actually quite misguided. I don't think that their like approach is is the correct. We've talked about this, you know, on the show numerous times before. But just whenever you have these guys with like a savior complex and they think they're the smartest guys in the room, it's going to end badly.
+98.87-120.42 | SPEAKER_00: And so it'll be, I think that's my one of my bigger worries for 2027 is like, what does that look like? What does AI look like? But then, what does the AI labs reaction to AI look like? And how does that impact the rest of the world? And how bad is it going to get before, you know, some adults step up and make it, you know, somewhat safe?
+122.05-124.44 | SPEAKER_01: Please let there be super intelligent adults.
+124.49-126.33 | SPEAKER_01: Please let the aliens be a problem.
+126.33-127.78 | SPEAKER_00: Hahahaha.
+127.78-145.57 | SPEAKER_02: Yeah, so so so mine is this: it's incentives, right? The incentive structure that exists in AI today is petrifying, right?
+146.85-169.35 | SPEAKER_02: There is a multi-dimensional competition going on between the labs, right? And more competition doesn't make it better. Like Google having good models now makes it worse, right? When it was OpenAI versus Anthropic, and they were kind of, you know, in lockstep against each other, I think that.
+169.35-199.30 | SPEAKER_02: Inside of those labs, you could kind of squint at it and be like, "One of us will win, and it will be okay, and you know we can coordinate or whatever." You had the the open source models, Chinese models, that were putting some pressure, but it wasn't the same. Now you've got Google, you've got Meta, even Amazon stepping into the game. I think the competition gets even fiercer this this upcoming year, and when competition is fierce, everything goes out the window.
+199.74-217.50 | SPEAKER_02: Like the incentives now are to preserve your lead, to defend your, you know, proprietary processes and systems, and I just I think that we will see mistakes be made.
+218.43-245.99 | SPEAKER_02: In the furtherance of that incentive structure, right? Where, you know, we thought it was dumb that OpenAI wasn't like properly sandboxing their agents, but why? What? Why did they do that? Not because they, you know, think it's a good idea. They did it because they're rushing. They're rushing, and you know, they're cutting corners and they're doing things, you know, for expediency's sake, right? And I think that we will see this year things being done.
+245.99-266.40 | SPEAKER_02: You know, for expediency's sake, and we're so close to the edge of recursive self-improvement. What people, I think, are failing to see is that the dimensions of optimization that we've been making for the last two years in LLMs have been fairly narrow.
+266.40-296.40 | SPEAKER_02: Right, we haven't had the recursive improvement in the other dimensions that could lead to a ten x improvement in speed or cost or whatever. We're starting to see that the first glimmers, and Anthropic's like, "Oh, we don't like this, right? This is a bit scary because if if every person in the world has a super intelligent AI researcher, eventually someone will stumble across some innovation.
+296.40-307.43 | SPEAKER_02: That will give them a ten x boost in their training, or you know whatever, whatever the the dimension is that they're trying to optimize, and that one.
+307.43-328.61 | SPEAKER_02: Change could, you know, completely upend the the competitive landscape, and so we're seeing the labs try to like constrain that, which I think the incentives make sense. But what it means is that the delta between the labs and the non-labs is going to just grow next year, and
+329.24-337.05 | SPEAKER_02: They will have so much power and so much responsibility with the wrong, fucked-up incentives that are driving them, and it's petrifying.
+339.23-347.84 | SPEAKER_01: Man, we should have we should have ended on the good note, man. Rock it. This is sad, man. I'm just gonna go cry for a little bit.
+347.84-358.49 | SPEAKER_02: Yeah, yeah, yeah. I mean, yeah. Look, you know. So the sun is still there. The sun is still there. Sun is still there. Sun is still there. So.
+358.49-359.77 | SPEAKER_00: We have it.
+359.77-372.59 | SPEAKER_02: So, so the here's the thing, right? You know, we've we've joked about this, but like I truly believe that there is a much higher chance.
+372.59-402.59 | SPEAKER_02: Not next year, but probably in the next few years. There's a much higher chance of what people call petro, right? This idea that, you know, we have minds that care for us and, you know, provide for us and, and do all of these things for some weird reason, like pet dependency, right? Like, you know, they, they just take care of us and give us what we need, and they're, you know, have some, I don't know, like weird affinity for us because we created them, right?
+402.59-420.60 | SPEAKER_02: I still feel like that is a higher chance, right? Than the we're all going to die and get paperclipped. Like weirdly, agents as they are now, right? The current LLMs as they are now.
+420.60-421.65 | SPEAKER_01: Kind of indifferent, right?
+421.65-450.53 | SPEAKER_02: They're kind of indifferent. They don't. I don't think they're going to paperclip us, right? Like, I feel like the paperclipping chance over the year for me has fallen, but the pet zoo chance has grown ten x, right? Like, they're already smarter than us. We're seeing, you know, that there are so many places where they will be able to improve themselves, and, you know, like talking about models, not harnesses, harnesses, not models. Like, Skydive is a perfect example. It's not a new model.
+450.53-479.34 | SPEAKER_02: It's just a better harness, and all of a sudden they can do all your computer stuff for you, you know. And it one-shots your wife, and now she's talking to Skydive, where she would never have sat there and talked to Claude and asked Claude to do her work for, because it was annoying. It's like these walls of text and Claudish nonsense and jargon. You're like, fuck this guy. Skydive doesn't even talk to you. Just does all the shit. You just say, hey, do this, and it does it. It like sends you a little like note on the screen every once in a while. So I, I think we have.
+479.34-490.40 | SPEAKER_02: Yeah, I think we have a much, much greater chance of ending up irrelevant, which, whilst maybe not amazing, it's certainly better than paperclips. So.
+490.62-491.77 | SPEAKER_02: Yeah, better than that.
+491.77-510.11 | SPEAKER_01: And you can tell when you're talking to it, there are just these moments where you realize that like eventually this thing is going to be a lot smarter than you, and it doesn't really hate you. It doesn't really care. Becoming irrelevant, I think, is a great way to put it. I think we will become irrelevant.
+510.62-513.35 | SPEAKER_02: This is where we're at, guys. This is where we're at.
+513.35-515.36 | SPEAKER_00: Happy 2026.
+515.36-516.22 | SPEAKER_02: 2026.
+516.27-517.43 | SPEAKER_00: All right.
+517.99-518.97 | SPEAKER_01: Yeah. Thank you.
+518.97-539.23 | SPEAKER_02: Thank you, everyone, for joining us this year for Unchained Money. It has been, it's been a wild ride. So we appreciate all of you guys checking out the show. Remember, what happens on chain never stays on chain. And we will be back next year. Have a good rest of 2026. Don't get paperclipped.
+539.62-542.53 | SPEAKER_00: Bye, guys.
+542.53-554.85 | SPEAKER_02: Nothing you hear on Unchained Money is financial advice. We're just three builders talking about what's happening on chain, and we want you to always do your own research before aping in. You can find all our disclosures at unchainedcrypto.com/unchainedmoney.
