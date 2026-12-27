@@ -1,0 +1,33 @@
+title: 从 xAI 到持续学习：沈驿康谈模型竞争与去中心化
+guest: 沈驿康
+guest_role: Learning Machine 创始人兼 CEO、前 xAI 预训练团队成员
+tags:
+  - ai-research
+  - startup
+  - robotics
+  - interview
+  - founder
+  - deep-dive
+  - technical
+summary: |
+  前 xAI 预训练团队成员沈驿康回顾模型竞争、用户反馈和 AI 创业环境，并解释大规模预训练中的数据、架构与稳定性问题。
+  他区分递归自我改进与持续学习，介绍个人模型和去中心化服务的设想，也讨论技术路线与商业回报尚待验证的条件。
+core_ideas:
+  - xAI 的工程效率和算力并不能替代稳定的战略方向及持续的用户反馈。
+  - 编程和长程任务能力进步迅速，但经济回报受组织、市场与运行成本影响。
+  - 现有递归自我改进主要沿既定目标优化，能否自主提出新能力仍不明确。
+  - 持续学习希望让模型部署后继续积累知识，个人模型和私有数据应用仍有技术与产品条件需要验证。
+  - 预训练需要协调数据分布、架构、计算精度和规模预测，逐代积累训练经验。
+id: 6b05746801b0ab432eddab62
+source: xiaojun
+source_title: 158.【2026年复盘】和沈驿康聊，黄仁勋、xAI内幕、RSI、持续学习、去中心化、预训练白盒、硅谷创业地图
+published: 2026-11
+published_sort: "20261124"
+duration: 3h23m
+url: https://www.xiaoyuzhoufm.com/episode/6b05746801b0ab432eddab62
+status: generated
+article_path: episodes/6b05746801b0ab432eddab62/article.html
+base: /episodes/6b05746801b0ab432eddab62/
+visual_notes: false
+thumbnail: https://image.xyzcdn.net/FurWrf4ZieQvH2g1luFh4PcFMzLR.png
+generated_at: 2026-12-27T18:22:54.952Z

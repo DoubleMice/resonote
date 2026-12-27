@@ -1,9 +1,9 @@
 source: xiaojun
-refreshed_at: 2026-12-27T03:02:55.718Z
+refreshed_at: 2026-12-27T18:07:40.265Z
 min_duration: 3600
 min_date: "20260101"
 total_candidates: 4
-done: 1
+done: 3
 pending: 0
 needs_transcript: 0
 transcribing: 0
@@ -167,7 +167,7 @@ episodes:
       DISCLAIMER: 本内容不作为投资建议。
       CONTACT: xiaojunzhang@lisw.ai
       Jump into the new world-and explore with us!😉
-    status: failed
+    status: generated
     priority: 1
     transcript_provider: mimo
     transcript_job_id: 9c3ff649-fb99-41ce-98d9-4e5370f05f41_2sn1yig7pzo9o75r7k_284abbd14f56401fa8cdbccbc8ca4f1a,ab7ba279-d777-42e6-9027-acc71a65a1d9_2rzkz5g7pztndkjmdc_0511eea68bc3462c8a85c3cda06f6d14,2c558e58-3cbe-4502-8904-ab409a21171c_2twc9ig7pzxp7lua68_92091b098ae0448b9d1c451301f13535,0e3539e2-f985-444a-bdbc-7a4e9b0393a2_2twfkjg7q01e7h8g00_07be7eb74a2840f1a7454b480ff257c3,cc0a0953-67ce-4f9f-95e0-c8e716ea55f4_2sn1yig7q06ay80pa8_511672cf6dee4a678e62c4784e043452,a468b367-2d70-4f47-b9f9-1a4f27af49c1_2twhx5g7q0bz7aark0_781de4e782464db8b37f4002e56bcb8e,c9416c62-c39f-4ef5-8592-e9e716978819_2u54yng7q0gaux7ocg_efc48cdf836140709c392eab379b1945,3c758a72-8c4d-496d-9dec-03bf96f8de65_2twfkjg7q0ksbxm51c_8ec035f5d2dd4485a324a7a655fb58e8,e0849532-072b-409b-be00-f30e9cba4ffd_2twlctg7q0paks2e4g_9a178b64c49940cdb07480af5fcb87ab,7f702ef5-dca8-44b5-971a-157f1ddc04cb_2tvup9g7q0tm3xqm80_13aacd74021544f2890988d9d37e7fb3,eda19062-9f71-430e-ba78-cdc1c9152978_2twmszg7q0xvrnk000_138d517696764987bc01523c77d45b3e,279a3538-e6e2-4b86-9fd4-cc20c6d532d2_2sn20jg7q11wa6sw74_7416e8467bd9408ba24de3995a9eefaa,40b23972-7233-4845-9740-a9bdda494859_2twgepg7q16e5uc0lc_68a028c6656a49dbaf629ffc841f744a,aef730d9-ecfc-40c9-ac9c-414ff965d4de_2u54ocg7q1ay8w68e8_8f016c0e11bf4f00865e7b1df8f2aa42
@@ -305,7 +305,7 @@ episodes:
       CONTACT: xiaojunzhang@lisw.ai
 
       Jump into the new world-and explore with us!😉
-    status: failed
+    status: generated
     priority: 1
     transcript_provider: mimo
     transcript_job_id: d8b0b29a-5469-4ec7-8ffc-75509e04d7ec_2rzh2yg7q3cnk1y8e8_6956a23670024f76a26538f436b802ce,c671ef1f-5c87-4a26-8fa9-cb72f7388f27_2twb90g7q3g3ppqcqo_dabc838c39234cd0886ea2ea6a810553,3c064afc-02e8-4f2d-9f94-1a9d575d28aa_2twat5g7q3jrzvhxq8_4ceb2ca7c9124953882032c9e582f15c,d02324e8-446e-454a-9b6c-bcf73e3222c8_2twqnqg7q3mscvp79c_8fc9b324b74647078b8bae35fd49cc2b,38808c4f-0415-4825-96a7-c93ecfe245ea_2rzgw7g7q3qqxsg5j4_73c7b505034e4abb9f2194519f5d8a85,79e282ca-c3f1-45b3-a309-2fd50318e793_2twt9wg7q3va5oj2m8_40c93364d2c849aa85f97e69c9b77cf4,1453e865-7c93-487f-a718-bd7e5228a0ac_2twc9ig7q3ytzxzx8g_aa193c084e3341f3a799dbe5a3808977,0f0c57e0-43e9-4b92-b5eb-7b9e9d4a90f1_2twbnag7q43of5cwe8_ca07545aacf44192951ac1a1599f4d7b,121da360-f0b8-4393-855c-9f2743689902_2u526zg7q46xlnk1kw_cd05a2a5abff459baeb82ca92e6379b8,11b89e0d-667a-4d9e-9526-6cb31b0423b0_2twgepg7q4an9vnlkw_4a99a964d16f4862bbcdb2fa441c20b7,7caf49ce-96c2-4792-a6cb-81ac4443391b_2rzk16g7q4ds0r2800_57791a66394f4f8d98aa8e2620e597e0,d57d4f0e-ee40-401a-911d-d0eca3de5b77_2rzh2yg7q4erulrkzk_0990cb3989f54b2c8d50e5325b651f10,84a93035-4f5a-4c73-b209-40f973821360_2sn0cjg7q4i2kygem8_4a2918aacac44d4b899365f04b597aff,a34d378e-7679-4602-b892-2ca34b42f341_2twqnqg7q4ip8zfp4w_eb843456bb494fadb7f27106b3822539

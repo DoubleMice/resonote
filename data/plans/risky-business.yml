@@ -1,10 +1,10 @@
 source: risky-business
-refreshed_at: 2026-12-27T03:02:55.678Z
+refreshed_at: 2026-12-27T18:07:40.231Z
 min_duration: 900
 min_date: "20260101"
 total_candidates: 50
-done: 7
-pending: 41
+done: 10
+pending: 40
 needs_transcript: 0
 transcribing: 0
 transcribe_failed: 0
@@ -140,7 +140,7 @@ episodes:
 
 
       This episode is also available on YouTube
-    status: failed
+    status: generated
     priority: 1
     transcript_provider: mimo
     transcript_job_id: 0eb0f8eb-26a1-46be-9b65-982ec705f690_2twlctg7q1ceg7py4g_5563bb6cbda94af79de76768ee22f47e,504125fe-84b8-4980-8814-349d66b584cc_2u532dg7q1gzvvev40_ac8a9ed037844540a1c674629b0f20de,314da98a-0b99-44b1-bca9-2e2292d5d835_2u54t6g7q1l0mmfmyo_2a0d875022394f2588a74d83533a00c0,f9d05141-21b9-490b-86da-c80e7c3311ba_2twg7pg7q1p9w68hds_098dc0448be94d949b2250e45fbbb8c1,5e73e993-d13f-4feb-80eb-eb5a8eef6fb7_2u532dg7q1u9stji80_24d3027333f147abbee8c9a01d9115a9
@@ -173,7 +173,7 @@ episodes:
 
 
       This episode is also available on YouTube
-    status: failed
+    status: generated
     priority: 1
     transcript_provider: mimo
     transcript_job_id: 3ffd08d4-37eb-472c-b485-9d8e38127e90_2smzo0g7q4lv560gzk_2e8f8f885e7540c7849a53ccf4329757,9735be84-468c-43fe-9665-e189080aa178_2tvup9g7q4po12zym8_c8a41e581f9a460288ecc685a6b8288e,9d531866-c97c-41a0-b0e7-0035491588cb_2tvli5g7q4ungnrpc0_9e09f635f601475fb66e1f2edb159aac,a0c3dc79-8baa-4269-ba1e-d5df060f16c4_2u54bcg7q4xns2am0w_3cec873bb59b42e9b5f7721476351db6,f41d247b-63dc-4451-9b17-cb74e7391201_2u54ocg7q51csdjy0w_d8705e0e992c44dfb82318f716c104e3
@@ -207,7 +207,7 @@ episodes:
 
 
       This episode is also available on YouTube
-    status: pending
+    status: generated
     priority: 1
     transcript_provider: mimo
     transcript_job_id: e139cd56-b6fd-4c41-adc0-69bbb8727986_2twhx5g7rpie9gsc1s_94a87c353e264feeb3c8180740274507,84b151df-64aa-4d45-9aef-59ae986d50f4_2smzo0g7rpngrfgvsw_50edfc7c22c1482981067e7324714cc7,be62c621-218a-4f52-8ede-8fa8e72ecc42_2tvli5g7rprszi06ps_bbfed428f8f8425aaa0bbca22b57f918,21055810-c179-45be-bb43-8d5b267761fa_2rzh48g7rpvlexfxfk_5fda2177560c4f768576594986ae1727

@@ -1,0 +1,29 @@
+title: "Risky Business #861：AI 路由服务能否保护你的数据？"
+guest: Pete Rankin、Firas
+guest_role: Gravity 首席战略官；Socket 创始人兼首席执行官
+tags:
+  - ai-safety
+  - ai-products
+  - technical
+  - panel
+summary: |
+  主持人与嘉宾讨论 AI 路由服务的凭证泄露研究、自动化凭证盗用，以及大规模漏洞修补带来的风险和取舍。节目还涉及政府网络事件、开放权重模型和智能体权限，并在赞助访谈中追问 Socket 补丁的测试与供应链风险。
+core_ideas:
+  - 诱饵凭证研究揭示推理供应链中存在入侵、数据窃取和违反留存承诺等不同问题。
+  - 暴露的云密钥可被快速盗用，攻击者可能借此支付持续运行智能体的推理费用。
+  - 补丁需要兼顾漏洞暴露时间与系统回归风险，主持人对大批补丁如何筛选存在分歧。
+  - Socket 声称可将安全修复移植至旧版本，但仍建议客户自行测试，且并非所有漏洞都适合这种方法。
+  - 开放权重模型与智能体接入应用的政策选择，涉及本地研究能力、隐私和用户风险。
+id: risky-business-RB861
+source: risky-business
+source_title: "Risky Business #861 -- You can’t trust AI routers"
+published: 2026-11
+published_sort: "20261125"
+duration: 59m
+url: https://risky.biz/RB861/
+status: generated
+article_path: episodes/risky-business-RB861/article.html
+base: /episodes/risky-business-RB861/
+visual_notes: false
+thumbnail: https://risky.biz/static/img/rb-feed-main.png
+generated_at: 2026-12-27T18:17:39.387Z

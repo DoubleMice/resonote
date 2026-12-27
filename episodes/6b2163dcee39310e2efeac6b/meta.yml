@@ -1,0 +1,31 @@
+title: 大模型年终：能力差距、技能复利与开源的窄门
+guest: 王铁震
+guest_role: 大模型专家
+tags:
+  - ai-research
+  - ai-safety
+  - chips
+  - interview
+  - strategic
+summary: |
+  王铁震与主持人 Raymond 回顾2026年大模型发展，讨论中美前沿模型的能力差距、开源的商业压力，以及数据和算力对研发的影响。两人也探讨个人智能体的权限风险、模型可解释性与前沿能力持续增长的边界。
+core_ideas:
+  - 王铁震认为模型可以组合视觉、声音和推理等技能，但新演示是否完全依赖新版本仍需测试。
+  - 中国模型近期有所进步，王铁震仍认为其与美国前沿模型的绝对能力差距在扩大。
+  - 开源能扩大模型影响力，但竞争、授权方式及安全测试都会影响商业回报和发布节奏。
+  - 用户反馈可以改善模型，算力不足则会限制训练；算法、数据和算力的作用难以拆成固定比例。
+  - 个人智能体的主动操作带来便利，也使权限管理、外部信息干扰和行为审查成为安全问题。
+  - 王铁震希望加强可解释性和危险能力来源的研究；主持人对社会最终形成应对机制更乐观。
+id: 6b2163dcee39310e2efeac6b
+source: taixian-zhihuo
+source_title: 65. 大模型年终：差距，朝闻道，技能的复利，缺卡，开源窄门，养怪物? - 王铁震
+published: 2026-12
+published_sort: "20261215"
+duration: 1h34m
+url: https://www.xiaoyuzhoufm.com/episode/6b2163dcee39310e2efeac6b
+status: generated
+article_path: episodes/6b2163dcee39310e2efeac6b/article.html
+base: /episodes/6b2163dcee39310e2efeac6b/
+visual_notes: false
+thumbnail: https://image.xyzcdn.net/Fhv_bAq9qsnJOZY2ixXbnTmNCYPv.png
+generated_at: 2026-12-27T18:11:17.965Z

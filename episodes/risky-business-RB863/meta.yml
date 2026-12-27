@@ -1,0 +1,29 @@
+title: "Risky Business #863：安全事件激增与企业 AI 的风险"
+guest: James Wilson、Dmitry Alperovitch、Josh Devon
+guest_role: 安全新闻评论员、CrowdStrike 联合创始人、Sondera 创始人兼首席执行官
+tags:
+  - ai-safety
+  - ai-products
+  - panel
+  - technical
+summary: >
+  Patrick Gray 与嘉宾讨论加密迁移、安全事件激增和组织防御，结合 Woolworths 事件解释会员积分保护与服务可用性的取舍。赞助商 Sondera 的 Josh Devon 随后讨论企业向 AI
+  智能体开放敏感数据时，如何使用规则和测试管理风险。
+core_ideas:
+  - 加密组件迁移涉及服务器依赖、设备空间和长期难以更新的系统，增加灵活性也会带来新的安全维护负担。
+  - Woolworths 事件使会员积分的欺诈风险与顾客兑换体验之间的取舍更加突出。
+  - 设备代码登录建立的访问可能在密码重置后继续有效；安全治理还需要明确团队职责和系统访问范围。
+  - 企业希望智能体处理敏感数据时，需要结合自身业务规则、可审计的控制措施和模拟测试。
+id: risky-business-RB863
+source: risky-business
+source_title: "Risky Business #863 -- Live from the apocalypse"
+published: 2026-12
+published_sort: "20261209"
+duration: 1h3m
+url: https://risky.biz/RB863/
+status: generated
+article_path: episodes/risky-business-RB863/article.html
+base: /episodes/risky-business-RB863/
+visual_notes: false
+thumbnail: https://risky.biz/static/img/rb-feed-main.png
+generated_at: 2026-12-27T18:10:48.478Z

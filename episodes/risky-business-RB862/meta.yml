@@ -1,0 +1,28 @@
+title: "Risky Business #862：ARTEX、自动化攻击与防守难题"
+guest: Perry Adams、Tom Stacey
+guest_role: DARPA AI Cyber Challenge 前负责人；PortSwigger 研究员
+tags:
+  - ai-safety
+  - ai-products
+  - panel
+  - technical
+summary: |
+  主持人与 Perry Adams 讨论自动化攻击、安全事件下线潮，以及漏洞修补和缩小暴露面的不同防守思路。PortSwigger 研究员 Tom Stacey 在赞助采访中解释代理链中的请求头注入、响应混乱和配置风险。
+core_ideas:
+  - 节目援引 React2Keys 活动讨论旧漏洞、凭证窃取和攻击自动化，但没有把所有近期安全事件归因于 AI。
+  - Adams 强调发现、筛选和修补漏洞的防守价值；Gray 更强调减少未经身份验证的外部访问。
+  - 开放权重模型可供开发者后训练和微调，节目也提醒模型请求中转服务可能与其宣称的供应商不符。
+  - 代理链中的错误配置可能导致请求头注入及响应混乱，防守需要关注整个请求路径。
+id: risky-business-RB862
+source: risky-business
+source_title: "Risky Business #862 -- I love the smell of ARTEX in the morning"
+published: 2026-12
+published_sort: "20261202"
+duration: 1h6m
+url: https://risky.biz/RB862/
+status: generated
+article_path: episodes/risky-business-RB862/article.html
+base: /episodes/risky-business-RB862/
+visual_notes: false
+thumbnail: https://risky.biz/static/img/rb-feed-main.png
+generated_at: 2026-12-27T18:14:25.876Z

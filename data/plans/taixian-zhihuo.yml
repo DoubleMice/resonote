@@ -1,9 +1,9 @@
 source: taixian-zhihuo
-refreshed_at: 2026-12-27T03:02:55.776Z
+refreshed_at: 2026-12-27T18:07:40.315Z
 min_duration: 1800
 min_date: "20260101"
 total_candidates: 8
-done: 2
+done: 5
 pending: 3
 needs_transcript: 0
 transcribing: 0
@@ -197,7 +197,7 @@ episodes:
 
       7. 真正的悬崖不在模型能力，在 agent 的权限。 方便是让渡出来的，而让渡是渐进的、无人记账的。提示词注入 + 邮箱验证码，就足以构成一次结构性事故。这也解释了 Google
       那段弯路：它是最重视用户隐私的公司，而这层顾虑，恰恰让它的迭代慢了一拍。
-    status: failed
+    status: generated
     priority: 1
     transcript_provider: mimo
     transcript_job_id: e92eef27-9522-44de-b81a-37bdc4336386_2twhx5g7pubelhoq9s_e5a5f6cba4464b018ce2a9909c840c8e,5d5ced52-fab4-4aef-9b52-d7b1aa2b3f4b_2twdp7g7pufu0lo7b4_e9ddbe6d16de40899bb2ad524f1681b0,74e55009-9b94-46e1-be5e-416e2fbab12c_2twat5g7pujqs94feo_c119a6ff041743da9d7c401162a0c006,38694e4a-6a43-494a-89ae-b429a5da0db8_2twb90g7pun8uct1c0_457a6ecd5d4b4721bcdd51b70937dde3,e8c1c2bd-66a9-4ef5-b346-2665a5125d45_2twqnqg7puro6ercw0_9d7517bbd8004862847421f7f99b2245,443cc52b-f9d1-4207-ba53-5cab6bf7c760_2rzkz5g7puwp672gow_5f46cae9daf44c1ab96e3ee9c31cf4fd,46502827-69a1-4574-a672-be12e7e13861_2u54bcg7pv0c25sglc_488ae1eaf28c4463a1d613a62a8172bf
@@ -287,7 +287,7 @@ episodes:
       6. 曝光 7 次和 12 次：一次大 campaign 等于零。 To C 七次、To B 十二次，靠多渠道、短周期、窄人群叠加。反过来，一次打透所有人的投放，一周后连品牌名都想不起来。
 
       7. 真正的门槛是“到场”，语言还不是最难的一关。 最容易犯的错，是在卧室里假想一个美国。同时做中美两个市场最难的也不是地缘政治，而是 founder 的注意力只有一份。
-    status: failed
+    status: generated
     priority: 1
     transcript_provider: mimo
     transcript_job_id: 3e500982-c741-40d0-b9cf-e0d837bec2b8_2twat5g7py4yt0yayo_73fb1a2390fd4e86b26898c6148934e0,73781e58-dbc6-4504-b6c6-926ae5c960f7_2sn1r6g7pya53mxiww_47fd587e751a4ed592a663642069389a,9d3b208e-ae07-4f80-b481-e91dedb72ee1_2sn0cjg7pye88tmo00_dc1ad811d39c43578c74e858ead9edf9,bdb9964f-18a1-46d0-865b-77472db0e30b_2rzk16g7pyiygmgnb4_af5ebd9bb97a4f83930f5b6da6d38d55,8dc8a2e6-b55a-4014-8ea5-26298a701c2c_2tvup9g7pypizz3fgg_0b0bdd9978ce4982aa56d26e390a4d6e,b163f144-95e2-46ad-96ff-2bd1685d63e5_2sn21eg7pyvb34voxs_5e9b482f4a3f4f1ebac4bc40ac0aa98f
@@ -370,7 +370,7 @@ episodes:
       * 硅谷科技精英的意识形态变化，以及Anthropic管理层的价值观争议，让这家公司的上市也带有更多政治和文化层面的讨论。
       * 如果AI收入继续高速增长，背后可能意味着大规模白领岗位被替代，尤其是初级、年轻白领的工作机会。
       * 企业AI转型的真正阻力可能不是模型和工具，而是原有组织结构和员工本身；技术升级可能最终演变成裁员和组织重构。
-    status: failed
+    status: generated
     priority: 1
     transcript_provider: mimo
     transcript_job_id: f42ad14d-05dd-4385-9ccc-72d27d4784ef_2twhx5g7q1wvdbjxmo_df371320944142289d7501a40178552f,19fa6f22-2794-4147-9885-14a52c109c9f_2tvup9g7q230u80cn4_b03e6fc230984ca3ab93fdbcd20492e8,e1b2aa18-de1f-4f78-a2bc-03dad0ae2910_2u54ocg7q26zyeuygw_316611ebae754c2bba55eea222ed09a4,bc879824-f8e6-4845-9cbe-494c558e4204_2sn20jg7q2adq8s3cw_63f1c722e0a14bc6aec1be153349ab1b,fbf306c2-d263-4390-be8b-8d75830cb4c3_2tvup9g7q2ei4a83y8_880ae4353de243e7a7184724f69de61e

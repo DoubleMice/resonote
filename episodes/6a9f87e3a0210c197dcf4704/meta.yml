@@ -1,0 +1,31 @@
+title: 2026 AI 江湖夜话：竞争、成本与资金流向
+guest: 庄明浩、王萌
+guest_role: 《屠龙之术》主播、战略投资从业者；蚂蚁战投科技与具身智能投资人
+tags:
+  - ai-products
+  - startup
+  - coding-agents
+  - investor
+  - panel
+  - strategic
+summary: |
+  庄明浩与王萌讨论 2026 年 AI 模型、编程智能体和视频生成的竞争，以及资金在基础设施和新应用之间的流向。两人也分析模型的有效使用成本、企业部署的限制与快速融资下的投资风险。
+core_ideas:
+  - 模型价格应结合任务消耗、重试和人工纠错衡量，单项榜单无法代表全部能力。
+  - 企业使用编程智能体需要处理旧系统、数据边界、安全审计和长期交付。
+  - 视频生成受益于既有内容生产需求，智能体则需要解决授权、可靠交付与配套基础设施。
+  - 投资人关注基础设施和新兴模型领域，但应用仍需证明用户需求和收入。
+  - 大厂需要在新业务组织方式、人才激励和资源投入之间作出选择。
+id: 6a9f87e3a0210c197dcf4704
+source: tulong-zhishu
+source_title: 【抽奖&串台】2026AI江湖夜话：谁在上桌、下桌、掀桌，钱又流向了哪？｜对话「屠龙之术」庄明浩
+published: 2026-09
+published_sort: "20260908"
+duration: 1h33m
+url: https://www.xiaoyuzhoufm.com/episode/6a9f87e3a0210c197dcf4704
+status: generated
+article_path: episodes/6a9f87e3a0210c197dcf4704/article.html
+base: /episodes/6a9f87e3a0210c197dcf4704/
+visual_notes: false
+thumbnail: https://image.xyzcdn.net/Fm7UmRVSuNx8_gSwKoZCyswOJpd9.jpg
+generated_at: 2026-12-27T18:22:47.160Z

@@ -1,0 +1,29 @@
+title: 邓煜：数学研究、人工智能与人的思考
+guest: 邓煜
+guest_role: 数学家
+tags:
+  - ai-research
+  - ai-safety
+  - researcher
+  - interview
+  - deep-dive
+summary: |
+  菲尔兹奖得主邓煜回顾自己从数学竞赛到研究偏微分方程的经历，介绍波湍流与气体粒子问题中的证明思路及其条件。面对人工智能在数学上的进展，他讨论研究效率、成果核验与归属、年轻人的培养，以及对人工智能安全的担忧。
+core_ideas:
+  - 邓煜从随机初值和波湍流研究出发，与合作者探索如何在特定模型中从粒子运动推导统计规律。
+  - 人工智能已经帮助他和合作者简化证明，但把技术细节交给模型也可能减少研究者积累直觉的机会。
+  - 他支持在数学中使用人工智能，同时要求重大成果得到核验、公开检查，并重视研究思路的归属。
+  - 数学界需要让年轻研究者参与讨论新的评价和教育制度；人工智能的发展也需要考虑可控性与社会风险。
+id: 6b0b07524f8498e1dc57b4d1
+source: xiaojun
+source_title: 159. 对数学家邓煜的3小时访谈：你会是最后的“纯人类”菲尔兹奖得主吗？我想恐怕是的
+published: 2026-11
+published_sort: "20261130"
+duration: 3h17m
+url: https://www.xiaoyuzhoufm.com/episode/6b0b07524f8498e1dc57b4d1
+status: generated
+article_path: episodes/6b0b07524f8498e1dc57b4d1/article.html
+base: /episodes/6b0b07524f8498e1dc57b4d1/
+visual_notes: false
+thumbnail: https://image.xyzcdn.net/FsvaQLquC8NJA0UzMuFAYKFUXfPe.png
+generated_at: 2026-12-27T18:19:16.892Z
