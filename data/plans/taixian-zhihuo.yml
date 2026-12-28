@@ -1,15 +1,84 @@
 source: taixian-zhihuo
-refreshed_at: 2026-12-27T18:07:40.315Z
+refreshed_at: 2026-12-28T03:03:21.123Z
 min_duration: 1800
 min_date: "20260101"
-total_candidates: 8
+total_candidates: 9
 done: 5
 pending: 3
-needs_transcript: 0
+needs_transcript: 1
 transcribing: 0
 transcribe_failed: 0
 downloaded: 0
 episodes:
+  - id: 6b2d247ad02a8a50a98b3c7d
+    guid: 6b2d247ad02a8a50a98b3c7d
+    title: 68. 投完Higgsfield，下一个重注是谁？- Benny | AIC
+    duration: 5112
+    published: 2026-12-28T00:00:00.000Z
+    published_sort: "20261228"
+    first_seen_at: 2026-12-28T03:03:21.123Z
+    url: https://www.xiaoyuzhoufm.com/episode/6b2d247ad02a8a50a98b3c7d
+    audio_url: https://media.xyzcdn.net/67f40c212ac4d88190caa56a/nksnR5IjUztMjJC0uixqYdeSslHt.m4a
+    image: https://image.xyzcdn.net/Ft2WtgzTwUXdqjsPD04DmbdjWf7d.png
+    summary: >-
+      「当我把这些自动化做完以后，我发现我比以前还要忙。」
+
+      「硅谷的投资人就会觉得很奇怪：你怎么会把（研发）搭在哈萨克斯坦这个地方？」
+
+      「钱投进去了、份额也拿到了、GP 也赚到钱了，但他跟你说其实没投进去 —— 这就是 GP 的诚信问题。」
+
+      「你相信未来十年、二十年 AI 就是最大的机会，那现在不管是泡沫破裂还是短暂的 correction，其实都是机会。」
+
+      「技术的变革从来没有因为地缘政治而放慢过。」
+
+      「如果你还是抱着侥幸的心态，团队一大半在国内，美国这边只是看看机会，那你一定会被打脸。」
+
+      主持：Raymond - 科技投资人，苔藓之火主播
+
+      小红书 ｜B站 ｜抖音 ｜视频号｜Youtube | Substack | Linkedin｜即刻 ｜公众号：苔藓之火
+
+      嘉宾：Benny｜ AIC VC合伙人 ｜ 小红书
+
+      2026 年的最后一周，我们请一位在硅谷一线的投资人做年终复盘。
+
+      他给了一个不太符合年终气氛的答案：AI 把该自动化的都自动化了，他却比以前更忙。他错过的两笔投资，一笔叫 Anthropic，一笔叫
+      xAI，原因都不是没看到，是看不懂。他今年最得意的一个案子，创始人是乌兹别克人，研发团队在哈萨克斯坦 —— 当年硅谷主流觉得这个结构 "很奇怪"。
+
+      八十五分钟，聊了四件事：AI 如何改写了投资人自己的工作流；一个视频平台凭什么在 "基模会吃掉应用层" 的质疑里长到 20 亿美元收入；SPV 那些没人愿意公开讲的坑；以及 2027 年他要去募的那支只投亚洲创始人的基金。
+
+      时间轴
+
+      00:30 开场：录制于 12 月 23 日，为什么年终总结要写两次
+
+      01:33 嘉宾与 AIC：6 亿美元 AUM、16 个人、两条赛道
+
+      02:40 一年三笔退出：BentoML 卖给 Modular，Modular 卖给高通
+
+      10:32 Agent 接管工作流：找项目、备会、纪要进 CRM、挑该见谁
+
+      13:09 效率的悖论：自动化之后，他睡得更晚了
+
+      17:36 把 VC 怎么运作教给大学：一门别人不会教的课
+
+      22:29 Higgsfield：一个乌兹别克创始人，和一支在哈萨克斯坦的团队
+
+      28:27 一条视频要调 5–6 个模型，为什么基模吃不掉它
+
+      32:15 娱乐属性就是护城河：在巴西，大家只知道这一个平台
+
+      39:00 退出预期在投资决策里到底占多大比重
+
+      42:55 最遗憾的两笔：30 亿的 Anthropic，150 亿的 xAI
+
+      45:39 SPV 的两层判断：先看公司，再看那个 GP 你认不认识
+
+      55:45 下一个机会：算力不会一家独大，以及 2027 年 Neo Labs 会更难
+
+      01:03:23 英伟达腰斩，为什么硅谷没感觉到冬天
+
+      01:07:06 Coins Act 之下的华人创始人：要么 all in，要么被打脸；以及 2027 年的新基金
+    status: needs_transcript
+    priority: 1
   - id: 6b2de29ac16c9b64f1e89ed1
     guid: 6b2de29ac16c9b64f1e89ed1
     title: 67. 年终特辑：全球资产的“奥德赛时期”，2027海外配置往哪投？- 朱丹｜国泰基金
