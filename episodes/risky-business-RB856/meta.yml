@@ -1,0 +1,28 @@
+title: 安全团队面对更多漏洞：AI 修补、云端权限与事件响应
+guest: James Wilson、Mark Kouri、Anish Naik
+guest_role: 安全新闻评论员与 Trail of Bits 首席安全工程师
+tags:
+  - panel
+  - technical
+  - coding-agents
+summary: >
+  Patrick Gray 与 James Wilson、Mark Kouri 讨论 AI 攻防、云端备份权限、冷藏设备管理和数据中心遇袭等安全新闻，并保留对事件成因的分歧与不确定性。赞助商访谈中，Trail of Bits 的
+  Anish Naik 介绍用编程代理协助开源项目修补漏洞及检查回归的插件。
+core_ideas:
+  - 攻击和防守工具都在进步，但 Kouri 接触的安全团队并未普遍增加预算或人手。
+  - 云备份工具的高权限和未清理的旧服务会扩大事件影响，恶意软件通报也可能在依赖包已经运行后才到达。
+  - 关于数据中心故障后社交平台变化的个人观察，与节目引用的网络活动数据并不一致。
+  - Trail of Bits 的开源插件协助判断漏洞、生成小范围修补和筛查回归，维护者仍需设定安全目标并审查结果。
+id: risky-business-RB856
+source: risky-business
+source_title: "Risky Business #856 -- 8-bit encryption, PHP megabugs and more"
+published: 2026-10
+published_sort: "20261021"
+duration: 1h5m
+url: https://risky.biz/RB856/
+status: generated
+article_path: episodes/risky-business-RB856/article.html
+base: /episodes/risky-business-RB856/
+visual_notes: false
+thumbnail: https://risky.biz/static/img/rb-feed-main.png
+generated_at: 2026-12-28T18:29:16.587Z

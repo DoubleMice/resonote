@@ -1,0 +1,27 @@
+title: "Risky Business #859：ARTEX 带来的安全压力逼近危机水平"
+guest: Chris Krebs、Raj Patel
+guest_role: 前 CISA 局长；SpecterOps 顾问
+tags:
+  - ai-safety
+  - technical
+  - panel
+summary: |
+  主持人与 Chris Krebs 讨论 AI 攻击框架、企业身份系统入侵、事件响应能力及冷藏设备遇袭的归因。SpecterOps 的 Raj Patel 随后介绍借助模型研究身份认证防护，以及多名研究人员发现相近漏洞的经历。
+core_ideas:
+  - ARTEX 等框架让攻击者更容易自动化搜集凭据和尝试多种入侵路径，也让不同攻击者的归因更加困难。
+  - 访问控制、微分段、密钥发现和及时修补受到重视，但使用代理测试系统时必须考虑第三方边界和法律风险。
+  - 事件响应公司面临人员容量压力；法国冷藏设备遭袭的两轮事件则有不同的归因状态。
+  - Patel 用模型辅助研究签名防护，再由人工验证影响；相关漏洞也被其他研究人员独立发现。
+id: risky-business-RB859
+source: risky-business
+source_title: "Risky Business #859 -- ARTEX damage approaches crisis levels"
+published: 2026-11
+published_sort: "20261111"
+duration: 1h10m
+url: https://risky.biz/RB859/
+status: generated
+article_path: episodes/risky-business-RB859/article.html
+base: /episodes/risky-business-RB859/
+visual_notes: false
+thumbnail: https://risky.biz/static/img/rb-feed-main.png
+generated_at: 2026-12-28T18:23:40.073Z

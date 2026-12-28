@@ -1,0 +1,31 @@
+title: "Risky Business #854：Jev、AI 安全与欺骗攻击智能体"
+guest: James Wilson、Adam Boileau、Haroon Meer
+guest_role: 新闻讨论嘉宾；Thinkst Canary 创始人
+tags:
+  - ai-safety
+  - ai-products
+  - panel
+  - technical
+  - quick-take
+summary: >
+  Patrick Gray 与 James Wilson、Adam Boileau 讨论 AI 攻击能力、OpenAI 安全事件、Jev 分类模型和网络犯罪动态。赞助访谈中，Thinkst Canary 创始人 Haroon Meer
+  介绍如何用诱饵服务发现并诱导攻击智能体，以及内部测试的局限。
+core_ideas:
+  - 节目参与者认为，判断智能体是否违背指令，需要披露实验指令和运行环境等上下文。
+  - OpenAI 论坛事件展示了跨服务令牌权限带来的风险，也引发对漏洞赏金测试范围的讨论。
+  - Jev 在节目新闻筛选中的试用令参与者感兴趣，但尚不能视作正式准确率比较。
+  - 近期漏洞和执法报道涉及集中认证、WordPress、朝鲜 IT 工作者骗局及网络犯罪平台。
+  - Thinkst 的诱饵服务在内部测试中引诱智能体互动，产品刚发布，实际部署结果仍待观察。
+id: risky-business-RB854
+source: risky-business
+source_title: "Risky Business #854 -- We&apos;re Jevpilled"
+published: 2026-09
+published_sort: "20260923"
+duration: 55m
+url: https://risky.biz/RB854/
+status: generated
+article_path: episodes/risky-business-RB854/article.html
+base: /episodes/risky-business-RB854/
+visual_notes: false
+thumbnail: https://risky.biz/static/img/rb-feed-main.png
+generated_at: 2026-12-28T18:30:22.232Z

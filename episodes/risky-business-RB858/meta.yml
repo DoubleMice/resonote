@@ -1,0 +1,28 @@
+title: Risky Business 第 858 期：价值 63 亿美元的笔记本电脑
+guest: James Wilson、Kieran Martin、Todd Beardsley
+guest_role: 节目联合主持人、英国国家网络安全中心前负责人、RunZero 代表
+tags:
+  - panel
+  - technical
+summary: >
+  Binance 巨额盗窃案暴露了开发者设备、内部权限与加密资产保管之间的风险，节目嘉宾也讨论了欧洲冷柜遇袭、旅客数据泄露和近期软件漏洞。赞助商 RunZero 的 Todd Beardsley
+  建议借后量子密码迁移的讨论，盘点并处理停止支持的系统。
+core_ideas:
+  - Binance 攻击涉及两次开发者电脑入侵，但内部 AI 工具如何帮助攻击者冒用身份仍不清楚。
+  - Kieran Martin 比较了交易所与银行的盗窃风险，并援引联合国报告讨论朝鲜武器采购资金。
+  - 欧洲冷柜袭击和 Amadeus 旅客数据泄露的幕后者尚未确定，动机分析仍属推测。
+  - 被盗 AI 服务密钥可被转售调用权限并产生费用，Linux 与 Android 漏洞则暴露不同的软件设计风险。
+  - 后量子迁移可以成为盘点旧设备的契机，但专用软件和长寿命工业设备需要与供应商协调。
+id: risky-business-RB858
+source: risky-business
+source_title: "Risky Business #858 -- The $6.3b laptop"
+published: 2026-11
+published_sort: "20261104"
+duration: 1h1m
+url: https://risky.biz/RB858/
+status: generated
+article_path: episodes/risky-business-RB858/article.html
+base: /episodes/risky-business-RB858/
+visual_notes: false
+thumbnail: https://risky.biz/static/img/rb-feed-main.png
+generated_at: 2026-12-28T18:24:31.595Z

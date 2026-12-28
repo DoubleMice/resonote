@@ -1,0 +1,29 @@
+title: "Risky Business #860：谷歌称自主攻击活动跨过门槛"
+guest: James Wilson、Jason Kikta、Edward Wu
+guest_role: 安全研究与行业嘉宾；Edward Wu 为 Dropzone AI 创始人
+tags:
+  - ai-safety
+  - coding-agents
+  - panel
+  - technical
+summary: |
+  节目围绕谷歌对 AI 代理攻击活动的研究，讨论攻击自动化、人类监督和安全团队的应对。嘉宾还分析供应链事件、漏洞披露和第三方数据风险，并在赞助访谈中讨论防守代理的能力与限制。
+core_ideas:
+  - 攻击代理加快了已有攻击路径的执行，但目标选择和结果判断仍需人参与。
+  - 代理的测试范围需要明确限定，成功案例也应结合时间、资源和攻击难度评估。
+  - 第三方脚本与 AI 服务会扩大企业依赖和数据暴露的范围。
+  - 漏洞影响取决于实际配置和利用条件，缩短披露期限也会增加维护者压力。
+  - 防守代理提出可靠的配置建议，需要了解企业环境和潜在业务影响。
+id: risky-business-RB860
+source: risky-business
+source_title: "Risky Business #860 -- Google: Agentic hacking has “crossed a threshold”"
+published: 2026-11
+published_sort: "20261118"
+duration: 1h4m
+url: https://risky.biz/RB860/
+status: generated
+article_path: episodes/risky-business-RB860/article.html
+base: /episodes/risky-business-RB860/
+visual_notes: false
+thumbnail: https://risky.biz/static/img/rb-feed-main.png
+generated_at: 2026-12-28T18:20:31.759Z

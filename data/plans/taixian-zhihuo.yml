@@ -1,11 +1,11 @@
 source: taixian-zhihuo
-refreshed_at: 2026-12-28T03:03:21.123Z
+refreshed_at: 2026-12-28T18:08:38.848Z
 min_duration: 1800
 min_date: "20260101"
 total_candidates: 9
-done: 5
-pending: 3
-needs_transcript: 1
+done: 9
+pending: 0
+needs_transcript: 0
 transcribing: 0
 transcribe_failed: 0
 downloaded: 0
@@ -77,8 +77,12 @@ episodes:
       01:03:23 英伟达腰斩，为什么硅谷没感觉到冬天
 
       01:07:06 Coins Act 之下的华人创始人：要么 all in，要么被打脸；以及 2027 年的新基金
-    status: needs_transcript
+    status: generated
     priority: 1
+    transcript_provider: mimo
+    transcript_submitted_at: 2026-12-28T18:08:40.521Z
+    transcript_job_id: bc589626-d4c3-4d27-86e5-b804bd4b791c_2tvpxbg8ns5b5shtkw_c2a42ba8e25a48b19877401cd1dc1c50,cd52c408-215f-420b-83c4-4d84d2f3cf3f_2twevig8ns9j0m5erk_cae93426c33b428fa8a0c43ab4f39adc,a17a3e71-0b6a-4fde-9017-e7d378e1bc69_2tvpzwg8nsemjebcw0_5a2d7e8be0614328a7e972cf2b8321a5,7f08efa8-ce96-4743-b922-6e8e46e447de_2twib3g8nsjyadfif4_137632df520149c5901ce8f1ceb7fa3a,18112d08-e9d3-4e1e-948f-8eeee3371b81_2twbyjg8nso67688ow_429a96e9483b43b3845ccf47f4d145f9,36fb55c3-905b-449d-9793-51a6fcf039fb_2twfa2g8nssr717e2o_bf5fac31ae7f4e5387a0b463464156ad
+    transcript_completed_at: 2026-12-28T18:17:25.327Z
   - id: 6b2de29ac16c9b64f1e89ed1
     guid: 6b2de29ac16c9b64f1e89ed1
     title: 67. 年终特辑：全球资产的“奥德赛时期”，2027海外配置往哪投？- 朱丹｜国泰基金
@@ -509,7 +513,7 @@ episodes:
           美国缺工人、缺电、缺数据中心，资本开支需求旺盛；但每年上万亿美元开支对应未来折旧和几万亿美元收入，市场会担心“地球上哪来这么多钱”。
       12. 产业链上游信号可看芯片租赁价、内存现货价等，但二级市场领先指标基本是“最后最后”
           专业机构会用无人机拍星际之门工地、热感应看机器是否运转；普通人看 A100 租赁价、内存现货价更可执行。不要指望在二级市场找到真正的领先指标。
-    status: pending
+    status: generated
     priority: 1
     transcript_provider: mimo
     transcript_job_id: 8c1a2175-c803-4aac-b8f9-7bba93211584_2twg7pg7rnv4i19s74_fb6bfa0a9fe24849915f6227d42a741a,dbc019a0-8819-4491-84ff-ae671545bb5c_2twhx5g7ro04dxjq4g_0bfd44e791f24925a202865f5a1e517d,dd4bba46-86f1-496a-8dde-acac07e2c92c_2u526zg7ro3h6ey48w_a50163d5f8c2492e9a5b6aa0a09c6d98,2bc12d3a-4e9c-4c75-a1cd-8dc3f6163805_2u54ocg7ro70sbdmv4_a68b1bf02ba84960bfd338ccb63132c3,9fef8402-d99e-49ce-89f2-2b700987cc9f_2u54bcg7robadq7k74_ed296ae6147f4bd6bf76b0c74efb67d2,ce621478-ae68-4b74-975f-5c64595e3510_2u54bcg7rofpssx4ao_350a52a07af74bd892324cf06d15acb2
@@ -616,7 +620,7 @@ episodes:
       期待你给我们写邮件，邮箱地址是：ting@sheng.fm
       [科技早知道]
       欢迎扫码添加声小音，在节目之外和我们保持联系。
-    status: pending
+    status: generated
     priority: 1
     transcript_provider: mimo
     transcript_job_id: 6896d409-c640-4887-b091-7321e284aaec_2twhx5g7rpxacx9wxs_dfb13767cb99411383492c3e129df342,61b8d388-71c4-4f96-b258-7fe5fcffdecd_2sn21eg7rq1lx4h5vk_ff1e18f948c54f0398a2ab68ec9d0057,7663fdd3-befc-43ed-b1a9-9219210b212b_2twdkgg7rq5ore78cg_95edd4b037f64176ab1847cc11d59706,3b089f75-a8e7-43a9-b358-6ddc21fa962e_2twhx5g7rqbqskok5c_b644cc942920441489f35379612b75ba,b910b794-42dc-44d3-aef0-ab2f1df5e845_2rzk16g7rqgjm31yio_d26da7b1809a4b9294d3e6a4dd50d52e
@@ -667,7 +671,7 @@ episodes:
       52:48AI手机的矛盾：广告系统 vs 用户时间；京东最危险，淘宝是逛
       01:00:22Labubu不应该开口说话；陪伴越做越像内容/IP公司
       01:07:04UGC/AIGC社区、机器人海关案例与出海：CES、AI Passport进美国
-    status: pending
+    status: generated
     priority: 1
     transcript_provider: mimo
     transcript_job_id: 9f2bc59d-feb7-48e4-a34c-b7e3fbc261e6_2rzjptg7rr2po7zs3k_07652edb80074c71b8a21e9f6368f461,3da29408-ab29-4dff-b476-d6f7058933d8_2sn1r6g7rr7f8e3ym8_452216879f89436e8bc8c3529f5dc9a6,c802bbf7-9e32-4dcb-9b3a-ddf7d595c935_2twruzg7rrdelmrrwg_7f753bcf9c9a435492a2ab63b6e8ec20,1a5090dc-4417-4d3e-a148-2a25da6b70f3_2sn20jg7rrxq9ov9xc_b9e19d60fb5d440cb8100fd53421b523,6ed6a2fb-ba29-437e-a65e-b891d0359731_2twlctg7rs34i0ydc0_8114a241efc94c6c8b112bd264c16c51,53665adb-6a1c-422b-9df2-34393df52e95_2u539cg7rs9frvzo5c_fad56eb5d09f4e168dcdab62092fb113,75ca2e7b-2f63-43d7-af5e-0b751be7bcb6_2tvli5g7rsh3jpfif4_688c1914a4ec48bf8ad5fb1a11903e83

@@ -49432,3 +49432,105 @@ jobs:
     submitted_at: 2026-12-26T18:27:13.363Z
     updated_at: 2026-12-26T18:36:33.832Z
     completed_at: 2026-12-26T18:36:33.832Z
+  - key: taixian-zhihuo:6b2d247ad02a8a50a98b3c7d:20261228:https://media.xyzcdn.net/67f40c212ac4d88190caa56a/nksnR5IjUztMjJC0uixqYdeSslHt.m4a:mimo:2026-12-28T18:08:40.521Z:chunk:0
+    parent_key: taixian-zhihuo:6b2d247ad02a8a50a98b3c7d:20261228:https://media.xyzcdn.net/67f40c212ac4d88190caa56a/nksnR5IjUztMjJC0uixqYdeSslHt.m4a
+    attempt_key: taixian-zhihuo:6b2d247ad02a8a50a98b3c7d:20261228:https://media.xyzcdn.net/67f40c212ac4d88190caa56a/nksnR5IjUztMjJC0uixqYdeSslHt.m4a:mimo:2026-12-28T18:08:40.521Z
+    provider: mimo
+    id: 6b2d247ad02a8a50a98b3c7d
+    source: taixian-zhihuo
+    title: 68. 投完Higgsfield，下一个重注是谁？- Benny | AIC
+    audio_url: https://media.xyzcdn.net/67f40c212ac4d88190caa56a/nksnR5IjUztMjJC0uixqYdeSslHt.m4a
+    task_id: bc589626-d4c3-4d27-86e5-b804bd4b791c_2tvpxbg8ns5b5shtkw_c2a42ba8e25a48b19877401cd1dc1c50
+    submission_mode: data_uri
+    chunk_index: 0
+    chunk_count: 6
+    status: succeeded
+    retries: 0
+    submitted_at: 2026-12-28T18:08:40.521Z
+    updated_at: 2026-12-28T18:10:22.450Z
+    completed_at: 2026-12-28T18:10:22.450Z
+  - key: taixian-zhihuo:6b2d247ad02a8a50a98b3c7d:20261228:https://media.xyzcdn.net/67f40c212ac4d88190caa56a/nksnR5IjUztMjJC0uixqYdeSslHt.m4a:mimo:2026-12-28T18:08:40.521Z:chunk:1
+    parent_key: taixian-zhihuo:6b2d247ad02a8a50a98b3c7d:20261228:https://media.xyzcdn.net/67f40c212ac4d88190caa56a/nksnR5IjUztMjJC0uixqYdeSslHt.m4a
+    attempt_key: taixian-zhihuo:6b2d247ad02a8a50a98b3c7d:20261228:https://media.xyzcdn.net/67f40c212ac4d88190caa56a/nksnR5IjUztMjJC0uixqYdeSslHt.m4a:mimo:2026-12-28T18:08:40.521Z
+    provider: mimo
+    id: 6b2d247ad02a8a50a98b3c7d
+    source: taixian-zhihuo
+    title: 68. 投完Higgsfield，下一个重注是谁？- Benny | AIC
+    audio_url: https://media.xyzcdn.net/67f40c212ac4d88190caa56a/nksnR5IjUztMjJC0uixqYdeSslHt.m4a
+    task_id: cd52c408-215f-420b-83c4-4d84d2f3cf3f_2twevig8ns9j0m5erk_cae93426c33b428fa8a0c43ab4f39adc
+    submission_mode: data_uri
+    chunk_index: 1
+    chunk_count: 6
+    status: succeeded
+    retries: 0
+    submitted_at: 2026-12-28T18:08:40.521Z
+    updated_at: 2026-12-28T18:11:57.659Z
+    completed_at: 2026-12-28T18:11:57.659Z
+  - key: taixian-zhihuo:6b2d247ad02a8a50a98b3c7d:20261228:https://media.xyzcdn.net/67f40c212ac4d88190caa56a/nksnR5IjUztMjJC0uixqYdeSslHt.m4a:mimo:2026-12-28T18:08:40.521Z:chunk:2
+    parent_key: taixian-zhihuo:6b2d247ad02a8a50a98b3c7d:20261228:https://media.xyzcdn.net/67f40c212ac4d88190caa56a/nksnR5IjUztMjJC0uixqYdeSslHt.m4a
+    attempt_key: taixian-zhihuo:6b2d247ad02a8a50a98b3c7d:20261228:https://media.xyzcdn.net/67f40c212ac4d88190caa56a/nksnR5IjUztMjJC0uixqYdeSslHt.m4a:mimo:2026-12-28T18:08:40.521Z
+    provider: mimo
+    id: 6b2d247ad02a8a50a98b3c7d
+    source: taixian-zhihuo
+    title: 68. 投完Higgsfield，下一个重注是谁？- Benny | AIC
+    audio_url: https://media.xyzcdn.net/67f40c212ac4d88190caa56a/nksnR5IjUztMjJC0uixqYdeSslHt.m4a
+    task_id: a17a3e71-0b6a-4fde-9017-e7d378e1bc69_2tvpzwg8nsemjebcw0_5a2d7e8be0614328a7e972cf2b8321a5
+    submission_mode: data_uri
+    chunk_index: 2
+    chunk_count: 6
+    status: succeeded
+    retries: 0
+    submitted_at: 2026-12-28T18:08:40.521Z
+    updated_at: 2026-12-28T18:13:37.215Z
+    completed_at: 2026-12-28T18:13:37.215Z
+  - key: taixian-zhihuo:6b2d247ad02a8a50a98b3c7d:20261228:https://media.xyzcdn.net/67f40c212ac4d88190caa56a/nksnR5IjUztMjJC0uixqYdeSslHt.m4a:mimo:2026-12-28T18:08:40.521Z:chunk:3
+    parent_key: taixian-zhihuo:6b2d247ad02a8a50a98b3c7d:20261228:https://media.xyzcdn.net/67f40c212ac4d88190caa56a/nksnR5IjUztMjJC0uixqYdeSslHt.m4a
+    attempt_key: taixian-zhihuo:6b2d247ad02a8a50a98b3c7d:20261228:https://media.xyzcdn.net/67f40c212ac4d88190caa56a/nksnR5IjUztMjJC0uixqYdeSslHt.m4a:mimo:2026-12-28T18:08:40.521Z
+    provider: mimo
+    id: 6b2d247ad02a8a50a98b3c7d
+    source: taixian-zhihuo
+    title: 68. 投完Higgsfield，下一个重注是谁？- Benny | AIC
+    audio_url: https://media.xyzcdn.net/67f40c212ac4d88190caa56a/nksnR5IjUztMjJC0uixqYdeSslHt.m4a
+    task_id: 7f08efa8-ce96-4743-b922-6e8e46e447de_2twib3g8nsjyadfif4_137632df520149c5901ce8f1ceb7fa3a
+    submission_mode: data_uri
+    chunk_index: 3
+    chunk_count: 6
+    status: succeeded
+    retries: 0
+    submitted_at: 2026-12-28T18:08:40.521Z
+    updated_at: 2026-12-28T18:14:56.052Z
+    completed_at: 2026-12-28T18:14:56.052Z
+  - key: taixian-zhihuo:6b2d247ad02a8a50a98b3c7d:20261228:https://media.xyzcdn.net/67f40c212ac4d88190caa56a/nksnR5IjUztMjJC0uixqYdeSslHt.m4a:mimo:2026-12-28T18:08:40.521Z:chunk:4
+    parent_key: taixian-zhihuo:6b2d247ad02a8a50a98b3c7d:20261228:https://media.xyzcdn.net/67f40c212ac4d88190caa56a/nksnR5IjUztMjJC0uixqYdeSslHt.m4a
+    attempt_key: taixian-zhihuo:6b2d247ad02a8a50a98b3c7d:20261228:https://media.xyzcdn.net/67f40c212ac4d88190caa56a/nksnR5IjUztMjJC0uixqYdeSslHt.m4a:mimo:2026-12-28T18:08:40.521Z
+    provider: mimo
+    id: 6b2d247ad02a8a50a98b3c7d
+    source: taixian-zhihuo
+    title: 68. 投完Higgsfield，下一个重注是谁？- Benny | AIC
+    audio_url: https://media.xyzcdn.net/67f40c212ac4d88190caa56a/nksnR5IjUztMjJC0uixqYdeSslHt.m4a
+    task_id: 18112d08-e9d3-4e1e-948f-8eeee3371b81_2twbyjg8nso67688ow_429a96e9483b43b3845ccf47f4d145f9
+    submission_mode: data_uri
+    chunk_index: 4
+    chunk_count: 6
+    status: succeeded
+    retries: 0
+    submitted_at: 2026-12-28T18:08:40.521Z
+    updated_at: 2026-12-28T18:16:21.935Z
+    completed_at: 2026-12-28T18:16:21.935Z
+  - key: taixian-zhihuo:6b2d247ad02a8a50a98b3c7d:20261228:https://media.xyzcdn.net/67f40c212ac4d88190caa56a/nksnR5IjUztMjJC0uixqYdeSslHt.m4a:mimo:2026-12-28T18:08:40.521Z:chunk:5
+    parent_key: taixian-zhihuo:6b2d247ad02a8a50a98b3c7d:20261228:https://media.xyzcdn.net/67f40c212ac4d88190caa56a/nksnR5IjUztMjJC0uixqYdeSslHt.m4a
+    attempt_key: taixian-zhihuo:6b2d247ad02a8a50a98b3c7d:20261228:https://media.xyzcdn.net/67f40c212ac4d88190caa56a/nksnR5IjUztMjJC0uixqYdeSslHt.m4a:mimo:2026-12-28T18:08:40.521Z
+    provider: mimo
+    id: 6b2d247ad02a8a50a98b3c7d
+    source: taixian-zhihuo
+    title: 68. 投完Higgsfield，下一个重注是谁？- Benny | AIC
+    audio_url: https://media.xyzcdn.net/67f40c212ac4d88190caa56a/nksnR5IjUztMjJC0uixqYdeSslHt.m4a
+    task_id: 36fb55c3-905b-449d-9793-51a6fcf039fb_2twfa2g8nssr717e2o_bf5fac31ae7f4e5387a0b463464156ad
+    submission_mode: data_uri
+    chunk_index: 5
+    chunk_count: 6
+    status: succeeded
+    retries: 0
+    submitted_at: 2026-12-28T18:08:40.521Z
+    updated_at: 2026-12-28T18:17:25.327Z
+    completed_at: 2026-12-28T18:17:25.327Z

@@ -1,0 +1,29 @@
+title: ShinyHunters 遭遇执法反击：从企业漏洞到 AI 安全
+guest: Brad Arkin、Greg Bell
+guest_role: 前 Salesforce 安全负责人；Corelight 联合创始人兼首席战略官
+tags:
+  - panel
+  - technical
+  - ai-safety
+summary: >
+  Patrick Gray、James Wilson 和 Brad Arkin 讨论 ShinyHunters 相关逮捕、超市及政府系统安全事件、企业边缘设备漏洞和 AI 代理带来的风险。赞助访谈中，Corelight 的 Greg
+  Bell 介绍一项比较模型与网络数据对安全分析影响的实验，并解释其适用条件。
+core_ideas:
+  - FBI 数据失窃后出现多起逮捕，但部分被捕者的具体角色在节目中仍不明确。
+  - 超市冷柜和零售系统事件造成实际损失，入侵方式、动机及事件之间的关系仍待查明。
+  - 边缘设备风险不能只用补丁数量衡量，减少公网暴露和加强认证仍有局限。
+  - AI 代理的基准测试、系统权限和实际部署行为，都影响其可能造成的安全问题。
+  - Corelight 的特定夺旗实验显示数据源会显著影响答题结果，但没有比较其他商业产品。
+id: risky-business-RB855
+source: risky-business
+source_title: "Risky Business #855 -- ShinyHunters done sowing, enters reaping phase"
+published: 2026-10
+published_sort: "20261014"
+duration: 1h6m
+url: https://risky.biz/RB855/
+status: generated
+article_path: episodes/risky-business-RB855/article.html
+base: /episodes/risky-business-RB855/
+visual_notes: false
+thumbnail: https://risky.biz/static/img/rb-feed-main.png
+generated_at: 2026-12-28T18:29:45.241Z

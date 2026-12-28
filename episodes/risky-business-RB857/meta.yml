@@ -1,0 +1,30 @@
+title: "Risky Business #857：AI 安全恐慌升温"
+guest: Alex Stamos、James Wilson、Dylan Ayrey
+guest_role: Cognition 首席安全官、Risky Business Media 成员、TruffleHog 创始人
+tags:
+  - ai-safety
+  - ai-products
+  - panel
+  - technical
+summary: >
+  Patrick Gray 与 James Wilson、Alex Stamos 讨论 AI 智能体测试、开放模型后门、银行认证和被盗凭据，区分研究结果、实际攻击与各人的判断。赞助商访谈中，TruffleHog 创始人 Dylan
+  Ayrey 解释密钥泄露的扫描发现，以及服务商撤销密钥时面临的安全与业务连续性权衡。
+core_ideas:
+  - 智能体行为必须结合任务指令和测试环境判断，模型找到逃逸方法本身不等于自主失控。
+  - 开放权重模型可能被植入后门，但研究可行性、攻击场景和提供方的动机需要分别考察。
+  - 银行认证需要兼顾人工授权与可用性，用户将认证材料交给智能体会增加设计难度。
+  - 被盗 AI 凭据可能被转售，也可能涉及模型训练；参与者对不同事件的证据和动机作出不同判断。
+  - 密钥扫描能发现大量仍有效的凭据，但立即撤销可能中断正常服务，服务商采取的措施因此不同。
+id: risky-business-RB857
+source: risky-business
+source_title: "Risky Business #857 -- AI FUD intensifies"
+published: 2026-10
+published_sort: "20261028"
+duration: 1h6m
+url: https://risky.biz/RB857/
+status: generated
+article_path: episodes/risky-business-RB857/article.html
+base: /episodes/risky-business-RB857/
+visual_notes: false
+thumbnail: https://risky.biz/static/img/rb-feed-main.png
+generated_at: 2026-12-28T18:27:04.736Z
