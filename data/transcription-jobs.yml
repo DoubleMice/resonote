@@ -49534,3 +49534,88 @@ jobs:
     submitted_at: 2026-12-28T18:08:40.521Z
     updated_at: 2026-12-28T18:17:25.327Z
     completed_at: 2026-12-28T18:17:25.327Z
+  - key: tulong-zhishu:6b3320869f0fd4d03805956e:20261229:https://media.xyzcdn.net/6507bc165c88d2412626b401/no-dBt2ki6wGgp68pz7aHTPKkSRw.m4a:mimo:2026-12-29T18:08:26.669Z:chunk:0
+    parent_key: tulong-zhishu:6b3320869f0fd4d03805956e:20261229:https://media.xyzcdn.net/6507bc165c88d2412626b401/no-dBt2ki6wGgp68pz7aHTPKkSRw.m4a
+    attempt_key: tulong-zhishu:6b3320869f0fd4d03805956e:20261229:https://media.xyzcdn.net/6507bc165c88d2412626b401/no-dBt2ki6wGgp68pz7aHTPKkSRw.m4a:mimo:2026-12-29T18:08:26.669Z
+    provider: mimo
+    id: 6b3320869f0fd4d03805956e
+    source: tulong-zhishu
+    title: 当所有的判断都在过期，我们为什么还要记录？---串台Next Token
+    audio_url: https://media.xyzcdn.net/6507bc165c88d2412626b401/no-dBt2ki6wGgp68pz7aHTPKkSRw.m4a
+    task_id: ea76f2f1-4049-4c51-b9b4-dd2e9464eb08_2twf8ng8rckowu7h1c_8938192f00fc4be3ad08f8b7e12566af
+    submission_mode: data_uri
+    chunk_index: 0
+    chunk_count: 5
+    status: succeeded
+    retries: 0
+    submitted_at: 2026-12-29T18:08:26.669Z
+    updated_at: 2026-12-29T18:11:29.289Z
+    completed_at: 2026-12-29T18:11:29.289Z
+  - key: tulong-zhishu:6b3320869f0fd4d03805956e:20261229:https://media.xyzcdn.net/6507bc165c88d2412626b401/no-dBt2ki6wGgp68pz7aHTPKkSRw.m4a:mimo:2026-12-29T18:08:26.669Z:chunk:1
+    parent_key: tulong-zhishu:6b3320869f0fd4d03805956e:20261229:https://media.xyzcdn.net/6507bc165c88d2412626b401/no-dBt2ki6wGgp68pz7aHTPKkSRw.m4a
+    attempt_key: tulong-zhishu:6b3320869f0fd4d03805956e:20261229:https://media.xyzcdn.net/6507bc165c88d2412626b401/no-dBt2ki6wGgp68pz7aHTPKkSRw.m4a:mimo:2026-12-29T18:08:26.669Z
+    provider: mimo
+    id: 6b3320869f0fd4d03805956e
+    source: tulong-zhishu
+    title: 当所有的判断都在过期，我们为什么还要记录？---串台Next Token
+    audio_url: https://media.xyzcdn.net/6507bc165c88d2412626b401/no-dBt2ki6wGgp68pz7aHTPKkSRw.m4a
+    task_id: 500a5774-9739-44df-b974-de534ceb0c37_2twj3fg8rcthr0t98g_232ab4c1a24d446d99052e51ecc035e7
+    submission_mode: data_uri
+    chunk_index: 1
+    chunk_count: 5
+    status: succeeded
+    retries: 0
+    submitted_at: 2026-12-29T18:08:26.669Z
+    updated_at: 2026-12-29T18:13:17.931Z
+    completed_at: 2026-12-29T18:13:17.931Z
+  - key: tulong-zhishu:6b3320869f0fd4d03805956e:20261229:https://media.xyzcdn.net/6507bc165c88d2412626b401/no-dBt2ki6wGgp68pz7aHTPKkSRw.m4a:mimo:2026-12-29T18:08:26.669Z:chunk:2
+    parent_key: tulong-zhishu:6b3320869f0fd4d03805956e:20261229:https://media.xyzcdn.net/6507bc165c88d2412626b401/no-dBt2ki6wGgp68pz7aHTPKkSRw.m4a
+    attempt_key: tulong-zhishu:6b3320869f0fd4d03805956e:20261229:https://media.xyzcdn.net/6507bc165c88d2412626b401/no-dBt2ki6wGgp68pz7aHTPKkSRw.m4a:mimo:2026-12-29T18:08:26.669Z
+    provider: mimo
+    id: 6b3320869f0fd4d03805956e
+    source: tulong-zhishu
+    title: 当所有的判断都在过期，我们为什么还要记录？---串台Next Token
+    audio_url: https://media.xyzcdn.net/6507bc165c88d2412626b401/no-dBt2ki6wGgp68pz7aHTPKkSRw.m4a
+    task_id: 17919ac0-2b08-4ccc-ad53-8d2f85a4a8b4_2tvl6rg8rczb09sqv4_f007ed8b288a4e4d9cfd285337881ed1
+    submission_mode: data_uri
+    chunk_index: 2
+    chunk_count: 5
+    status: succeeded
+    retries: 0
+    submitted_at: 2026-12-29T18:08:26.669Z
+    updated_at: 2026-12-29T18:16:15.930Z
+    completed_at: 2026-12-29T18:16:15.930Z
+  - key: tulong-zhishu:6b3320869f0fd4d03805956e:20261229:https://media.xyzcdn.net/6507bc165c88d2412626b401/no-dBt2ki6wGgp68pz7aHTPKkSRw.m4a:mimo:2026-12-29T18:08:26.669Z:chunk:3
+    parent_key: tulong-zhishu:6b3320869f0fd4d03805956e:20261229:https://media.xyzcdn.net/6507bc165c88d2412626b401/no-dBt2ki6wGgp68pz7aHTPKkSRw.m4a
+    attempt_key: tulong-zhishu:6b3320869f0fd4d03805956e:20261229:https://media.xyzcdn.net/6507bc165c88d2412626b401/no-dBt2ki6wGgp68pz7aHTPKkSRw.m4a:mimo:2026-12-29T18:08:26.669Z
+    provider: mimo
+    id: 6b3320869f0fd4d03805956e
+    source: tulong-zhishu
+    title: 当所有的判断都在过期，我们为什么还要记录？---串台Next Token
+    audio_url: https://media.xyzcdn.net/6507bc165c88d2412626b401/no-dBt2ki6wGgp68pz7aHTPKkSRw.m4a
+    task_id: 6a0030dc-8226-4a89-a0ba-6606a8dbe887_2twbc7g8rd8u0ozv28_ce5df9656e874c2ab4087f42d9a074ed
+    submission_mode: data_uri
+    chunk_index: 3
+    chunk_count: 5
+    status: succeeded
+    retries: 0
+    submitted_at: 2026-12-29T18:08:26.669Z
+    updated_at: 2026-12-29T18:18:33.468Z
+    completed_at: 2026-12-29T18:18:33.468Z
+  - key: tulong-zhishu:6b3320869f0fd4d03805956e:20261229:https://media.xyzcdn.net/6507bc165c88d2412626b401/no-dBt2ki6wGgp68pz7aHTPKkSRw.m4a:mimo:2026-12-29T18:08:26.669Z:chunk:4
+    parent_key: tulong-zhishu:6b3320869f0fd4d03805956e:20261229:https://media.xyzcdn.net/6507bc165c88d2412626b401/no-dBt2ki6wGgp68pz7aHTPKkSRw.m4a
+    attempt_key: tulong-zhishu:6b3320869f0fd4d03805956e:20261229:https://media.xyzcdn.net/6507bc165c88d2412626b401/no-dBt2ki6wGgp68pz7aHTPKkSRw.m4a:mimo:2026-12-29T18:08:26.669Z
+    provider: mimo
+    id: 6b3320869f0fd4d03805956e
+    source: tulong-zhishu
+    title: 当所有的判断都在过期，我们为什么还要记录？---串台Next Token
+    audio_url: https://media.xyzcdn.net/6507bc165c88d2412626b401/no-dBt2ki6wGgp68pz7aHTPKkSRw.m4a
+    task_id: b35b509b-b158-41de-8aca-c73ecb83ce7d_2tvpzwg8rdg6a0pi4g_5e66976e0fb043b09f603d19aad87c24
+    submission_mode: data_uri
+    chunk_index: 4
+    chunk_count: 5
+    status: succeeded
+    retries: 0
+    submitted_at: 2026-12-29T18:08:26.669Z
+    updated_at: 2026-12-29T18:19:23.883Z
+    completed_at: 2026-12-29T18:19:23.883Z
