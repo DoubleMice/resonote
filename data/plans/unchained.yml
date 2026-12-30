@@ -1,15 +1,116 @@
 source: unchained
-refreshed_at: 2026-12-29T18:08:24.831Z
+refreshed_at: 2026-12-30T03:02:48.045Z
 min_duration: 3300
-min_date: "20261208"
+min_date: "20261209"
 total_candidates: 6
-done: 6
+done: 5
 pending: 0
-needs_transcript: 0
+needs_transcript: 1
 transcribing: 0
 transcribe_failed: 0
 downloaded: 0
 episodes:
+  - id: 0b71d936-03bd-11f2-93e7-33ffea56630e
+    guid: 0b71d936-03bd-11f2-93e7-33ffea56630e
+    title: "2026: The Year Crypto Couldn't Trust Its Wallets, Its Math or Its Exchanges"
+    duration: 4001
+    published: Tue, 29 Dec 2026 20:02:12 -0000
+    published_sort: "20261229"
+    first_seen_at: 2026-12-30T03:02:48.038Z
+    url: https://pdrl.fm/98e0b1/traffic.megaphone.fm/LSHML1007350128.mp3
+    audio_url: https://pdrl.fm/98e0b1/traffic.megaphone.fm/LSHML1007350128.mp3
+    image: https://megaphone-images.spotifycdn.com/podcasts/0b71d936-03bd-11f2-93e7-33ffea56630e/image/6dbf7879a20288d6995bd2f41a5ad224.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress
+    summary: >-
+      A $43 billion typo, a fake job interview and spy chips in hardware wallets. Doug Colkitt and Nick O'Neill relive
+      crypto's wildest stories of 2026 with Laura Shin.
+
+
+      ========================================================
+
+
+      Thank you to our sponsor!
+
+        Already Have a Crypto-Backed Loan? Get a Better Rate with Arch Lending.
+
+      Arch Lending can beat your current crypto-backed loan interest rate by up to 2%, subject to eligibility. Plus,
+      refinance an eligible third-party loan by December 31 and pay no Arch origination fee. Use code SwitchToArch to
+      explore refinancing. Terms and eligibility apply.
+
+
+      Explore Refinancing
+
+
+      ========================================================
+
+
+      A Korean exchange tried to give customers $426 and credited them with 620,000 bitcoin instead. A fake job
+      interview led to the biggest crypto theft ever. And some Ledger wallets, bought to keep coins safe, had spy chips
+      inside.
+
+
+      Doug Colkitt, Founder of Superluminal, and Nick O'Neill, CEO of Holler, join Laura Shin to look back at 2026.
+      Colkitt says AI has upended the old assumption that whatever has survived longest is probably safest. O'Neill says
+      he no longer trusts hardware wallets, and he expects banks to face similar attacks next.
+
+
+      They also discuss why O'Neill is a big holder of Zcash, what happens to Strategy if bitcoin's price goes nowhere
+      for three years, and how a memecoin pairing sent a tokenized stock to $132 while the real shares sat near $29.
+      Colkitt sees a catch in Trade.xyz's success, too: crypto people may be tired of owning crypto. Is crypto still a
+      madhouse, or is everyone else catching up?
+
+
+      Host:
+
+        Laura Shin - Founder, CEO and Host of Unchained
+
+      Guests:
+
+        Doug Colkitt - Founder of Superluminal
+
+        Nick O'Neill - CEO of Holler
+
+      Timestamps
+
+
+      Timestamps may shift slightly because of ads.
+
+
+      🎬 00:00 Intro
+
+
+      🎥 02:05 If crypto's 2026 were a movie, which part would nobody believe?
+
+
+      🕵️ 05:50 Is Adam Back Satoshi? Why Doug hopes the New York Times is wrong
+
+
+      📣 14:06 Arch Lending: Refinance an eligible crypto loan by December 31 and get the origination fee waived with
+      code SwitchToArch at https://unchainedcrypto.com/go/arch-podcast-sn
+
+
+      🔓 15:01 Why the hardware wallet hacks shook Doug and Nick more than Binance
+
+
+      🏦 21:32 Why Nick expects banks to face the same kinds of hacks as crypto
+
+
+      🧮 34:18 What Doug thinks now about AI and the threat to bitcoin's cryptography
+
+
+      🛡️ 39:33 Why Nick holds so much Zcash, and what Doug likes about the project
+
+
+      📉 47:20 Michael Saylor sold bitcoin: what Doug and Nick make of Strategy
+
+
+      🃏 52:29 How a memecoin sent a tokenized Hims stock to four times its price
+
+
+      🛢️ 56:03 Trade.xyz's big year: do crypto people still want to own crypto?
+
+      Learn more about your ad choices. Visit megaphone.fm/adchoices
+    status: needs_transcript
+    priority: 1
   - id: 00e9abbc-0055-11f2-851c-a778bd4968bc
     guid: 00e9abbc-0055-11f2-851c-a778bd4968bc
     title: "The Uneasys: Uneasy Money EOY Awards 2026"
@@ -586,114 +687,3 @@ episodes:
     transcript_job_id: a2d97541-b202-4e34-8a82-2abc366468ae_2u526bg6z5wrwj6e4g_f369a68587f84684b1b0ad94c70d9903,0e92a055-3a92-4e35-9770-944d1288f813_2twrgdg6z60z3hckjk_11bc873cd6d7438cb0390fdeb574a568,16a2c53e-beb7-46d3-9791-bbfa4c824426_2sn0eug6z64w4d0jk0_ec0f0c12d6994c4e9a7376af59c2807c,48236b65-0f68-4cc5-b672-96302db5e9bc_2rzjtcg6z6a93ufklc_27afd436b1e7494c8a85fa8de70b1b0a,3881bd6f-73af-45f7-9f1c-7540172b5f7d_2twmu1g6z6eeax2l1c_c9b0063344124cfa83d85e21333958f9
     transcript_submitted_at: 2026-12-11T18:25:42.700Z
     transcript_completed_at: 2026-12-11T18:32:50.155Z
-  - id: a78a6bb2-f341-11f1-83e1-a3e5e1a5e338
-    guid: a78a6bb2-f341-11f1-83e1-a3e5e1a5e338
-    title: Why Moving Bitcoin to Post-Quantum Keys Is Harder Than Picking a Scheme
-    duration: 4391
-    published: Tue, 08 Dec 2026 20:07:26 -0000
-    published_sort: "20261208"
-    first_seen_at: 2026-12-09T03:03:54.497Z
-    url: https://pdrl.fm/98e0b1/traffic.megaphone.fm/LSHML4576786379.mp3
-    audio_url: https://pdrl.fm/98e0b1/traffic.megaphone.fm/LSHML4576786379.mp3
-    image: https://megaphone-images.spotifycdn.com/podcasts/a78a6bb2-f341-11f1-83e1-a3e5e1a5e338/image/f1ca1de661d2c327182db1760e106950.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress
-    summary: >-
-      Picking a new post-AI signature scheme for Bitcoin may be the easy part. Getting wallets, exchanges and holders to
-      migrate before a break? Not so much.
-
-
-      ========================================================
-
-
-      Thank you to our sponsors!
-
-        Your personal information may be more exposed than you think. Cape is a privacy-first mobile carrier built to help protect your data and reduce unwanted tracking. Get 33% off your first 6 months with code UNCHAINED.
-
-        Already Have a Crypto-Backed Loan? Get a Better Rate with Arch Lending.
-
-      Arch Lending can beat your current crypto-backed loan interest rate by up to 2%, subject to eligibility. Plus,
-      refinance an eligible third-party crypto loan by December 31 and pay no Arch origination fee. Use code
-      SwitchToArch to explore refinancing. Terms and eligibility apply.
-
-
-      Explore Refinancing
-
-
-      ========================================================
-
-
-      After frontier AI labs said they had found weaknesses in cryptography now in use, and Cloudflare CEO Matthew
-      Prince told people to assume anything built on RSA or elliptic curves was affected, Bitcoin fell 15% overnight and
-      touched about $41,000. A group of Bitcoin developers then made post-quantum signatures their top priority, with
-      proposals due by the end of January 2027.
-
-
-      Jameson Lopp, Chief Security Officer of Casa, Ian Smith, CEO of Quantum EVM, and Muneeb Ali, Founder of Stacks,
-      join Laura Shin to work through the timeline. All three expect a new scheme to arrive in time; the migration is
-      where their confidence drops. They cover hash-based SHRINCS signatures and transactions roughly 10x bigger, Galaxy
-      data on how fast most of Bitcoin's value could move, and Lopp's BIP-361 proposal for coins left on exposed keys.
-
-
-      The hardest question may not be technical: who decides what happens to the coins nobody moves, like Satoshi's?
-
-
-      Host:
-
-        Laura Shin - Founder, CEO and Host of Unchained
-
-      Guests:
-
-        Jameson Lopp - Chief Security Officer of Casa
-
-        Ian Smith - CEO of Quantum EVM
-
-        Muneeb Ali - Founder of Stacks
-
-      Timestamps
-
-
-      🎬 00:00 Intro
-
-
-      🔐 01:35 How a warning about elliptic curve cryptography sent Bitcoin down to $41K
-
-
-      🎯 03:30 On a scale of 1 to 10, will Bitcoin meet the AI and quantum threat in time?
-
-
-      📊 09:25 Why Muneeb says 90% of Bitcoin's value could migrate in a couple of days
-
-
-      🗓️ 11:23 Jameson's roadmap: pick a scheme, activate it, upgrade wallets, move coins
-
-
-      🧮 20:15 Why Muneeb thinks a weakened curve still wouldn't touch smaller addresses
-
-
-      💳 24:34 Arch Lending: Refinance an eligible crypto loan by December 31 and Arch will waive your origination fee
-      at https://unchainedcrypto.com/go/arch-podcast-sn
-
-
-      📱 25:23 Cape: Get 33% off your first 6 months with code UNCHAINED at https://unchainedcrypto.com/go/cape-sn
-
-
-      ⏱️ 26:22 Ian's timeline: specs by January, wallets by April, testing by September
-
-
-      🧱 32:09 Will hash-based signatures push Bitcoin toward bigger blocks?
-
-
-      🪙 39:14 What to do with coins on exposed keys, like Satoshi's, from 'code is law' to BIP-361
-
-
-      🔥 53:38 Muneeb's case for a rate limit on coins leaving exposed addresses
-
-
-      🔏 01:02:09 SHRINCS, BIP-360 or Espresso: which post-quantum path the panel backs
-
-      Learn more about your ad choices. Visit megaphone.fm/adchoices
-    status: generated
-    priority: 1
-    transcript_provider: mimo
-    transcript_job_id: 53774c84-e40f-451e-901a-3d31673acaa8_2tvlj1g6rzmvfkujuo_028c8f734d374edc964d588a58c24fff,28c6e8ac-6459-4df8-919e-d15c04c835dd_2tvqqpg6rzr285yark_2ede2c6dee4c41ce9e0057675d7afd64,b09a91f7-f03e-4869-b9c0-dc95a2290207_2u542ag6rzu6k5vu9s_d77697be1b4d4654840bf5d5d4cccb9a,9bdc44d0-aaea-4c89-8782-435c7a1bd642_2twu75g6rzx7q31lvk_90279f738646443989ea07919aa34268,e01ad8de-41b7-4044-8a31-db5644a36205_2twl07g6s01o0v1l34_1f69d857962140fba644d82ff832a659
-    transcript_submitted_at: 2026-12-09T18:10:29.286Z
-    transcript_completed_at: 2026-12-09T18:16:29.095Z
