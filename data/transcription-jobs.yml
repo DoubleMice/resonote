@@ -49619,3 +49619,88 @@ jobs:
     submitted_at: 2026-12-29T18:08:26.669Z
     updated_at: 2026-12-29T18:19:23.883Z
     completed_at: 2026-12-29T18:19:23.883Z
+  - key: unchained:0b71d936-03bd-11f2-93e7-33ffea56630e:20261229:https://pdrl.fm/98e0b1/traffic.megaphone.fm/LSHML1007350128.mp3:mimo:2026-12-30T23:19:35.773Z:chunk:0
+    parent_key: unchained:0b71d936-03bd-11f2-93e7-33ffea56630e:20261229:https://pdrl.fm/98e0b1/traffic.megaphone.fm/LSHML1007350128.mp3
+    attempt_key: unchained:0b71d936-03bd-11f2-93e7-33ffea56630e:20261229:https://pdrl.fm/98e0b1/traffic.megaphone.fm/LSHML1007350128.mp3:mimo:2026-12-30T23:19:35.773Z
+    provider: mimo
+    id: 0b71d936-03bd-11f2-93e7-33ffea56630e
+    source: unchained
+    title: "2026: The Year Crypto Couldn't Trust Its Wallets, Its Math or Its Exchanges"
+    audio_url: https://pdrl.fm/98e0b1/traffic.megaphone.fm/LSHML1007350128.mp3
+    task_id: f9f59f89-67b8-49bc-b7eb-0432c649f093_2twa3gg8vosgt4xudc_c3474214e63f4c8687a02f6038aa113b
+    submission_mode: data_uri
+    chunk_index: 0
+    chunk_count: 5
+    status: succeeded
+    retries: 0
+    submitted_at: 2026-12-30T23:19:35.773Z
+    updated_at: 2026-12-30T23:21:20.375Z
+    completed_at: 2026-12-30T23:21:20.375Z
+  - key: unchained:0b71d936-03bd-11f2-93e7-33ffea56630e:20261229:https://pdrl.fm/98e0b1/traffic.megaphone.fm/LSHML1007350128.mp3:mimo:2026-12-30T23:19:35.773Z:chunk:1
+    parent_key: unchained:0b71d936-03bd-11f2-93e7-33ffea56630e:20261229:https://pdrl.fm/98e0b1/traffic.megaphone.fm/LSHML1007350128.mp3
+    attempt_key: unchained:0b71d936-03bd-11f2-93e7-33ffea56630e:20261229:https://pdrl.fm/98e0b1/traffic.megaphone.fm/LSHML1007350128.mp3:mimo:2026-12-30T23:19:35.773Z
+    provider: mimo
+    id: 0b71d936-03bd-11f2-93e7-33ffea56630e
+    source: unchained
+    title: "2026: The Year Crypto Couldn't Trust Its Wallets, Its Math or Its Exchanges"
+    audio_url: https://pdrl.fm/98e0b1/traffic.megaphone.fm/LSHML1007350128.mp3
+    task_id: 569f4b56-e785-47a7-864b-75f742530550_2tvm0ag8vowyk9lq0w_4b1972e9b8a24580b2cf0a8296e2d63f
+    submission_mode: data_uri
+    chunk_index: 1
+    chunk_count: 5
+    status: succeeded
+    retries: 0
+    submitted_at: 2026-12-30T23:19:35.773Z
+    updated_at: 2026-12-30T23:22:22.289Z
+    completed_at: 2026-12-30T23:22:22.289Z
+  - key: unchained:0b71d936-03bd-11f2-93e7-33ffea56630e:20261229:https://pdrl.fm/98e0b1/traffic.megaphone.fm/LSHML1007350128.mp3:mimo:2026-12-30T23:19:35.773Z:chunk:2
+    parent_key: unchained:0b71d936-03bd-11f2-93e7-33ffea56630e:20261229:https://pdrl.fm/98e0b1/traffic.megaphone.fm/LSHML1007350128.mp3
+    attempt_key: unchained:0b71d936-03bd-11f2-93e7-33ffea56630e:20261229:https://pdrl.fm/98e0b1/traffic.megaphone.fm/LSHML1007350128.mp3:mimo:2026-12-30T23:19:35.773Z
+    provider: mimo
+    id: 0b71d936-03bd-11f2-93e7-33ffea56630e
+    source: unchained
+    title: "2026: The Year Crypto Couldn't Trust Its Wallets, Its Math or Its Exchanges"
+    audio_url: https://pdrl.fm/98e0b1/traffic.megaphone.fm/LSHML1007350128.mp3
+    task_id: 8e74f4ec-edb3-4bbb-939c-55862011da23_2twgqjg8vp09x7s7i8_a3da0303c9824283bacd9a42b0dbb28f
+    submission_mode: data_uri
+    chunk_index: 2
+    chunk_count: 5
+    status: succeeded
+    retries: 0
+    submitted_at: 2026-12-30T23:19:35.773Z
+    updated_at: 2026-12-30T23:23:52.451Z
+    completed_at: 2026-12-30T23:23:52.451Z
+  - key: unchained:0b71d936-03bd-11f2-93e7-33ffea56630e:20261229:https://pdrl.fm/98e0b1/traffic.megaphone.fm/LSHML1007350128.mp3:mimo:2026-12-30T23:19:35.773Z:chunk:3
+    parent_key: unchained:0b71d936-03bd-11f2-93e7-33ffea56630e:20261229:https://pdrl.fm/98e0b1/traffic.megaphone.fm/LSHML1007350128.mp3
+    attempt_key: unchained:0b71d936-03bd-11f2-93e7-33ffea56630e:20261229:https://pdrl.fm/98e0b1/traffic.megaphone.fm/LSHML1007350128.mp3:mimo:2026-12-30T23:19:35.773Z
+    provider: mimo
+    id: 0b71d936-03bd-11f2-93e7-33ffea56630e
+    source: unchained
+    title: "2026: The Year Crypto Couldn't Trust Its Wallets, Its Math or Its Exchanges"
+    audio_url: https://pdrl.fm/98e0b1/traffic.megaphone.fm/LSHML1007350128.mp3
+    task_id: 3b7c3865-d760-4499-997e-8f1e15af06f3_2twc3og8vp53n27wu8_0c7dae8dfb65447ea93d12ff75590192
+    submission_mode: data_uri
+    chunk_index: 3
+    chunk_count: 5
+    status: succeeded
+    retries: 0
+    submitted_at: 2026-12-30T23:19:35.773Z
+    updated_at: 2026-12-30T23:25:13.267Z
+    completed_at: 2026-12-30T23:25:13.267Z
+  - key: unchained:0b71d936-03bd-11f2-93e7-33ffea56630e:20261229:https://pdrl.fm/98e0b1/traffic.megaphone.fm/LSHML1007350128.mp3:mimo:2026-12-30T23:19:35.773Z:chunk:4
+    parent_key: unchained:0b71d936-03bd-11f2-93e7-33ffea56630e:20261229:https://pdrl.fm/98e0b1/traffic.megaphone.fm/LSHML1007350128.mp3
+    attempt_key: unchained:0b71d936-03bd-11f2-93e7-33ffea56630e:20261229:https://pdrl.fm/98e0b1/traffic.megaphone.fm/LSHML1007350128.mp3:mimo:2026-12-30T23:19:35.773Z
+    provider: mimo
+    id: 0b71d936-03bd-11f2-93e7-33ffea56630e
+    source: unchained
+    title: "2026: The Year Crypto Couldn't Trust Its Wallets, Its Math or Its Exchanges"
+    audio_url: https://pdrl.fm/98e0b1/traffic.megaphone.fm/LSHML1007350128.mp3
+    task_id: af7c4f45-6928-4897-8254-71ab0991d5db_2twa3gg8vp9els2t4w_3718965ac50b489d9978f2c880e98fad
+    submission_mode: data_uri
+    chunk_index: 4
+    chunk_count: 5
+    status: succeeded
+    retries: 0
+    submitted_at: 2026-12-30T23:19:35.773Z
+    updated_at: 2026-12-30T23:25:42.066Z
+    completed_at: 2026-12-30T23:25:42.066Z
