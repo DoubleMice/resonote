@@ -49704,3 +49704,190 @@ jobs:
     submitted_at: 2026-12-30T23:19:35.773Z
     updated_at: 2026-12-30T23:25:42.066Z
     completed_at: 2026-12-30T23:25:42.066Z
+  - key: xiaojun:6b34bf2b73f16d796037cf3c:20261231:https://media.xyzcdn.net/626b46ea9cbbf0451cf5a962/nkbP5QGKDa1MCp27R0lRqyZCfvJ6.m4a:mimo:2026-12-31T18:20:22.342Z:chunk:0
+    parent_key: xiaojun:6b34bf2b73f16d796037cf3c:20261231:https://media.xyzcdn.net/626b46ea9cbbf0451cf5a962/nkbP5QGKDa1MCp27R0lRqyZCfvJ6.m4a
+    attempt_key: xiaojun:6b34bf2b73f16d796037cf3c:20261231:https://media.xyzcdn.net/626b46ea9cbbf0451cf5a962/nkbP5QGKDa1MCp27R0lRqyZCfvJ6.m4a:mimo:2026-12-31T18:20:22.342Z
+    provider: mimo
+    id: 6b34bf2b73f16d796037cf3c
+    source: xiaojun
+    title: 162. 2026-2027跨年对谈：和Freda聊智能通缩、大模型一统江湖、投资的优美、VC二级化和AI时代古希腊人
+    audio_url: https://media.xyzcdn.net/626b46ea9cbbf0451cf5a962/nkbP5QGKDa1MCp27R0lRqyZCfvJ6.m4a
+    task_id: 92e6b382-5f1d-4e10-9237-8208771258c3_2twggvg8yilwhe0934_75a1e15e9bd74edb8dfd31f32ed79771
+    submission_mode: data_uri
+    chunk_index: 0
+    chunk_count: 11
+    status: succeeded
+    retries: 0
+    submitted_at: 2026-12-31T18:20:22.342Z
+    updated_at: 2026-12-31T18:23:00.581Z
+    completed_at: 2026-12-31T18:23:00.581Z
+  - key: xiaojun:6b34bf2b73f16d796037cf3c:20261231:https://media.xyzcdn.net/626b46ea9cbbf0451cf5a962/nkbP5QGKDa1MCp27R0lRqyZCfvJ6.m4a:mimo:2026-12-31T18:20:22.342Z:chunk:1
+    parent_key: xiaojun:6b34bf2b73f16d796037cf3c:20261231:https://media.xyzcdn.net/626b46ea9cbbf0451cf5a962/nkbP5QGKDa1MCp27R0lRqyZCfvJ6.m4a
+    attempt_key: xiaojun:6b34bf2b73f16d796037cf3c:20261231:https://media.xyzcdn.net/626b46ea9cbbf0451cf5a962/nkbP5QGKDa1MCp27R0lRqyZCfvJ6.m4a:mimo:2026-12-31T18:20:22.342Z
+    provider: mimo
+    id: 6b34bf2b73f16d796037cf3c
+    source: xiaojun
+    title: 162. 2026-2027跨年对谈：和Freda聊智能通缩、大模型一统江湖、投资的优美、VC二级化和AI时代古希腊人
+    audio_url: https://media.xyzcdn.net/626b46ea9cbbf0451cf5a962/nkbP5QGKDa1MCp27R0lRqyZCfvJ6.m4a
+    task_id: b78a80a5-de36-4a24-b6fc-f3b99073cece_2smzg2g8yirbcyrgu8_587423332c0841ab85f7a66949182d0c
+    submission_mode: data_uri
+    chunk_index: 1
+    chunk_count: 11
+    status: succeeded
+    retries: 0
+    submitted_at: 2026-12-31T18:20:22.342Z
+    updated_at: 2026-12-31T18:24:24.142Z
+    completed_at: 2026-12-31T18:24:24.142Z
+  - key: xiaojun:6b34bf2b73f16d796037cf3c:20261231:https://media.xyzcdn.net/626b46ea9cbbf0451cf5a962/nkbP5QGKDa1MCp27R0lRqyZCfvJ6.m4a:mimo:2026-12-31T18:20:22.342Z:chunk:2
+    parent_key: xiaojun:6b34bf2b73f16d796037cf3c:20261231:https://media.xyzcdn.net/626b46ea9cbbf0451cf5a962/nkbP5QGKDa1MCp27R0lRqyZCfvJ6.m4a
+    attempt_key: xiaojun:6b34bf2b73f16d796037cf3c:20261231:https://media.xyzcdn.net/626b46ea9cbbf0451cf5a962/nkbP5QGKDa1MCp27R0lRqyZCfvJ6.m4a:mimo:2026-12-31T18:20:22.342Z
+    provider: mimo
+    id: 6b34bf2b73f16d796037cf3c
+    source: xiaojun
+    title: 162. 2026-2027跨年对谈：和Freda聊智能通缩、大模型一统江湖、投资的优美、VC二级化和AI时代古希腊人
+    audio_url: https://media.xyzcdn.net/626b46ea9cbbf0451cf5a962/nkbP5QGKDa1MCp27R0lRqyZCfvJ6.m4a
+    task_id: c5125f28-3d9c-4691-baab-c86415248ec9_2twof3g8yivsd9qyv4_936128f3a6ce4144bc527961f2202d35
+    submission_mode: data_uri
+    chunk_index: 2
+    chunk_count: 11
+    status: succeeded
+    retries: 0
+    submitted_at: 2026-12-31T18:20:22.342Z
+    updated_at: 2026-12-31T18:25:36.823Z
+    completed_at: 2026-12-31T18:25:36.823Z
+  - key: xiaojun:6b34bf2b73f16d796037cf3c:20261231:https://media.xyzcdn.net/626b46ea9cbbf0451cf5a962/nkbP5QGKDa1MCp27R0lRqyZCfvJ6.m4a:mimo:2026-12-31T18:20:22.342Z:chunk:3
+    parent_key: xiaojun:6b34bf2b73f16d796037cf3c:20261231:https://media.xyzcdn.net/626b46ea9cbbf0451cf5a962/nkbP5QGKDa1MCp27R0lRqyZCfvJ6.m4a
+    attempt_key: xiaojun:6b34bf2b73f16d796037cf3c:20261231:https://media.xyzcdn.net/626b46ea9cbbf0451cf5a962/nkbP5QGKDa1MCp27R0lRqyZCfvJ6.m4a:mimo:2026-12-31T18:20:22.342Z
+    provider: mimo
+    id: 6b34bf2b73f16d796037cf3c
+    source: xiaojun
+    title: 162. 2026-2027跨年对谈：和Freda聊智能通缩、大模型一统江湖、投资的优美、VC二级化和AI时代古希腊人
+    audio_url: https://media.xyzcdn.net/626b46ea9cbbf0451cf5a962/nkbP5QGKDa1MCp27R0lRqyZCfvJ6.m4a
+    task_id: 9db4ff2e-c87d-453a-aa96-c148a3d3d95f_2rzg93g8yizod6wc8w_6047d11c24d64503a505a1529c36f6d1
+    submission_mode: data_uri
+    chunk_index: 3
+    chunk_count: 11
+    status: succeeded
+    retries: 0
+    submitted_at: 2026-12-31T18:20:22.342Z
+    updated_at: 2026-12-31T18:27:26.020Z
+    completed_at: 2026-12-31T18:27:26.020Z
+  - key: xiaojun:6b34bf2b73f16d796037cf3c:20261231:https://media.xyzcdn.net/626b46ea9cbbf0451cf5a962/nkbP5QGKDa1MCp27R0lRqyZCfvJ6.m4a:mimo:2026-12-31T18:20:22.342Z:chunk:4
+    parent_key: xiaojun:6b34bf2b73f16d796037cf3c:20261231:https://media.xyzcdn.net/626b46ea9cbbf0451cf5a962/nkbP5QGKDa1MCp27R0lRqyZCfvJ6.m4a
+    attempt_key: xiaojun:6b34bf2b73f16d796037cf3c:20261231:https://media.xyzcdn.net/626b46ea9cbbf0451cf5a962/nkbP5QGKDa1MCp27R0lRqyZCfvJ6.m4a:mimo:2026-12-31T18:20:22.342Z
+    provider: mimo
+    id: 6b34bf2b73f16d796037cf3c
+    source: xiaojun
+    title: 162. 2026-2027跨年对谈：和Freda聊智能通缩、大模型一统江湖、投资的优美、VC二级化和AI时代古希腊人
+    audio_url: https://media.xyzcdn.net/626b46ea9cbbf0451cf5a962/nkbP5QGKDa1MCp27R0lRqyZCfvJ6.m4a
+    task_id: d06c53d8-23a7-4a01-a397-1384dbb7021a_2rzh89g8yj5it20em8_b9dc837b21ac48afb0017491f5ac3e18
+    submission_mode: data_uri
+    chunk_index: 4
+    chunk_count: 11
+    status: succeeded
+    retries: 0
+    submitted_at: 2026-12-31T18:20:22.342Z
+    updated_at: 2026-12-31T18:28:45.776Z
+    completed_at: 2026-12-31T18:28:45.776Z
+  - key: xiaojun:6b34bf2b73f16d796037cf3c:20261231:https://media.xyzcdn.net/626b46ea9cbbf0451cf5a962/nkbP5QGKDa1MCp27R0lRqyZCfvJ6.m4a:mimo:2026-12-31T18:20:22.342Z:chunk:5
+    parent_key: xiaojun:6b34bf2b73f16d796037cf3c:20261231:https://media.xyzcdn.net/626b46ea9cbbf0451cf5a962/nkbP5QGKDa1MCp27R0lRqyZCfvJ6.m4a
+    attempt_key: xiaojun:6b34bf2b73f16d796037cf3c:20261231:https://media.xyzcdn.net/626b46ea9cbbf0451cf5a962/nkbP5QGKDa1MCp27R0lRqyZCfvJ6.m4a:mimo:2026-12-31T18:20:22.342Z
+    provider: mimo
+    id: 6b34bf2b73f16d796037cf3c
+    source: xiaojun
+    title: 162. 2026-2027跨年对谈：和Freda聊智能通缩、大模型一统江湖、投资的优美、VC二级化和AI时代古希腊人
+    audio_url: https://media.xyzcdn.net/626b46ea9cbbf0451cf5a962/nkbP5QGKDa1MCp27R0lRqyZCfvJ6.m4a
+    task_id: 47ae18bf-17ba-46ff-837c-2c7a1c1cab4f_2rzkblg8yj9sb5aj28_3836785fce71495b83f4c122d712958d
+    submission_mode: data_uri
+    chunk_index: 5
+    chunk_count: 11
+    status: succeeded
+    retries: 0
+    submitted_at: 2026-12-31T18:20:22.342Z
+    updated_at: 2026-12-31T18:30:20.107Z
+    completed_at: 2026-12-31T18:30:20.107Z
+  - key: xiaojun:6b34bf2b73f16d796037cf3c:20261231:https://media.xyzcdn.net/626b46ea9cbbf0451cf5a962/nkbP5QGKDa1MCp27R0lRqyZCfvJ6.m4a:mimo:2026-12-31T18:20:22.342Z:chunk:6
+    parent_key: xiaojun:6b34bf2b73f16d796037cf3c:20261231:https://media.xyzcdn.net/626b46ea9cbbf0451cf5a962/nkbP5QGKDa1MCp27R0lRqyZCfvJ6.m4a
+    attempt_key: xiaojun:6b34bf2b73f16d796037cf3c:20261231:https://media.xyzcdn.net/626b46ea9cbbf0451cf5a962/nkbP5QGKDa1MCp27R0lRqyZCfvJ6.m4a:mimo:2026-12-31T18:20:22.342Z
+    provider: mimo
+    id: 6b34bf2b73f16d796037cf3c
+    source: xiaojun
+    title: 162. 2026-2027跨年对谈：和Freda聊智能通缩、大模型一统江湖、投资的优美、VC二级化和AI时代古希腊人
+    audio_url: https://media.xyzcdn.net/626b46ea9cbbf0451cf5a962/nkbP5QGKDa1MCp27R0lRqyZCfvJ6.m4a
+    task_id: 5de7b480-a6f4-4da8-9092-9f421a299d10_2twi1tg8yjeu58dszk_74feb71ada9a4bebb5540acadebb801c
+    submission_mode: data_uri
+    chunk_index: 6
+    chunk_count: 11
+    status: succeeded
+    retries: 0
+    submitted_at: 2026-12-31T18:20:22.342Z
+    updated_at: 2026-12-31T18:32:01.023Z
+    completed_at: 2026-12-31T18:32:01.023Z
+  - key: xiaojun:6b34bf2b73f16d796037cf3c:20261231:https://media.xyzcdn.net/626b46ea9cbbf0451cf5a962/nkbP5QGKDa1MCp27R0lRqyZCfvJ6.m4a:mimo:2026-12-31T18:20:22.342Z:chunk:7
+    parent_key: xiaojun:6b34bf2b73f16d796037cf3c:20261231:https://media.xyzcdn.net/626b46ea9cbbf0451cf5a962/nkbP5QGKDa1MCp27R0lRqyZCfvJ6.m4a
+    attempt_key: xiaojun:6b34bf2b73f16d796037cf3c:20261231:https://media.xyzcdn.net/626b46ea9cbbf0451cf5a962/nkbP5QGKDa1MCp27R0lRqyZCfvJ6.m4a:mimo:2026-12-31T18:20:22.342Z
+    provider: mimo
+    id: 6b34bf2b73f16d796037cf3c
+    source: xiaojun
+    title: 162. 2026-2027跨年对谈：和Freda聊智能通缩、大模型一统江湖、投资的优美、VC二级化和AI时代古希腊人
+    audio_url: https://media.xyzcdn.net/626b46ea9cbbf0451cf5a962/nkbP5QGKDa1MCp27R0lRqyZCfvJ6.m4a
+    task_id: 5ea5759f-b654-4114-a6e5-af547b8d9902_2u53y9g8yjk8mdbncw_d6dda432dbde469b9e84e4f65fcf6374
+    submission_mode: data_uri
+    chunk_index: 7
+    chunk_count: 11
+    status: succeeded
+    retries: 0
+    submitted_at: 2026-12-31T18:20:22.342Z
+    updated_at: 2026-12-31T18:33:51.309Z
+    completed_at: 2026-12-31T18:33:51.309Z
+  - key: xiaojun:6b34bf2b73f16d796037cf3c:20261231:https://media.xyzcdn.net/626b46ea9cbbf0451cf5a962/nkbP5QGKDa1MCp27R0lRqyZCfvJ6.m4a:mimo:2026-12-31T18:20:22.342Z:chunk:8
+    parent_key: xiaojun:6b34bf2b73f16d796037cf3c:20261231:https://media.xyzcdn.net/626b46ea9cbbf0451cf5a962/nkbP5QGKDa1MCp27R0lRqyZCfvJ6.m4a
+    attempt_key: xiaojun:6b34bf2b73f16d796037cf3c:20261231:https://media.xyzcdn.net/626b46ea9cbbf0451cf5a962/nkbP5QGKDa1MCp27R0lRqyZCfvJ6.m4a:mimo:2026-12-31T18:20:22.342Z
+    provider: mimo
+    id: 6b34bf2b73f16d796037cf3c
+    source: xiaojun
+    title: 162. 2026-2027跨年对谈：和Freda聊智能通缩、大模型一统江湖、投资的优美、VC二级化和AI时代古希腊人
+    audio_url: https://media.xyzcdn.net/626b46ea9cbbf0451cf5a962/nkbP5QGKDa1MCp27R0lRqyZCfvJ6.m4a
+    task_id: 186fd3ec-f0bb-4140-93ca-de3808953472_2twe2hg8yjq548w35s_c47e6f08c3f94e0da583ec9b0f50b377
+    submission_mode: data_uri
+    chunk_index: 8
+    chunk_count: 11
+    status: succeeded
+    retries: 0
+    submitted_at: 2026-12-31T18:20:22.342Z
+    updated_at: 2026-12-31T18:35:28.300Z
+    completed_at: 2026-12-31T18:35:28.300Z
+  - key: xiaojun:6b34bf2b73f16d796037cf3c:20261231:https://media.xyzcdn.net/626b46ea9cbbf0451cf5a962/nkbP5QGKDa1MCp27R0lRqyZCfvJ6.m4a:mimo:2026-12-31T18:20:22.342Z:chunk:9
+    parent_key: xiaojun:6b34bf2b73f16d796037cf3c:20261231:https://media.xyzcdn.net/626b46ea9cbbf0451cf5a962/nkbP5QGKDa1MCp27R0lRqyZCfvJ6.m4a
+    attempt_key: xiaojun:6b34bf2b73f16d796037cf3c:20261231:https://media.xyzcdn.net/626b46ea9cbbf0451cf5a962/nkbP5QGKDa1MCp27R0lRqyZCfvJ6.m4a:mimo:2026-12-31T18:20:22.342Z
+    provider: mimo
+    id: 6b34bf2b73f16d796037cf3c
+    source: xiaojun
+    title: 162. 2026-2027跨年对谈：和Freda聊智能通缩、大模型一统江湖、投资的优美、VC二级化和AI时代古希腊人
+    audio_url: https://media.xyzcdn.net/626b46ea9cbbf0451cf5a962/nkbP5QGKDa1MCp27R0lRqyZCfvJ6.m4a
+    task_id: 002f8814-7888-4362-888c-32f2e4f43267_2smzg2g8yjvc1szk00_63d859d1cfd84e1490744b4e5a73baf0
+    submission_mode: data_uri
+    chunk_index: 9
+    chunk_count: 11
+    status: succeeded
+    retries: 0
+    submitted_at: 2026-12-31T18:20:22.342Z
+    updated_at: 2026-12-31T18:37:01.110Z
+    completed_at: 2026-12-31T18:37:01.110Z
+  - key: xiaojun:6b34bf2b73f16d796037cf3c:20261231:https://media.xyzcdn.net/626b46ea9cbbf0451cf5a962/nkbP5QGKDa1MCp27R0lRqyZCfvJ6.m4a:mimo:2026-12-31T18:20:22.342Z:chunk:10
+    parent_key: xiaojun:6b34bf2b73f16d796037cf3c:20261231:https://media.xyzcdn.net/626b46ea9cbbf0451cf5a962/nkbP5QGKDa1MCp27R0lRqyZCfvJ6.m4a
+    attempt_key: xiaojun:6b34bf2b73f16d796037cf3c:20261231:https://media.xyzcdn.net/626b46ea9cbbf0451cf5a962/nkbP5QGKDa1MCp27R0lRqyZCfvJ6.m4a:mimo:2026-12-31T18:20:22.342Z
+    provider: mimo
+    id: 6b34bf2b73f16d796037cf3c
+    source: xiaojun
+    title: 162. 2026-2027跨年对谈：和Freda聊智能通缩、大模型一统江湖、投资的优美、VC二级化和AI时代古希腊人
+    audio_url: https://media.xyzcdn.net/626b46ea9cbbf0451cf5a962/nkbP5QGKDa1MCp27R0lRqyZCfvJ6.m4a
+    task_id: 45109ac1-ef24-4460-aed5-e69277752c25_2twibag8yk09bydj40_1fd2a21a49924f2abace5128932e1fc0
+    submission_mode: data_uri
+    chunk_index: 10
+    chunk_count: 11
+    status: succeeded
+    retries: 0
+    submitted_at: 2026-12-31T18:20:22.342Z
+    updated_at: 2026-12-31T18:37:09.781Z
+    completed_at: 2026-12-31T18:37:09.781Z
