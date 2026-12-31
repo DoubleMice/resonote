@@ -1,15 +1,102 @@
 source: xiaojun
-refreshed_at: 2026-12-30T23:19:34.065Z
+refreshed_at: 2026-12-31T03:03:12.474Z
 min_duration: 3600
 min_date: "20260101"
-total_candidates: 4
+total_candidates: 5
 done: 4
 pending: 0
-needs_transcript: 0
+needs_transcript: 1
 transcribing: 0
 transcribe_failed: 0
 downloaded: 0
 episodes:
+  - id: 6b34bf2b73f16d796037cf3c
+    guid: 6b34bf2b73f16d796037cf3c
+    title: 162. 2026-2027跨年对谈：和Freda聊智能通缩、大模型一统江湖、投资的优美、VC二级化和AI时代古希腊人
+    duration: 9080
+    published: 2026-12-31T00:00:00.000Z
+    published_sort: "20261231"
+    first_seen_at: 2026-12-31T03:03:12.473Z
+    url: https://www.xiaoyuzhoufm.com/episode/6b34bf2b73f16d796037cf3c
+    audio_url: https://media.xyzcdn.net/626b46ea9cbbf0451cf5a962/nkbP5QGKDa1MCp27R0lRqyZCfvJ6.m4a
+    image: https://image.xyzcdn.net/FscbCVS_DaYpVYgF4Osqbv9TymMG.jpg
+    summary: >-
+      2026年12月31日，今天是这一年的最后一天，我邀请硅谷科技投资人Freda来做一期跨年对谈，我们一起复盘2026年，展望2027年。
+
+      距离我们上一次聊天不过半年，但我们都有一种感觉：仿佛已经过去了好几年。Freda把2026年的市场情绪分为三个阶段：上半年的tokenmaxxing，年中的“AI完了”，以及年底的“震惊瘫坐”。
+
+      2026年，Freda形成了一个看似矛盾的判断：她对智能进步的速度越来越乐观，却一度对算力需求越来越谨慎。从智能到token、从token到算力，这条传导链条，究竟发生了什么变化？当AI开始自我改进，智能通缩的速度又将如何演化？
+
+      我们花了相当长的篇幅拆解这笔复杂的经济账，也系统地讨论了2027年可能迎来变局的几个AI垂直领域——机器人、AI制药、网络安全、预测，以及Personal
+      Agent所引发的广告市场大变局。除此之外，我们还聊到了太空数据中心的经济账，以及这一年美国VC市场发生的结构性变化。
+
+      在这些具体的产业判断之外，Freda也分享了一些她关于投资的思考：Elegance matters（优美很重要），common sense matters（常识很重要）。
+
+      在聊天的最后，我们探讨了一个在AI时代被重新提出的古老命题：当智能变得越来越便宜，什么东西会变得越来越珍贵？人应该如何寻找那些无法被通缩的东西？
+
+      我们得出了一个不那么宏大的结论：反对大睡理论，三倍做多吃饭。
+
+      接下来，是我和Freda的跨年对谈。
+
+      期待2027年，我们与AI共同进步！😉
+
+      OUTLINE:
+
+      00:02:55 2026年：从tokenmaxxing到“震惊瘫坐”
+
+      00:04:32 半导体：从智能到算力，中间隔了几步？
+
+      00:19:27 RSI与智能通缩的飞轮
+
+      00:25:48 Agent swarm：AI到底还有多少活可以干？
+
+      00:33:40 机器人：大模型一统江湖
+
+      00:37:54 Elegance matters：关于投资的优美与常识
+
+      00:52:47 AI制药：无罪推定与有罪推定
+
+      01:02:16 AI没有替代实验，它在制造实验
+
+      01:06:59 网络安全：智能越便宜，信任越昂贵
+
+      01:16:49 AI预测：从proxy economy到oracle economy
+
+      01:18:57 Personal Agent：从争夺attention到争夺intent
+
+      01:29:07 广告市场大变局：OpenAI、Google与Meta
+
+      01:40:34 太空数据中心：重新计算经济账
+
+      01:48:12 美国VC的结构性变化：VC二级化
+
+      02:05:05 2027年展望
+
+      02:10:41 AI时代，做一个古人
+
+      02:21:10 寻找那些无法被通缩的东西
+
+      02:23:42 重新定义自己的奖励函数
+
+      02:28:49 反对大睡理论，三倍做多吃饭
+
+      02:29:10 还剩120顿饭
+
+      LINKS：
+
+      我们的播客在小宇宙、Apple Podcast、Spotify等全音频平台播出；
+
+      我们的视频播客在小宇宙、Bilibili、小红书、视频号、抖音等全视频平台播出；
+
+      语言即世界工作室公众号：语言即世界language is world。
+
+      DISCLAIMER: 本内容不作为投资建议。
+
+      CONTACT: xiaojunzhang@lisw.ai
+
+      Jump into the new world-and explore with us!😉
+    status: needs_transcript
+    priority: 1
   - id: 6b28e2f7f59d3cbe22727da9
     guid: 6b28e2f7f59d3cbe22727da9
     title: 161. 对斯坦福丛乐的6小时访谈：AI4S、科学史、鱼竿的重要性、孤独与反直觉、基因的秘密和人类教育的未来

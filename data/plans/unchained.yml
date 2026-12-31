@@ -1,7 +1,7 @@
 source: unchained
-refreshed_at: 2026-12-30T23:19:34.013Z
+refreshed_at: 2026-12-31T03:03:12.429Z
 min_duration: 3300
-min_date: "20261209"
+min_date: "20261210"
 total_candidates: 6
 done: 5
 pending: 0
@@ -112,8 +112,8 @@ episodes:
     status: failed
     priority: 1
     transcript_provider: mimo
-    transcript_submitted_at: 2026-12-30T23:19:35.773Z
     transcript_job_id: f9f59f89-67b8-49bc-b7eb-0432c649f093_2twa3gg8vosgt4xudc_c3474214e63f4c8687a02f6038aa113b,569f4b56-e785-47a7-864b-75f742530550_2tvm0ag8vowyk9lq0w_4b1972e9b8a24580b2cf0a8296e2d63f,8e74f4ec-edb3-4bbb-939c-55862011da23_2twgqjg8vp09x7s7i8_a3da0303c9824283bacd9a42b0dbb28f,3b7c3865-d760-4499-997e-8f1e15af06f3_2twc3og8vp53n27wu8_0c7dae8dfb65447ea93d12ff75590192,af7c4f45-6928-4897-8254-71ab0991d5db_2twa3gg8vp9els2t4w_3718965ac50b489d9978f2c880e98fad
+    transcript_submitted_at: 2026-12-30T23:19:35.773Z
     transcript_completed_at: 2026-12-30T23:25:42.066Z
   - id: 00e9abbc-0055-11f2-851c-a778bd4968bc
     guid: 00e9abbc-0055-11f2-851c-a778bd4968bc
