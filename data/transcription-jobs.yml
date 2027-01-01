@@ -49891,3 +49891,207 @@ jobs:
     submitted_at: 2026-12-31T18:20:22.342Z
     updated_at: 2026-12-31T18:37:09.781Z
     completed_at: 2026-12-31T18:37:09.781Z
+  - key: lex-fridman:p-7858:20261231:https://media.blubrry.com/takeituneasy/ins.blubrry.com/takeituneasy/lex_ai_bruce_schneier.mp3:mimo:2027-01-01T18:07:21.732Z:chunk:0
+    parent_key: lex-fridman:p-7858:20261231:https://media.blubrry.com/takeituneasy/ins.blubrry.com/takeituneasy/lex_ai_bruce_schneier.mp3
+    attempt_key: lex-fridman:p-7858:20261231:https://media.blubrry.com/takeituneasy/ins.blubrry.com/takeituneasy/lex_ai_bruce_schneier.mp3:mimo:2027-01-01T18:07:21.732Z
+    provider: mimo
+    id: p-7858
+    source: lex-fridman
+    title: "#508 – AI Breaking Cryptography, Encryption, Security, Hacking, Spying &#038; Privacy"
+    audio_url: https://media.blubrry.com/takeituneasy/ins.blubrry.com/takeituneasy/lex_ai_bruce_schneier.mp3
+    task_id: 9f6c092d-e7c5-494a-986d-d969825f508a_2u6cakg921v97538qo_ff330ecaf40a4bf79e85af64db040408
+    submission_mode: data_uri
+    chunk_index: 0
+    chunk_count: 12
+    status: succeeded
+    retries: 0
+    submitted_at: 2027-01-01T18:07:21.732Z
+    updated_at: 2027-01-01T18:09:26.822Z
+    completed_at: 2027-01-01T18:09:26.822Z
+  - key: lex-fridman:p-7858:20261231:https://media.blubrry.com/takeituneasy/ins.blubrry.com/takeituneasy/lex_ai_bruce_schneier.mp3:mimo:2027-01-01T18:07:21.732Z:chunk:1
+    parent_key: lex-fridman:p-7858:20261231:https://media.blubrry.com/takeituneasy/ins.blubrry.com/takeituneasy/lex_ai_bruce_schneier.mp3
+    attempt_key: lex-fridman:p-7858:20261231:https://media.blubrry.com/takeituneasy/ins.blubrry.com/takeituneasy/lex_ai_bruce_schneier.mp3:mimo:2027-01-01T18:07:21.732Z
+    provider: mimo
+    id: p-7858
+    source: lex-fridman
+    title: "#508 – AI Breaking Cryptography, Encryption, Security, Hacking, Spying &#038; Privacy"
+    audio_url: https://media.blubrry.com/takeituneasy/ins.blubrry.com/takeituneasy/lex_ai_bruce_schneier.mp3
+    task_id: b0971d89-13c6-48b6-a1d4-945724f31475_2sn1x7g92206hbb2f4_94f9ff95458f425690efb0bdbd44ab71
+    submission_mode: data_uri
+    chunk_index: 1
+    chunk_count: 12
+    status: succeeded
+    retries: 0
+    submitted_at: 2027-01-01T18:07:21.732Z
+    updated_at: 2027-01-01T18:11:06.690Z
+    completed_at: 2027-01-01T18:11:06.690Z
+  - key: lex-fridman:p-7858:20261231:https://media.blubrry.com/takeituneasy/ins.blubrry.com/takeituneasy/lex_ai_bruce_schneier.mp3:mimo:2027-01-01T18:07:21.732Z:chunk:2
+    parent_key: lex-fridman:p-7858:20261231:https://media.blubrry.com/takeituneasy/ins.blubrry.com/takeituneasy/lex_ai_bruce_schneier.mp3
+    attempt_key: lex-fridman:p-7858:20261231:https://media.blubrry.com/takeituneasy/ins.blubrry.com/takeituneasy/lex_ai_bruce_schneier.mp3:mimo:2027-01-01T18:07:21.732Z
+    provider: mimo
+    id: p-7858
+    source: lex-fridman
+    title: "#508 – AI Breaking Cryptography, Encryption, Security, Hacking, Spying &#038; Privacy"
+    audio_url: https://media.blubrry.com/takeituneasy/ins.blubrry.com/takeituneasy/lex_ai_bruce_schneier.mp3
+    task_id: d409546c-d2ed-47b3-b279-5e6e599c4df3_2twe6mg9225iyvqk8w_3a952b8c67984317b773c4ff1fbfd3bf
+    submission_mode: data_uri
+    chunk_index: 2
+    chunk_count: 12
+    status: succeeded
+    retries: 0
+    submitted_at: 2027-01-01T18:07:21.732Z
+    updated_at: 2027-01-01T18:12:37.032Z
+    completed_at: 2027-01-01T18:12:37.032Z
+  - key: lex-fridman:p-7858:20261231:https://media.blubrry.com/takeituneasy/ins.blubrry.com/takeituneasy/lex_ai_bruce_schneier.mp3:mimo:2027-01-01T18:07:21.732Z:chunk:3
+    parent_key: lex-fridman:p-7858:20261231:https://media.blubrry.com/takeituneasy/ins.blubrry.com/takeituneasy/lex_ai_bruce_schneier.mp3
+    attempt_key: lex-fridman:p-7858:20261231:https://media.blubrry.com/takeituneasy/ins.blubrry.com/takeituneasy/lex_ai_bruce_schneier.mp3:mimo:2027-01-01T18:07:21.732Z
+    provider: mimo
+    id: p-7858
+    source: lex-fridman
+    title: "#508 – AI Breaking Cryptography, Encryption, Security, Hacking, Spying &#038; Privacy"
+    audio_url: https://media.blubrry.com/takeituneasy/ins.blubrry.com/takeituneasy/lex_ai_bruce_schneier.mp3
+    task_id: fbaa73ed-d86c-4afa-b9f6-9c56dccc2610_2twj0zg922ad0oxbeo_a63bc5e0c46b4c49934181800287bed4
+    submission_mode: data_uri
+    chunk_index: 3
+    chunk_count: 12
+    status: succeeded
+    retries: 0
+    submitted_at: 2027-01-01T18:07:21.732Z
+    updated_at: 2027-01-01T18:13:45.559Z
+    completed_at: 2027-01-01T18:13:45.559Z
+  - key: lex-fridman:p-7858:20261231:https://media.blubrry.com/takeituneasy/ins.blubrry.com/takeituneasy/lex_ai_bruce_schneier.mp3:mimo:2027-01-01T18:07:21.732Z:chunk:4
+    parent_key: lex-fridman:p-7858:20261231:https://media.blubrry.com/takeituneasy/ins.blubrry.com/takeituneasy/lex_ai_bruce_schneier.mp3
+    attempt_key: lex-fridman:p-7858:20261231:https://media.blubrry.com/takeituneasy/ins.blubrry.com/takeituneasy/lex_ai_bruce_schneier.mp3:mimo:2027-01-01T18:07:21.732Z
+    provider: mimo
+    id: p-7858
+    source: lex-fridman
+    title: "#508 – AI Breaking Cryptography, Encryption, Security, Hacking, Spying &#038; Privacy"
+    audio_url: https://media.blubrry.com/takeituneasy/ins.blubrry.com/takeituneasy/lex_ai_bruce_schneier.mp3
+    task_id: mimo:p-7858:4:2027-01-01T18:07:21.732Z
+    submission_mode: data_uri
+    chunk_index: 4
+    chunk_count: 12
+    status: succeeded
+    retries: 0
+    submitted_at: 2027-01-01T18:07:21.732Z
+    updated_at: 2027-01-01T18:14:01.532Z
+    completed_at: 2027-01-01T18:14:01.532Z
+  - key: lex-fridman:p-7858:20261231:https://media.blubrry.com/takeituneasy/ins.blubrry.com/takeituneasy/lex_ai_bruce_schneier.mp3:mimo:2027-01-01T18:07:21.732Z:chunk:5
+    parent_key: lex-fridman:p-7858:20261231:https://media.blubrry.com/takeituneasy/ins.blubrry.com/takeituneasy/lex_ai_bruce_schneier.mp3
+    attempt_key: lex-fridman:p-7858:20261231:https://media.blubrry.com/takeituneasy/ins.blubrry.com/takeituneasy/lex_ai_bruce_schneier.mp3:mimo:2027-01-01T18:07:21.732Z
+    provider: mimo
+    id: p-7858
+    source: lex-fridman
+    title: "#508 – AI Breaking Cryptography, Encryption, Security, Hacking, Spying &#038; Privacy"
+    audio_url: https://media.blubrry.com/takeituneasy/ins.blubrry.com/takeituneasy/lex_ai_bruce_schneier.mp3
+    task_id: be3c8f52-94f8-4658-a1d2-b9662c46c617_2twe6mg922evszbhfk_2e68ecbe2b354311a0f818df144ba184
+    submission_mode: data_uri
+    chunk_index: 5
+    chunk_count: 12
+    status: succeeded
+    retries: 0
+    submitted_at: 2027-01-01T18:07:21.732Z
+    updated_at: 2027-01-01T18:15:37.320Z
+    completed_at: 2027-01-01T18:15:37.320Z
+  - key: lex-fridman:p-7858:20261231:https://media.blubrry.com/takeituneasy/ins.blubrry.com/takeituneasy/lex_ai_bruce_schneier.mp3:mimo:2027-01-01T18:07:21.732Z:chunk:6
+    parent_key: lex-fridman:p-7858:20261231:https://media.blubrry.com/takeituneasy/ins.blubrry.com/takeituneasy/lex_ai_bruce_schneier.mp3
+    attempt_key: lex-fridman:p-7858:20261231:https://media.blubrry.com/takeituneasy/ins.blubrry.com/takeituneasy/lex_ai_bruce_schneier.mp3:mimo:2027-01-01T18:07:21.732Z
+    provider: mimo
+    id: p-7858
+    source: lex-fridman
+    title: "#508 – AI Breaking Cryptography, Encryption, Security, Hacking, Spying &#038; Privacy"
+    audio_url: https://media.blubrry.com/takeituneasy/ins.blubrry.com/takeituneasy/lex_ai_bruce_schneier.mp3
+    task_id: daed7ea3-940c-4082-96ae-8312523dc0d9_2u6cakg922k0hjso3k_c61ce2d6ff4849989a189115c0ec475f
+    submission_mode: data_uri
+    chunk_index: 6
+    chunk_count: 12
+    status: succeeded
+    retries: 0
+    submitted_at: 2027-01-01T18:07:21.732Z
+    updated_at: 2027-01-01T18:16:38.054Z
+    completed_at: 2027-01-01T18:16:38.054Z
+  - key: lex-fridman:p-7858:20261231:https://media.blubrry.com/takeituneasy/ins.blubrry.com/takeituneasy/lex_ai_bruce_schneier.mp3:mimo:2027-01-01T18:07:21.732Z:chunk:7
+    parent_key: lex-fridman:p-7858:20261231:https://media.blubrry.com/takeituneasy/ins.blubrry.com/takeituneasy/lex_ai_bruce_schneier.mp3
+    attempt_key: lex-fridman:p-7858:20261231:https://media.blubrry.com/takeituneasy/ins.blubrry.com/takeituneasy/lex_ai_bruce_schneier.mp3:mimo:2027-01-01T18:07:21.732Z
+    provider: mimo
+    id: p-7858
+    source: lex-fridman
+    title: "#508 – AI Breaking Cryptography, Encryption, Security, Hacking, Spying &#038; Privacy"
+    audio_url: https://media.blubrry.com/takeituneasy/ins.blubrry.com/takeituneasy/lex_ai_bruce_schneier.mp3
+    task_id: d9c64ba6-de99-4a49-9d9c-c1ad88186d15_2sn15mg922n9d42ups_0d5ae9afba0c4d76b37b0c3cdc15aff0
+    submission_mode: data_uri
+    chunk_index: 7
+    chunk_count: 12
+    status: succeeded
+    retries: 0
+    submitted_at: 2027-01-01T18:07:21.732Z
+    updated_at: 2027-01-01T18:17:50.158Z
+    completed_at: 2027-01-01T18:17:50.158Z
+  - key: lex-fridman:p-7858:20261231:https://media.blubrry.com/takeituneasy/ins.blubrry.com/takeituneasy/lex_ai_bruce_schneier.mp3:mimo:2027-01-01T18:07:21.732Z:chunk:8
+    parent_key: lex-fridman:p-7858:20261231:https://media.blubrry.com/takeituneasy/ins.blubrry.com/takeituneasy/lex_ai_bruce_schneier.mp3
+    attempt_key: lex-fridman:p-7858:20261231:https://media.blubrry.com/takeituneasy/ins.blubrry.com/takeituneasy/lex_ai_bruce_schneier.mp3:mimo:2027-01-01T18:07:21.732Z
+    provider: mimo
+    id: p-7858
+    source: lex-fridman
+    title: "#508 – AI Breaking Cryptography, Encryption, Security, Hacking, Spying &#038; Privacy"
+    audio_url: https://media.blubrry.com/takeituneasy/ins.blubrry.com/takeituneasy/lex_ai_bruce_schneier.mp3
+    task_id: 10d6512a-102e-44d8-b922-167807744a3b_2twi1tg922r4bav1mo_23cf7f6c71ad4254859434966634e186
+    submission_mode: data_uri
+    chunk_index: 8
+    chunk_count: 12
+    status: succeeded
+    retries: 0
+    submitted_at: 2027-01-01T18:07:21.732Z
+    updated_at: 2027-01-01T18:19:17.775Z
+    completed_at: 2027-01-01T18:19:17.775Z
+  - key: lex-fridman:p-7858:20261231:https://media.blubrry.com/takeituneasy/ins.blubrry.com/takeituneasy/lex_ai_bruce_schneier.mp3:mimo:2027-01-01T18:07:21.732Z:chunk:9
+    parent_key: lex-fridman:p-7858:20261231:https://media.blubrry.com/takeituneasy/ins.blubrry.com/takeituneasy/lex_ai_bruce_schneier.mp3
+    attempt_key: lex-fridman:p-7858:20261231:https://media.blubrry.com/takeituneasy/ins.blubrry.com/takeituneasy/lex_ai_bruce_schneier.mp3:mimo:2027-01-01T18:07:21.732Z
+    provider: mimo
+    id: p-7858
+    source: lex-fridman
+    title: "#508 – AI Breaking Cryptography, Encryption, Security, Hacking, Spying &#038; Privacy"
+    audio_url: https://media.blubrry.com/takeituneasy/ins.blubrry.com/takeituneasy/lex_ai_bruce_schneier.mp3
+    task_id: b5e3bf72-2f50-491e-8e5a-018b97074c25_2u53y9g922vt3zvp4w_e764329c357344bc9102e49010121b54
+    submission_mode: data_uri
+    chunk_index: 9
+    chunk_count: 12
+    status: succeeded
+    retries: 0
+    submitted_at: 2027-01-01T18:07:21.732Z
+    updated_at: 2027-01-01T18:20:27.469Z
+    completed_at: 2027-01-01T18:20:27.469Z
+  - key: lex-fridman:p-7858:20261231:https://media.blubrry.com/takeituneasy/ins.blubrry.com/takeituneasy/lex_ai_bruce_schneier.mp3:mimo:2027-01-01T18:07:21.732Z:chunk:10
+    parent_key: lex-fridman:p-7858:20261231:https://media.blubrry.com/takeituneasy/ins.blubrry.com/takeituneasy/lex_ai_bruce_schneier.mp3
+    attempt_key: lex-fridman:p-7858:20261231:https://media.blubrry.com/takeituneasy/ins.blubrry.com/takeituneasy/lex_ai_bruce_schneier.mp3:mimo:2027-01-01T18:07:21.732Z
+    provider: mimo
+    id: p-7858
+    source: lex-fridman
+    title: "#508 – AI Breaking Cryptography, Encryption, Security, Hacking, Spying &#038; Privacy"
+    audio_url: https://media.blubrry.com/takeituneasy/ins.blubrry.com/takeituneasy/lex_ai_bruce_schneier.mp3
+    task_id: mimo:p-7858:10:2027-01-01T18:07:21.732Z
+    submission_mode: data_uri
+    chunk_index: 10
+    chunk_count: 12
+    status: succeeded
+    retries: 0
+    submitted_at: 2027-01-01T18:07:21.732Z
+    updated_at: 2027-01-01T18:20:42.402Z
+    completed_at: 2027-01-01T18:20:42.402Z
+  - key: lex-fridman:p-7858:20261231:https://media.blubrry.com/takeituneasy/ins.blubrry.com/takeituneasy/lex_ai_bruce_schneier.mp3:mimo:2027-01-01T18:07:21.732Z:chunk:11
+    parent_key: lex-fridman:p-7858:20261231:https://media.blubrry.com/takeituneasy/ins.blubrry.com/takeituneasy/lex_ai_bruce_schneier.mp3
+    attempt_key: lex-fridman:p-7858:20261231:https://media.blubrry.com/takeituneasy/ins.blubrry.com/takeituneasy/lex_ai_bruce_schneier.mp3:mimo:2027-01-01T18:07:21.732Z
+    provider: mimo
+    id: p-7858
+    source: lex-fridman
+    title: "#508 – AI Breaking Cryptography, Encryption, Security, Hacking, Spying &#038; Privacy"
+    audio_url: https://media.blubrry.com/takeituneasy/ins.blubrry.com/takeituneasy/lex_ai_bruce_schneier.mp3
+    task_id: 2c6350b3-ed25-43aa-ae8a-4771d6f25646_2twkmxg9230amu3tvk_7fb52ae4d3ef46968e16c074c70244d5
+    submission_mode: data_uri
+    chunk_index: 11
+    chunk_count: 12
+    status: succeeded
+    retries: 0
+    submitted_at: 2027-01-01T18:07:21.732Z
+    updated_at: 2027-01-01T18:20:54.615Z
+    completed_at: 2027-01-01T18:20:54.615Z

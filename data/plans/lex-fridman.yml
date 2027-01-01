@@ -1,11 +1,11 @@
 source: lex-fridman
-refreshed_at: 2027-01-01T03:02:55.758Z
+refreshed_at: 2027-01-01T18:07:20.378Z
 min_duration: 3600
 min_date: "20260101"
 total_candidates: 14
 done: 13
 pending: 0
-needs_transcript: 1
+needs_transcript: 0
 transcribing: 0
 transcribe_failed: 0
 downloaded: 0
@@ -20,8 +20,12 @@ episodes:
     url: https://lexfridman.com/bruce-schneier/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=bruce-schneier
     audio_url: https://media.blubrry.com/takeituneasy/ins.blubrry.com/takeituneasy/lex_ai_bruce_schneier.mp3
     image: https://lexfridman.com/wordpress/wp-content/uploads/powerpress/lex_fridman_podcast_cover_3000.jpg
-    status: needs_transcript
+    status: failed
     priority: 1
+    transcript_provider: mimo
+    transcript_submitted_at: 2027-01-01T18:07:21.732Z
+    transcript_job_id: 9f6c092d-e7c5-494a-986d-d969825f508a_2u6cakg921v97538qo_ff330ecaf40a4bf79e85af64db040408,b0971d89-13c6-48b6-a1d4-945724f31475_2sn1x7g92206hbb2f4_94f9ff95458f425690efb0bdbd44ab71,d409546c-d2ed-47b3-b279-5e6e599c4df3_2twe6mg9225iyvqk8w_3a952b8c67984317b773c4ff1fbfd3bf,fbaa73ed-d86c-4afa-b9f6-9c56dccc2610_2twj0zg922ad0oxbeo_a63bc5e0c46b4c49934181800287bed4,mimo:p-7858:4:2027-01-01T18:07:21.732Z,be3c8f52-94f8-4658-a1d2-b9662c46c617_2twe6mg922evszbhfk_2e68ecbe2b354311a0f818df144ba184,daed7ea3-940c-4082-96ae-8312523dc0d9_2u6cakg922k0hjso3k_c61ce2d6ff4849989a189115c0ec475f,d9c64ba6-de99-4a49-9d9c-c1ad88186d15_2sn15mg922n9d42ups_0d5ae9afba0c4d76b37b0c3cdc15aff0,10d6512a-102e-44d8-b922-167807744a3b_2twi1tg922r4bav1mo_23cf7f6c71ad4254859434966634e186,b5e3bf72-2f50-491e-8e5a-018b97074c25_2u53y9g922vt3zvp4w_e764329c357344bc9102e49010121b54,mimo:p-7858:10:2027-01-01T18:07:21.732Z,2c6350b3-ed25-43aa-ae8a-4771d6f25646_2twkmxg9230amu3tvk_7fb52ae4d3ef46968e16c074c70244d5
+    transcript_completed_at: 2027-01-01T18:20:54.615Z
   - id: p-7849
     guid: https://lexfridman.com/?p=7849
     title: "#507 – Anthropic, Claude, Claude Code, AI Agents &#038; the Future of Programming"
